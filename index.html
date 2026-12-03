@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STEAM TAG QUIZ | 스팀 태그 맞추기</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Noto Sans KR & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            steam: {
+              bg: '#1b2838',
+              header: '#171a21',
+              card: '#2a475e',
+              cardDark: '#16202d',
+              blue: '#66c0f4',
+              blueHover: '#417a9b',
+              green: '#a4d007',
+              greenDark: '#5c7e10',
+              danger: '#d9534f',
+              text: '#c7d5e0',
+              muted: '#8f98a0'
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans KR"', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* 스팀 스토어 다크 테마 배경 */
+    body {
+      background: radial-gradient(circle at top center, #2a475e 0%, #1b2838 45%, #121a24 100%);
+      background-attachment: fixed;
+      color: #c7d5e0;
+      min-height: 100vh;
+    }
+
+    /* 스팀 태그 뱃지 */
+    .steam-tag {
+      background-color: rgba(102, 192, 244, 0.16);
+      color: #66c0f4;
+      border: 1px solid rgba(102, 192, 244, 0.25);
+      transition: all 0.2s ease;
+    }
+    .steam-tag:hover {
+      background-color: #66c0f4;
+      color: #171a21;
+    }
+
+    /* 스팀 그린 버튼 */
+    .btn-steam-green {
+      background: linear-gradient(90deg, #75b022 0%, #5c7e10 100%);
+      color: #e4f7c5;
+      text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.35);
+      transition: all 0.2s ease;
+    }
+    .btn-steam-green:hover:not(:disabled) {
+      background: linear-gradient(90deg, #8ed629 0%, #6aa621 100%);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    /* 스팀 블루 버튼 */
+    .btn-steam-blue {
+      background: linear-gradient(90deg, #06bfff 0%, #2d73ff 100%);
+      color: #ffffff;
+      transition: all 0.2s ease;
+    }
+    .btn-steam-blue:hover:not(:disabled) {
+      background: linear-gradient(90deg, #32ccff 0%, #4d88ff 100%);
+      transform: translateY(-1px);
+    }
+
+    /* 헤더 이미지 블러 단계별 트랜지션 */
+    .blur-heavy {
+      filter: blur(16px) saturate(1.1);
+      transform: scale(1.08);
+      transition: filter 0.6s ease, transform 0.6s ease;
+    }
+    .blur-medium {
+      filter: blur(7px) saturate(1.05);
+      transform: scale(1.04);
+      transition: filter 0.6s ease, transform 0.6s ease;
+    }
+    .blur-none {
+      filter: blur(0px);
+      transform: scale(1);
+      transition: filter 0.5s ease, transform 0.5s ease;
+    }
+
+    /* 애니메이션 */
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.92) translateY(6px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .animate-pop {
+      animation: popIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-6px); }
+      40%, 80% { transform: translateX(6px); }
+    }
+    .animate-shake {
+      animation: shake 0.35s ease-in-out;
+    }
+
+    /* 커스텀 스크롤바 */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #171a21; }
+    ::-webkit-scrollbar-thumb { background: #2a475e; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #66c0f4; }
+  </style>
+</head>
+<body class="flex flex-col font-sans antialiased selection:bg-steam-blue selection:text-steam-header">
+
+  <!-- 상단 글로벌 헤더 -->
+  <header class="bg-steam-header border-b border-white/10 sticky top-0 z-40 shadow-lg">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- 로고 & 데이터 상태 배지 -->
+      <div class="flex flex-wrap items-center gap-3">
+        <div class="flex items-center gap-2.5 cursor-pointer" onclick="goHome()">
+          <div class="w-9 h-9 rounded-full bg-gradient-to-br from-steam-blue to-[#1b2838] flex items-center justify-center shadow-md border border-steam-blue/40">
+            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-base sm:text-lg font-black tracking-wider text-white leading-none">
+              STEAM <span class="text-steam-blue">TAG QUIZ</span>
+            </h1>
+            <p id="data-meta-info" class="text-[11px] text-steam-muted mt-0.5">데이터 불러오는 중...</p>
+          </div>
+        </div>
+
+        <!-- 데이터 연동 상태 배지 -->
+        <span id="data-status-badge" class="text-[11px] px-2.5 py-1 rounded-full font-extrabold border bg-white/5 border-white/15 text-steam-muted">
+          LOADING...
+        </span>
+      </div>
+
+      <!-- 우측 스탯 -->
+      <div class="flex items-center gap-2 text-xs sm:text-sm">
+        <div class="bg-steam-cardDark px-3 py-1.5 rounded-lg border border-white/5 flex items-center gap-1.5" title="현재 점수">
+          <span class="text-steam-muted hidden sm:inline">점수</span>
+          <span id="header-score" class="font-bold text-steam-green">0</span>
+        </div>
+        <div class="bg-steam-cardDark px-3 py-1.5 rounded-lg border border-white/5 flex items-center gap-1.5" title="연속 정답">
+          <span class="text-steam-muted hidden sm:inline">스트릭</span>
+          <span id="header-streak" class="font-bold text-steam-blue">0🔥</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 메인 컨테이너 -->
+  <main class="flex-1 w-full max-w-3xl mx-auto px-4 py-6 sm:py-8 flex flex-col justify-center">
+
+    <!-- 1. 시작 화면 -->
+    <section id="screen-start" class="space-y-6">
+      <div class="bg-steam-cardDark/95 border border-white/10 rounded-2xl p-6 sm:p-8 shadow-2xl text-center backdrop-blur-sm space-y-6">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-black text-white mb-2">
+            스팀 태그만 보고 어떤 게임인지 맞춰보세요
+          </h2>
+          <p class="text-steam-text text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
+            처음엔 <span class="text-steam-blue font-semibold">4개의 인기 태그</span>만 공개됩니다. 
+            기회를 사용할수록 추가 태그, 출시일, 개발사, 블러 처리된 배너 이미지, 마스킹된 한 줄 설명이 순차적으로 열립니다.
+          </p>
+        </div>
+
+        <!-- 게임 모드 선택 카드 -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
+          <button onclick="startGame('challenge')" class="group bg-steam-card/70 hover:bg-steam-card border border-steam-blue/30 hover:border-steam-blue rounded-xl p-5 transition-all duration-200 hover:-translate-y-1 shadow-lg">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-lg font-bold text-white group-hover:text-steam-blue transition-colors">🏆 10라운드 챌린지</span>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-steam-green/20 text-steam-green font-bold">추천</span>
+            </div>
+            <p class="text-xs sm:text-sm text-steam-text/80 mb-4 leading-relaxed">
+              무작위 10개 게임에 도전하고 최종 점수와 이모지 결과표를 친구에게 공유하세요.
+            </p>
+            <div class="text-xs text-steam-muted flex items-center justify-between border-t border-white/10 pt-3">
+              <span>최고 점수</span>
+              <span id="start-best-score" class="font-bold text-amber-400">0점</span>
+            </div>
+          </button>
+
+          <button onclick="startGame('endless')" class="group bg-steam-card/70 hover:bg-steam-card border border-white/15 hover:border-steam-green rounded-xl p-5 transition-all duration-200 hover:-translate-y-1 shadow-lg">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-lg font-bold text-white group-hover:text-steam-green transition-colors">🔥 무한 스트릭</span>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-steam-blue/20 text-steam-blue font-bold">서바이벌</span>
+            </div>
+            <p class="text-xs sm:text-sm text-steam-text/80 mb-4 leading-relaxed">
+              틀릴 때까지 계속 도전하며 나만의 최고 연속 정답 기록을 경신하세요.
+            </p>
+            <div class="text-xs text-steam-muted flex items-center justify-between border-t border-white/10 pt-3">
+              <span>최고 스트릭</span>
+              <span id="start-best-streak" class="font-bold text-steam-blue">0연승</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- 점수 규칙 -->
+        <div class="pt-4 border-t border-white/10 flex flex-wrap justify-center gap-x-4 gap-y-1.5 text-xs text-steam-muted">
+          <span>1차 정답: <strong class="text-steam-green">1,000점</strong></span>
+          <span>2차: <strong class="text-steam-blue">800점</strong></span>
+          <span>3차: <strong class="text-yellow-300">600점</strong></span>
+          <span>4차: <strong class="text-orange-400">400점</strong></span>
+          <span>5차: <strong class="text-steam-danger">200점</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 게임 플레이 화면 -->
+    <section id="screen-game" class="hidden space-y-4">
+      <!-- 상단 라운드 진행 정보 -->
+      <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+        <div class="flex items-center gap-2">
+          <span id="mode-badge" class="px-2.5 py-1 rounded-md text-xs font-bold bg-steam-card text-steam-blue border border-steam-blue/30">
+            10라운드 챌린지
+          </span>
+          <span id="round-counter" class="text-sm font-bold text-white">라운드 1 / 10</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <span class="text-xs text-steam-muted mr-1">남은 기회</span>
+          <div id="attempts-dots" class="flex gap-1.5"></div>
+        </div>
+      </div>
+
+      <!-- 메인 문제 카드 -->
+      <div id="quiz-card" class="bg-steam-cardDark/95 border border-white/10 rounded-2xl p-5 sm:p-7 shadow-2xl space-y-5">
+
+        <!-- 1) 태그 영역 -->
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-steam-muted flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-steam-blue" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M17.707 9.293a1 1 0 010 1.414l-7 7a1 1 0 01-1.414 0l-7-7A.997.997 0 012 10V5a3 3 0 013-3h5c.256 0 .512.098.707.293l7 7zM5 6a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd" />
+              </svg>
+              인기 사용자 태그
+            </h3>
+            <span id="tag-count-label" class="text-xs text-steam-blue font-semibold">4개 공개됨</span>
+          </div>
+          <div id="tags-container" class="flex flex-wrap gap-2 min-h-[38px]"></div>
+        </div>
+
+        <!-- 2) 단계별 추가 힌트 영역 -->
+        <div id="extra-hints-container" class="hidden space-y-3 pt-4 border-t border-white/10">
+          <!-- 2차 & 3차 메타 정보 (출시일 / 개발사) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div id="hint-release-box" class="hidden bg-steam-bg/85 rounded-xl p-3 border border-white/5 flex items-center justify-between animate-pop">
+              <span class="text-xs text-steam-muted">출시일</span>
+              <span id="hint-release" class="text-xs sm:text-sm font-bold text-white"></span>
+            </div>
+            <div id="hint-dev-box" class="hidden bg-steam-bg/85 rounded-xl p-3 border border-white/5 flex items-center justify-between animate-pop">
+              <span class="text-xs text-steam-muted">개발사</span>
+              <span id="hint-dev" class="text-xs sm:text-sm font-bold text-steam-blue truncate ml-2"></span>
+            </div>
+          </div>
+
+          <!-- 3차 & 4차: 블러 헤더 이미지 -->
+          <div id="hint-image-box" class="hidden animate-pop">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs text-steam-muted">배너 이미지 힌트</span>
+              <span id="hint-blur-label" class="text-[11px] text-steam-blue font-semibold">강한 블러 (16px)</span>
+            </div>
+            <div class="relative w-full max-w-md mx-auto overflow-hidden rounded-xl border border-white/10 bg-black/40 aspect-[460/215]">
+              <img id="hint-header-img" src="" alt="블러 처리된 게임 배너" class="w-full h-full object-cover blur-heavy select-none pointer-events-none">
+            </div>
+          </div>
+
+          <!-- 5차: 마스킹된 한 줄 설명 -->
+          <div id="hint-desc-box" class="hidden bg-steam-bg/85 rounded-xl p-3.5 border border-steam-blue/25 animate-pop">
+            <span class="text-[11px] font-bold text-steam-blue block mb-1">💡 마스킹된 게임 설명</span>
+            <p id="hint-desc" class="text-xs sm:text-sm text-steam-text leading-relaxed"></p>
+          </div>
+        </div>
+
+        <!-- 3) 오답 기록 -->
+        <div id="wrong-guesses-area" class="hidden pt-3 border-t border-white/10">
+          <span class="text-xs text-steam-muted block mb-2">이전 오답 기록:</span>
+          <div id="wrong-guesses-list" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <!-- 4) 검색 입력 및 조작 컨트롤 -->
+        <div id="input-controls" class="pt-2 space-y-3">
+          <div class="relative">
+            <div class="flex gap-2">
+              <input
+                type="text"
+                id="game-input"
+                autocomplete="off"
+                placeholder="게임 제목을 입력하거나 목록에서 선택하세요..."
+                class="flex-1 bg-[#32404e] text-white placeholder-steam-muted text-sm sm:text-base rounded-xl px-4 py-3.5 border border-white/10 focus:border-steam-blue focus:ring-2 focus:ring-steam-blue/30 focus:outline-none transition-all shadow-inner"
+              >
+              <button onclick="submitGuess()" class="btn-steam-green px-5 sm:px-6 py-3.5 rounded-xl font-bold text-sm sm:text-base whitespace-nowrap shadow-md">
+                정답 제출
+              </button>
+            </div>
+
+            <!-- 실시간 자동완성 드롭다운 -->
+            <ul id="autocomplete-list" class="hidden absolute left-0 right-0 mt-1.5 bg-[#171a21] border border-steam-blue/40 rounded-xl shadow-2xl max-h-64 overflow-y-auto z-30 divide-y divide-white/5"></ul>
+          </div>
+
+          <!-- 힌트 보기 / 포기하기 버튼 -->
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <button id="btn-hint" onclick="revealNextHint()" class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl bg-steam-card hover:bg-steam-blueHover text-steam-blue hover:text-white text-xs sm:text-sm font-semibold border border-steam-blue/30 transition-all flex items-center justify-center gap-1.5">
+              <span>🔍 힌트 보기</span>
+              <span class="text-[11px] opacity-75">(기회 -1)</span>
+            </button>
+            <button onclick="giveUpRound()" class="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-steam-danger/20 text-steam-muted hover:text-red-300 text-xs sm:text-sm font-semibold border border-white/10 hover:border-steam-danger/40 transition-all">
+              🏳️ 포기하기
+            </button>
+          </div>
+        </div>
+
+        <!-- 5) 라운드 결과 카드 -->
+        <div id="round-result-card" class="hidden pt-4 border-t border-white/15 animate-pop space-y-4">
+          <div id="result-banner" class="rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span id="result-icon" class="text-2xl">🎉</span>
+              <div>
+                <h4 id="result-status" class="font-extrabold text-base sm:text-lg text-white"></h4>
+                <p id="result-subtext" class="text-xs sm:text-sm opacity-90"></p>
+              </div>
+            </div>
+            <button id="btn-next-round" onclick="nextRound()" class="btn-steam-blue px-5 py-2.5 rounded-xl font-bold text-sm shadow-lg whitespace-nowrap">
+              다음 라운드 →
+            </button>
+          </div>
+
+          <!-- 정답 게임 상세 카드 (선명한 헤더 이미지 + Steam 상점 링크) -->
+          <div class="bg-gradient-to-br from-[#1e2d3d] to-[#141d26] border border-steam-blue/30 rounded-xl overflow-hidden shadow-inner">
+            <div class="w-full bg-black/40 aspect-[460/215] max-h-60 overflow-hidden">
+              <img id="ans-header-img" src="" alt="정답 게임 배너" class="w-full h-full object-cover blur-none">
+            </div>
+            <div class="p-5 space-y-3.5">
+              <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+                <div>
+                  <h3 id="ans-name" class="text-xl sm:text-2xl font-black text-white leading-tight"></h3>
+                  <div class="flex flex-wrap gap-x-4 gap-y-1 text-xs text-steam-muted mt-1">
+                    <span>개발사: <strong id="ans-dev" class="text-steam-text"></strong></span>
+                    <span>출시일: <strong id="ans-release" class="text-steam-text"></strong></span>
+                  </div>
+                </div>
+                <a id="ans-steam-link" href="#" target="_blank" rel="noopener noreferrer" class="self-start btn-steam-blue px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap flex items-center gap-1.5 shadow">
+                  <span>Steam 상점 이동</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+              </div>
+
+              <p id="ans-desc" class="text-xs sm:text-sm text-steam-text/90 bg-black/25 p-3.5 rounded-lg border border-white/5 leading-relaxed"></p>
+
+              <div>
+                <span class="text-[11px] text-steam-muted block mb-1.5">전체 인기 태그</span>
+                <div id="ans-tags" class="flex flex-wrap gap-1.5"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. 10라운드 챌린지 최종 결과 화면 -->
+    <section id="screen-summary" class="hidden">
+      <div class="bg-steam-cardDark/95 border border-steam-blue/30 rounded-2xl p-6 sm:p-8 shadow-2xl text-center space-y-6 animate-pop">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-steam-green/20 text-steam-green text-xs font-bold mb-2">
+            10라운드 챌린지 완료!
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-white">최종 결과 요약</h2>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3">
+          <div class="bg-steam-bg/90 rounded-xl p-4 border border-white/5">
+            <div class="text-xs text-steam-muted mb-1">최종 점수</div>
+            <div id="sum-score" class="text-lg sm:text-2xl font-black text-steam-green">0</div>
+          </div>
+          <div class="bg-steam-bg/90 rounded-xl p-4 border border-white/5">
+            <div class="text-xs text-steam-muted mb-1">정답률</div>
+            <div id="sum-accuracy" class="text-lg sm:text-2xl font-black text-steam-blue">0%</div>
+          </div>
+          <div class="bg-steam-bg/90 rounded-xl p-4 border border-white/5">
+            <div class="text-xs text-steam-muted mb-1">최고 스트릭</div>
+            <div id="sum-streak" class="text-lg sm:text-2xl font-black text-amber-400">0🔥</div>
+          </div>
+        </div>
+
+        <div class="bg-steam-header/80 rounded-xl p-4 border border-white/10">
+          <div class="text-xs text-steam-muted mb-2">라운드별 결과</div>
+          <div id="sum-emoji-grid" class="text-2xl sm:text-3xl tracking-widest py-1 select-all"></div>
+          <div class="text-[11px] text-steam-muted mt-2 flex flex-wrap justify-center gap-3">
+            <span>🟩 1~2차 정답</span>
+            <span>🟨 3~5차 정답</span>
+            <span>🟥 실패</span>
+          </div>
+        </div>
+
+        <div id="sum-history-list" class="text-left max-h-56 overflow-y-auto space-y-1.5 pr-1"></div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+          <button onclick="copyShareResult()" class="flex-1 btn-steam-blue py-3.5 rounded-xl font-bold text-sm sm:text-base shadow-lg">
+            📋 결과 복사
+          </button>
+          <button onclick="startGame('challenge')" class="flex-1 btn-steam-green py-3.5 rounded-xl font-bold text-sm sm:text-base shadow-lg">
+            🔄 다시 도전하기
+          </button>
+          <button onclick="goHome()" class="px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-sm transition-all">
+            홈으로
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="py-4 text-center text-xs text-steam-muted/70 border-t border-white/5 mt-auto">
+    <p>STEAM TAG QUIZ • GitHub Pages &amp; Actions 자동 동기화 버전 • Valve Corporation과 공식적인 관련이 없습니다.</p>
+  </footer>
+
+  <!-- 토스트 알림 -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 translate-y-3">
+    <div class="bg-steam-header border border-steam-blue/50 text-white px-5 py-3 rounded-xl shadow-2xl text-sm font-semibold">
+      <span id="toast-msg"></span>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. 폴백용 내장 샘플 데이터 12종 (./data/games.json 로드 실패 시 사용)
+    // =========================================================================
+    const FALLBACK_DATA = {
+      updated_at: null,
+      count: 12,
+      games: [
+        {
+          appid: 1245620,
+          name: "ELDEN RING",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+          developers: ["FromSoftware Inc."],
+          release_date: "2022년 2월 25일",
+          short_description: "빛바랜 자여, ELDEN RING의 부서진 파편을 모아 틈새의 땅의 새로운 엘데의 왕이 되십시오.",
+          tags: ["소울라이크", "다크 판타지", "오픈 월드", "어려움", "RPG", "액션 RPG", "3인칭", "협동", "판타지", "싱글플레이어"]
+        },
+        {
+          appid: 413150,
+          name: "Stardew Valley",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+          developers: ["ConcernedApe"],
+          release_date: "2016년 2월 27일",
+          short_description: "할아버지에게 물려받은 Stardew Valley의 낡은 농장을 가꾸고 마을 사람들과 교류하며 새로운 삶을 시작하세요.",
+          tags: ["농장 시뮬레이션", "픽셀 그래픽", "생활 시뮬레이션", "릴랙싱", "RPG", "멀티플레이어", "인디", "제작", "2D", "귀여운"]
+        },
+        {
+          appid: 1086940,
+          name: "Baldur's Gate 3",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+          developers: ["Larian Studios"],
+          release_date: "2023년 8월 3일",
+          short_description: "일행과 함께 포가튼 렐름으로 돌아가 Baldur's Gate 3의 장대한 우정과 배신, 생존의 이야기를 써 내려가세요.",
+          tags: ["RPG", "선택의 중요성", "스토리 풍부", "턴제 전투", "캐릭터 커스터마이징", "판타지", "CRPG", "협동", "어드벤처", "전략"]
+        },
+        {
+          appid: 730,
+          name: "Counter-Strike 2",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
+          developers: ["Valve"],
+          release_date: "2012년 8월 21일",
+          short_description: "20년 넘게 사랑받아 온 전술 슈팅의 정점, Counter-Strike 2에서 전 세계 플레이어와 정교한 팀 대전을 펼치세요.",
+          tags: ["FPS", "슈팅", "멀티플레이어", "경쟁", "액션", "팀 기반", "e스포츠", "전술", "1인칭", "무료 플레이"]
+        },
+        {
+          appid: 1623730,
+          name: "Palworld",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/header.jpg",
+          developers: ["Pocketpair"],
+          release_date: "2024년 1월 19일",
+          short_description: "광활한 세계에서 신비한 생물 '팰'을 포획하고 함께 전투, 건축, 농업을 즐기는 오픈 월드 생존 제작 게임 Palworld.",
+          tags: ["오픈 월드", "생존", "크리처 수집", "멀티플레이어", "오픈 월드 생존 제작", "제작", "협동", "기지 건설", "어드벤처", "샌드박스"]
+        },
+        {
+          appid: 367520,
+          name: "Hollow Knight",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
+          developers: ["Team Cherry"],
+          release_date: "2017년 2월 25일",
+          short_description: "몰락한 벌레들의 지하 왕국을 탐험하는 고전 2D 액션 어드벤처 Hollow Knight에서 고대의 비밀을 파헤치세요.",
+          tags: ["메트로배니아", "소울라이크", "플랫포머", "2D", "어려움", "인디", "분위기 있는", "훌륭한 사운드트랙", "탐험", "손으로 그림"]
+        },
+        {
+          appid: 105600,
+          name: "Terraria",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg",
+          developers: ["Re-Logic"],
+          release_date: "2011년 5월 16일",
+          short_description: "파고, 싸우고, 탐험하고, 건설하라! 무한한 가능성의 2D 샌드박스 어드벤처 Terraria에서 자신만의 세계를 개척하세요.",
+          tags: ["오픈 월드 생존 제작", "샌드박스", "생존", "2D", "멀티플레이어", "픽셀 그래픽", "어드벤처", "제작", "건설", "탐험"]
+        },
+        {
+          appid: 1091500,
+          name: "Cyberpunk 2077",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
+          developers: ["CD PROJEKT RED"],
+          release_date: "2020년 12월 10일",
+          short_description: "권력과 사치, 신체 개조에 집착하는 거대 도시 나이트 시티를 배경으로 한 오픈 월드 액션 어드벤처 RPG Cyberpunk 2077.",
+          tags: ["사이버펑크", "오픈 월드", "나체", "RPG", "공상과학", "스토리 풍부", "1인칭", "미래", "액션", "싱글플레이어"]
+        },
+        {
+          appid: 2379780,
+          name: "Balatro",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg",
+          developers: ["LocalThunk"],
+          release_date: "2024년 2월 20일",
+          short_description: "포커 족보와 수백 가지 조커 카드의 시너지를 조합해 폭발적인 점수를 만들어내는 마성의 덱빌딩 게임 Balatro.",
+          tags: ["로그라이크 덱빌딩", "카드 게임", "로그라이크", "전략", "중독성", "인디", "싱글플레이어", "픽셀 그래픽", "2D", "리플레이 가치"]
+        },
+        {
+          appid: 553850,
+          name: "HELLDIVERS 2",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
+          developers: ["Arrowhead Game Studios"],
+          release_date: "2024년 2월 8일",
+          short_description: "은하계 최후의 공격 부대에 합류하여 슈퍼지구의 자유와 민주주의를 수호하는 3인칭 협동 슈팅 게임 HELLDIVERS 2.",
+          tags: ["온라인 협동", "PvE", "3인칭 슈팅", "멀티플레이어", "액션", "공상과학", "협동", "슈팅", "폭력", "유머"]
+        },
+        {
+          appid: 1794680,
+          name: "Vampire Survivors",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg",
+          developers: ["poncle"],
+          release_date: "2022년 10월 20일",
+          short_description: "사방에서 몰려오는 수천 마리의 밤의 괴물들을 쓸어버리고 새벽이 올 때까지 살아남는 탄막 로그라이트 Vampire Survivors.",
+          tags: ["액션 로그라이크", "탄막 슈팅", "픽셀 그래픽", "로그라이트", "캐주얼", "2D", "인디", "싱글플레이어", "아케이드", "중독성"]
+        },
+        {
+          appid: 1562700,
+          name: "SANABI",
+          header_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562700/header.jpg",
+          developers: ["WONDER POTION"],
+          release_date: "2023년 11월 9일",
+          short_description: "거대한 사슬팔을 이용해 사이버펑크 디스토피아 도시를 질주하며 숨겨진 진실을 파헤치는 스타일리시 액션 플랫포머 SANABI.",
+          tags: ["스토리 풍부", "사이버펑크", "픽셀 그래픽", "정밀 플랫포머", "액션", "2D 플랫포머", "인디", "훌륭한 사운드트랙", "감동적인", "싱글플레이어"]
+        }
+      ]
+    };
+
+    // =========================================================================
+    // 2. 상태 관리
+    // =========================================================================
+    const MAX_ATTEMPTS = 5;
+    const CHALLENGE_ROUNDS = 10;
+    const SCORE_TABLE = [1000, 800, 600, 400, 200];
+
+    let state = {
+      allGames: [],
+      isSynced: false,
+      updatedAt: null,
+      mode: 'challenge', // 'challenge' | 'endless'
+      deck: [],
+      currentGame: null,
+      round: 0,
+      score: 0,
+      streak: 0,
+      maxStreakInRun: 0,
+      attemptsUsed: 0,
+      wrongGuesses: [],
+      roundEnded: false,
+      history: [],
+      bestScore: Number(localStorage.getItem('stq_gh_best_score') || 0),
+      bestStreak: Number(localStorage.getItem('stq_gh_best_streak') || 0),
+      selectedGame: null,
+      autocompleteItems: [],
+      autocompleteIdx: -1
+    };
+
+    // =========================================================================
+    // 3. DOM 요소 캐싱
+    // =========================================================================
+    const el = {
+      dataStatusBadge: document.getElementById('data-status-badge'),
+      dataMetaInfo: document.getElementById('data-meta-info'),
+      headerScore: document.getElementById('header-score'),
+      headerStreak: document.getElementById('header-streak'),
+      startBestScore: document.getElementById('start-best-score'),
+      startBestStreak: document.getElementById('start-best-streak'),
+      screenStart: document.getElementById('screen-start'),
+      screenGame: document.getElementById('screen-game'),
+      screenSummary: document.getElementById('screen-summary'),
+      modeBadge: document.getElementById('mode-badge'),
+      roundCounter: document.getElementById('round-counter'),
+      attemptsDots: document.getElementById('attempts-dots'),
+      quizCard: document.getElementById('quiz-card'),
+      tagCountLabel: document.getElementById('tag-count-label'),
+      tagsContainer: document.getElementById('tags-container'),
+      extraHintsContainer: document.getElementById('extra-hints-container'),
+      hintReleaseBox: document.getElementById('hint-release-box'),
+      hintRelease: document.getElementById('hint-release'),
+      hintDevBox: document.getElementById('hint-dev-box'),
+      hintDev: document.getElementById('hint-dev'),
+      hintImageBox: document.getElementById('hint-image-box'),
+      hintBlurLabel: document.getElementById('hint-blur-label'),
+      hintHeaderImg: document.getElementById('hint-header-img'),
+      hintDescBox: document.getElementById('hint-desc-box'),
+      hintDesc: document.getElementById('hint-desc'),
+      wrongGuessesArea: document.getElementById('wrong-guesses-area'),
+      wrongGuessesList: document.getElementById('wrong-guesses-list'),
+      inputControls: document.getElementById('input-controls'),
+      gameInput: document.getElementById('game-input'),
+      autocompleteList: document.getElementById('autocomplete-list'),
+      btnHint: document.getElementById('btn-hint'),
+      roundResultCard: document.getElementById('round-result-card'),
+      resultBanner: document.getElementById('result-banner'),
+      resultIcon: document.getElementById('result-icon'),
+      resultStatus: document.getElementById('result-status'),
+      resultSubtext: document.getElementById('result-subtext'),
+      btnNextRound: document.getElementById('btn-next-round'),
+      ansHeaderImg: document.getElementById('ans-header-img'),
+      ansName: document.getElementById('ans-name'),
+      ansDev: document.getElementById('ans-dev'),
+      ansRelease: document.getElementById('ans-release'),
+      ansSteamLink: document.getElementById('ans-steam-link'),
+      ansDesc: document.getElementById('ans-desc'),
+      ansTags: document.getElementById('ans-tags'),
+      sumScore: document.getElementById('sum-score'),
+      sumAccuracy: document.getElementById('sum-accuracy'),
+      sumStreak: document.getElementById('sum-streak'),
+      sumEmojiGrid: document.getElementById('sum-emoji-grid'),
+      sumHistoryList: document.getElementById('sum-history-list'),
+      toast: document.getElementById('toast'),
+      toastMsg: document.getElementById('toast-msg')
+    };
+
+    // =========================================================================
+    // 4. 유틸리티 함수
+    // =========================================================================
+    function shuffle(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function normalizeText(str) {
+      return (str || '').toLowerCase().replace(/\s+/g, '').replace(/[^a-z0-9가-힣]/g, '');
+    }
+
+    // 한국 시간(KST) 포맷 변환
+    function formatKST(isoString) {
+      if (!isoString) return '';
+      try {
+        const date = new Date(isoString);
+        return new Intl.DateTimeFormat('ko-KR', {
+          timeZone: 'Asia/Seoul',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: false
+        }).format(date);
+      } catch {
+        return isoString;
+      }
+    }
+
+    // 게임 설명에서 제목을 ████ 로 마스킹
+    function maskGameTitle(description, title) {
+      if (!description) return "설명 정보가 제공되지 않는 게임입니다.";
+      let masked = description;
+      if (title) {
+        const escapedFull = title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        masked = masked.replace(new RegExp(escapedFull, 'gi'), '████');
+        const words = title.split(/[\s:™®\-]+/).filter(w => w.length >= 3);
+        words.forEach(w => {
+          const esc = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+          masked = masked.replace(new RegExp(esc, 'gi'), '████');
+        });
+      }
+      return masked;
+    }
+
+    function setImageWithFallback(imgEl, url, fallbackText = 'STEAM') {
+      imgEl.onerror = () => {
+        imgEl.onerror = null;
+        imgEl.src = `https://placehold.co/460x215/16202d/66c0f4?text=${encodeURIComponent(fallbackText)}`;
+      };
+      imgEl.src = url || `https://placehold.co/460x215/16202d/66c0f4?text=${encodeURIComponent(fallbackText)}`;
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      el.toastMsg.textContent = msg;
+      el.toast.classList.remove('opacity-0', 'translate-y-3');
+      el.toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.toast.classList.add('opacity-0', 'translate-y-3');
+        el.toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function copyTextToClipboard(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch {
+        showToast('복사에 실패했습니다.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // =========================================================================
+    // 5. 데이터 초기 로드 (./data/games.json -> 실패 시 내장 12종 폴백)
+    // =========================================================================
+    async function initData() {
+      try {
+        const res = await fetch(`./data/games.json?v=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const payload = await res.json();
+
+        const validGames = (payload.games || []).filter(
+          g => g && g.appid && g.name && Array.isArray(g.tags) && g.tags.length >= 4
+        );
+        if (validGames.length === 0) throw new Error('유효한 게임 데이터 없음');
+
+        state.allGames = validGames;
+        state.isSynced = true;
+        state.updatedAt = payload.updated_at || null;
+
+        el.dataStatusBadge.className = 'text-[11px] px-2.5 py-1 rounded-full font-extrabold border bg-steam-green/15 border-steam-green/40 text-steam-green';
+        el.dataStatusBadge.textContent = 'AUTO-SYNCED';
+
+        const kstStr = formatKST(state.updatedAt);
+        el.dataMetaInfo.textContent = kstStr
+          ? `업데이트: ${kstStr} (KST) · 총 ${validGames.length}개 게임`
+          : `총 ${validGames.length}개 게임 동기화됨`;
+      } catch (err) {
+        // 로컬 미리보기 또는 Actions 최초 실행 전 폴백
+        state.allGames = FALLBACK_DATA.games;
+        state.isSynced = false;
+        state.updatedAt = null;
+
+        el.dataStatusBadge.className = 'text-[11px] px-2.5 py-1 rounded-full font-extrabold border bg-amber-500/15 border-amber-500/40 text-amber-300';
+        el.dataStatusBadge.textContent = 'DEMO DATA';
+        el.dataMetaInfo.textContent = `내장 샘플 ${state.allGames.length}종으로 실행 중`;
+      }
+
+      updateStatsUI();
+    }
+
+    // =========================================================================
+    // 6. 화면 전환 & 게임 진행
+    // =========================================================================
+    function updateStatsUI() {
+      el.headerScore.textContent = state.score.toLocaleString();
+      el.headerStreak.textContent = `${state.streak}🔥`;
+      el.startBestScore.textContent = `${state.bestScore.toLocaleString()}점`;
+      el.startBestStreak.textContent = `${state.bestStreak}연승`;
+    }
+
+    function showScreen(name) {
+      el.screenStart.classList.add('hidden');
+      el.screenGame.classList.add('hidden');
+      el.screenSummary.classList.add('hidden');
+      if (name === 'start') el.screenStart.classList.remove('hidden');
+      if (name === 'game') el.screenGame.classList.remove('hidden');
+      if (name === 'summary') el.screenSummary.classList.remove('hidden');
+    }
+
+    function goHome() {
+      updateStatsUI();
+      showScreen('start');
+    }
+
+    function startGame(mode) {
+      if (!state.allGames.length) {
+        showToast('게임 데이터를 불러오는 중입니다.');
+        return;
+      }
+
+      state.mode = mode;
+      state.round = 0;
+      state.score = 0;
+      state.streak = 0;
+      state.maxStreakInRun = 0;
+      state.history = [];
+      state.deck = shuffle(state.allGames);
+
+      const maxRounds = Math.min(CHALLENGE_ROUNDS, state.allGames.length);
+      el.modeBadge.textContent = mode === 'challenge'
+        ? `🏆 ${maxRounds}라운드 챌린지`
+        : '🔥 무한 스트릭';
+
+      updateStatsUI();
+      showScreen('game');
+      nextRound();
+    }
+
+    function nextRound() {
+      const maxRounds = Math.min(CHALLENGE_ROUNDS, state.allGames.length);
+      if (state.mode === 'challenge' && state.round >= maxRounds) {
+        showSummary();
+        return;
+      }
+
+      // 덱 소진 시 재셔플
+      if (state.deck.length === 0) {
+        state.deck = shuffle(state.allGames);
+      }
+
+      state.round += 1;
+      state.currentGame = state.deck.pop();
+      state.attemptsUsed = 0;
+      state.wrongGuesses = [];
+      state.roundEnded = false;
+      state.selectedGame = null;
+
+      el.roundCounter.textContent = state.mode === 'challenge'
+        ? `라운드 ${state.round} / ${maxRounds}`
+        : `라운드 ${state.round}`;
+
+      // UI 초기화
+      el.gameInput.value = '';
+      el.autocompleteList.classList.add('hidden');
+      el.inputControls.classList.remove('hidden');
+      el.roundResultCard.classList.add('hidden');
+      el.wrongGuessesArea.classList.add('hidden');
+      el.wrongGuessesList.innerHTML = '';
+
+      el.extraHintsContainer.classList.add('hidden');
+      el.hintReleaseBox.classList.add('hidden');
+      el.hintDevBox.classList.add('hidden');
+      el.hintImageBox.classList.add('hidden');
+      el.hintDescBox.classList.add('hidden');
+
+      setImageWithFallback(el.hintHeaderImg, state.currentGame.header_image, 'STEAM');
+
+      renderRoundState();
+      el.gameInput.focus();
+    }
+
+    // 5단계 점진적 힌트 렌더링
+    function renderRoundState() {
+      const game = state.currentGame;
+      const step = state.attemptsUsed; // 0(1차), 1(2차), 2(3차), 3(4차), 4(5차)
+
+      // 남은 기회 점 5개
+      el.attemptsDots.innerHTML = '';
+      for (let i = 0; i < MAX_ATTEMPTS; i++) {
+        const dot = document.createElement('span');
+        dot.className = `w-3 h-3 rounded-full transition-all duration-300 ${
+          i < step ? 'bg-steam-danger/80 scale-90' : 'bg-steam-blue shadow-[0_0_8px_rgba(102,192,244,0.6)]'
+        }`;
+        el.attemptsDots.appendChild(dot);
+      }
+
+      // 태그 개수: 1차(4) -> 2차(6) -> 3차(8) -> 4차(10) -> 5차(10)
+      const targetTagCount = Math.min(game.tags.length, 4 + Math.min(step, 3) * 2);
+      const maxDisplayTags = Math.min(game.tags.length, 10);
+      el.tagCountLabel.textContent = `${targetTagCount} / ${maxDisplayTags} 공개됨`;
+
+      el.tagsContainer.innerHTML = '';
+      game.tags.slice(0, targetTagCount).forEach((tag, idx) => {
+        const span = document.createElement('span');
+        span.className = 'steam-tag px-3 py-1.5 rounded-md text-xs sm:text-sm font-semibold animate-pop select-none';
+        span.style.animationDelay = `${idx * 25}ms`;
+        span.textContent = tag;
+        el.tagsContainer.appendChild(span);
+      });
+
+      // 2차 (step >= 1): 출시일 공개
+      if (step >= 1) {
+        el.extraHintsContainer.classList.remove('hidden');
+        el.hintReleaseBox.classList.remove('hidden');
+        el.hintRelease.textContent = game.release_date || '미상';
+      }
+
+      // 3차 (step >= 2): 개발사 + 강한 블러(16px) 헤더 이미지 공개
+      if (step >= 2) {
+        el.hintDevBox.classList.remove('hidden');
+        el.hintDev.textContent = (game.developers && game.developers.length) ? game.developers.join(', ') : '미상';
+        el.hintImageBox.classList.remove('hidden');
+        if (step === 2) {
+          el.hintHeaderImg.className = 'w-full h-full object-cover blur-heavy select-none pointer-events-none';
+          el.hintBlurLabel.textContent = '강한 블러 (16px)';
+        }
+      }
+
+      // 4차 (step >= 3): 중간 블러(7px) 헤더 이미지 공개
+      if (step >= 3) {
+        el.hintHeaderImg.className = 'w-full h-full object-cover blur-medium select-none pointer-events-none';
+        el.hintBlurLabel.textContent = '중간 블러 (7px)';
+      }
+
+      // 5차 (step >= 4): 마스킹된 한 줄 설명 공개
+      if (step >= 4) {
+        el.hintDescBox.classList.remove('hidden');
+        el.hintDesc.textContent = maskGameTitle(game.short_description, game.name);
+      }
+
+      // 힌트 보기 버튼 업데이트
+      if (step >= MAX_ATTEMPTS - 1) {
+        el.btnHint.disabled = true;
+        el.btnHint.classList.add('opacity-40', 'cursor-not-allowed');
+        el.btnHint.innerHTML = '<span>모든 힌트가 공개되었습니다</span>';
+      } else {
+        el.btnHint.disabled = false;
+        el.btnHint.classList.remove('opacity-40', 'cursor-not-allowed');
+        const hintLabels = [
+          '태그 +2 & 출시일 보기',
+          '태그 +2 & 개발사·블러 배너 보기',
+          '태그 +2 & 선명한 블러 배너 보기',
+          '마스킹된 게임 설명 보기'
+        ];
+        el.btnHint.innerHTML = `<span>🔍 ${hintLabels[step]}</span><span class="text-[11px] opacity-75">(기회 -1)</span>`;
+      }
+    }
+
+    function revealNextHint() {
+      if (state.roundEnded || state.attemptsUsed >= MAX_ATTEMPTS - 1) return;
+      state.attemptsUsed += 1;
+      renderRoundState();
+      el.gameInput.focus();
+    }
+
+    // =========================================================================
+    // 7. 실시간 자동완성 검색 (대소문자·공백 무시 + 썸네일 + 키보드 조작)
+    // =========================================================================
+    el.gameInput.addEventListener('input', (e) => {
+      state.selectedGame = null;
+      const q = normalizeText(e.target.value);
+
+      if (!q) {
+        el.autocompleteList.classList.add('hidden');
+        return;
+      }
+
+      const matches = state.allGames
+        .filter(g => normalizeText(g.name).includes(q))
+        .slice(0, 8);
+
+      renderAutocomplete(matches);
+    });
+
+    function renderAutocomplete(items) {
+      state.autocompleteItems = items;
+      state.autocompleteIdx = -1;
+
+      if (!items.length) {
+        el.autocompleteList.classList.add('hidden');
+        return;
+      }
+
+      el.autocompleteList.innerHTML = '';
+      items.forEach((game) => {
+        const isWrong = state.wrongGuesses.some(w => w.appid === game.appid);
+        const li = document.createElement('li');
+        li.className = `px-3 py-2.5 flex items-center gap-3 cursor-pointer transition-colors ${
+          isWrong ? 'opacity-40 bg-red-950/20 cursor-not-allowed' : 'hover:bg-steam-card text-white'
+        }`;
+
+        const thumb = document.createElement('img');
+        thumb.className = 'w-14 h-7 object-cover rounded bg-steam-bg shrink-0 border border-white/10';
+        thumb.alt = '';
+        setImageWithFallback(thumb, game.header_image, 'GAME');
+
+        const nameSpan = document.createElement('span');
+        nameSpan.className = 'text-xs sm:text-sm font-semibold truncate flex-1';
+        nameSpan.textContent = game.name;
+
+        li.appendChild(thumb);
+        li.appendChild(nameSpan);
+
+        if (isWrong) {
+          const badge = document.createElement('span');
+          badge.className = 'text-[10px] text-red-400 font-bold shrink-0';
+          badge.textContent = '시도함';
+          li.appendChild(badge);
+        } else {
+          li.addEventListener('mousedown', (e) => {
+            e.preventDefault();
+            selectAutocompleteItem(game);
+          });
+        }
+
+        el.autocompleteList.appendChild(li);
+      });
+
+      el.autocompleteList.classList.remove('hidden');
+    }
+
+    function selectAutocompleteItem(game) {
+      state.selectedGame = game;
+      el.gameInput.value = game.name;
+      el.autocompleteList.classList.add('hidden');
+      submitGuess(game);
+    }
+
+    el.gameInput.addEventListener('keydown', (e) => {
+      const listEl = el.autocompleteList;
+      const items = Array.from(listEl.querySelectorAll('li'));
+      const isOpen = !listEl.classList.contains('hidden') && items.length > 0;
+
+      if (e.key === 'ArrowDown' && isOpen) {
+        e.preventDefault();
+        state.autocompleteIdx = (state.autocompleteIdx + 1) % items.length;
+        highlightAutocomplete(items);
+      } else if (e.key === 'ArrowUp' && isOpen) {
+        e.preventDefault();
+        state.autocompleteIdx = (state.autocompleteIdx - 1 + items.length) % items.length;
+        highlightAutocomplete(items);
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        if (isOpen && state.autocompleteIdx >= 0) {
+          const picked = state.autocompleteItems[state.autocompleteIdx];
+          if (picked && !state.wrongGuesses.some(w => w.appid === picked.appid)) {
+            selectAutocompleteItem(picked);
+          }
+        } else {
+          submitGuess();
+        }
+      } else if (e.key === 'Escape') {
+        listEl.classList.add('hidden');
+      }
+    });
+
+    function highlightAutocomplete(items) {
+      items.forEach((li, idx) => {
+        if (idx === state.autocompleteIdx) {
+          li.classList.add('bg-steam-card', 'text-steam-blue');
+          li.scrollIntoView({ block: 'nearest' });
+        } else {
+          li.classList.remove('bg-steam-card', 'text-steam-blue');
+        }
+      });
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!el.gameInput.contains(e.target) && !el.autocompleteList.contains(e.target)) {
+        el.autocompleteList.classList.add('hidden');
+      }
+    });
+
+    // =========================================================================
+    // 8. 정답 판정 및 라운드 결과
+    // =========================================================================
+    function submitGuess(pickedGame = null) {
+      if (state.roundEnded) return;
+
+      const selected = pickedGame || state.selectedGame;
+      const rawText = el.gameInput.value.trim();
+
+      if (!selected && !rawText) {
+        showToast('게임 제목을 입력하거나 목록에서 선택해주세요.');
+        return;
+      }
+
+      const target = state.currentGame;
+      const guessName = selected ? selected.name : rawText;
+      const guessAppId = selected ? selected.appid : null;
+
+      let isCorrect = false;
+      if (guessAppId && Number(guessAppId) === Number(target.appid)) {
+        isCorrect = true;
+      } else if (normalizeText(guessName) === normalizeText(target.name)) {
+        isCorrect = true;
+      }
+
+      el.autocompleteList.classList.add('hidden');
+
+      if (isCorrect) {
+        const earned = SCORE_TABLE[state.attemptsUsed] || 200;
+        state.score += earned;
+        state.streak += 1;
+        if (state.streak > state.maxStreakInRun) state.maxStreakInRun = state.streak;
+
+        if (state.score > state.bestScore) {
+          state.bestScore = state.score;
+          localStorage.setItem('stq_gh_best_score', state.bestScore);
+        }
+        if (state.streak > state.bestStreak) {
+          state.bestStreak = state.streak;
+          localStorage.setItem('stq_gh_best_streak', state.bestStreak);
+        }
+
+        finishRound(true, earned);
+      } else {
+        state.wrongGuesses.push({ appid: guessAppId, name: guessName });
+        state.attemptsUsed += 1;
+
+        el.wrongGuessesArea.classList.remove('hidden');
+        const chip = document.createElement('span');
+        chip.className = 'px-2.5 py-1 rounded-md bg-steam-danger/15 border border-steam-danger/40 text-red-300 text-xs font-medium animate-pop';
+        chip.textContent = `✕ ${guessName}`;
+        el.wrongGuessesList.appendChild(chip);
+
+        el.quizCard.classList.remove('animate-shake');
+        void el.quizCard.offsetWidth;
+        el.quizCard.classList.add('animate-shake');
+
+        el.gameInput.value = '';
+        state.selectedGame = null;
+
+        if (state.attemptsUsed >= MAX_ATTEMPTS) {
+          state.streak = 0;
+          finishRound(false, 0);
+        } else {
+          renderRoundState();
+          el.gameInput.focus();
+        }
+      }
+    }
+
+    function giveUpRound() {
+      if (state.roundEnded) return;
+      state.attemptsUsed = MAX_ATTEMPTS;
+      state.streak = 0;
+      finishRound(false, 0);
+    }
+
+    function finishRound(isCorrect, earned) {
+      state.roundEnded = true;
+      const game = state.currentGame;
+      const maxRounds = Math.min(CHALLENGE_ROUNDS, state.allGames.length);
+
+      state.history.push({
+        game,
+        solved: isCorrect,
+        attempts: isCorrect ? state.attemptsUsed + 1 : MAX_ATTEMPTS + 1
+      });
+
+      updateStatsUI();
+      el.inputControls.classList.add('hidden');
+      el.roundResultCard.classList.remove('hidden');
+
+      if (isCorrect) {
+        el.resultBanner.className = 'rounded-xl p-4 flex flex-wrap items-center justify-between gap-3 bg-steam-greenDark/30 border border-steam-green/50';
+        el.resultIcon.textContent = '🎉';
+        el.resultStatus.textContent = `${state.attemptsUsed + 1}차 만에 정답!`;
+        el.resultSubtext.textContent = `+${earned.toLocaleString()}점 획득 (현재 ${state.streak}연승)`;
+      } else {
+        el.resultBanner.className = 'rounded-xl p-4 flex flex-wrap items-center justify-between gap-3 bg-steam-danger/20 border border-steam-danger/50';
+        el.resultIcon.textContent = '😢';
+        el.resultStatus.textContent = '아쉽습니다! 정답을 놓쳤습니다.';
+        el.resultSubtext.textContent = '연속 정답 스트릭이 초기화되었습니다.';
+      }
+
+      el.btnNextRound.textContent = (state.mode === 'challenge' && state.round >= maxRounds)
+        ? '최종 결과 보기 →'
+        : '다음 라운드 →';
+
+      // 정답 상세 카드 채우기
+      setImageWithFallback(el.ansHeaderImg, game.header_image, game.name);
+      el.ansName.textContent = game.name;
+      el.ansDev.textContent = (game.developers && game.developers.length) ? game.developers.join(', ') : '미상';
+      el.ansRelease.textContent = game.release_date || '미상';
+      el.ansSteamLink.href = `https://store.steampowered.com/app/${game.appid}/`;
+      el.ansDesc.textContent = game.short_description || '설명이 없습니다.';
+
+      el.ansTags.innerHTML = '';
+      game.tags.forEach(tag => {
+        const span = document.createElement('span');
+        span.className = 'steam-tag px-2.5 py-1 rounded text-xs font-medium';
+        span.textContent = tag;
+        el.ansTags.appendChild(span);
+      });
+    }
+
+    // =========================================================================
+    // 9. 최종 결과 요약 및 이모지 공유
+    // =========================================================================
+    function getAttemptEmoji(rec) {
+      if (!rec.solved) return '🟥';
+      if (rec.attempts <= 2) return '🟩';
+      return '🟨';
+    }
+
+    function showSummary() {
+      const total = state.history.length;
+      const solvedCount = state.history.filter(h => h.solved).length;
+      const accuracy = total ? Math.round((solvedCount / total) * 100) : 0;
+      const emojiStr = state.history.map(getAttemptEmoji).join('');
+
+      el.sumScore.textContent = `${state.score.toLocaleString()}점`;
+      el.sumAccuracy.textContent = `${accuracy}% (${solvedCount}/${total})`;
+      el.sumStreak.textContent = `${state.maxStreakInRun}🔥`;
+      el.sumEmojiGrid.textContent = emojiStr;
+
+      el.sumHistoryList.innerHTML = '';
+      state.history.forEach((item, idx) => {
+        const row = document.createElement('div');
+        row.className = 'flex items-center justify-between bg-steam-bg/75 px-3.5 py-2.5 rounded-lg border border-white/5 text-xs sm:text-sm';
+        row.innerHTML = `
+          <div class="flex items-center gap-2.5 truncate">
+            <span>${getAttemptEmoji(item)}</span>
+            <span class="text-steam-muted font-mono">#${idx + 1}</span>
+            <span class="font-bold text-white truncate">${item.game.name}</span>
+          </div>
+          <span class="text-xs font-semibold whitespace-nowrap ml-2 ${item.solved ? 'text-steam-green' : 'text-red-400'}">
+            ${item.solved ? `${item.attempts}차 정답` : '실패'}
+          </span>
+        `;
+        el.sumHistoryList.appendChild(row);
+      });
+
+      showScreen('summary');
+    }
+
+    function copyShareResult() {
+      const total = state.history.length;
+      const solvedCount = state.history.filter(h => h.solved).length;
+      const emojiStr = state.history.map(getAttemptEmoji).join('');
+      const badge = state.isSynced ? 'AUTO-SYNCED' : 'DEMO';
+      const text = [
+        `🎮 STEAM TAG QUIZ (${badge})`,
+        `🏆 점수: ${state.score.toLocaleString()}점 (${solvedCount}/${total} 정답)`,
+        `🔥 최고 스트릭: ${state.maxStreakInRun}연승`,
+        ``,
+        `${emojiStr}`
+      ].join('\n');
+      copyTextToClipboard(text, '결과가 클립보드에 복사되었습니다! 📋');
+    }
+
+    // 페이지 로드 시 데이터 초기화
+    initData();
+  </script>
+</body>
+</html>
