@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:53:26.574167+00:00",
+  "updated_at": "2026-12-05T04:58:48.363333+00:00",
   "count": 48,
   "games": [
     {
@@ -31,7 +31,7 @@
       "developers": [
         "Valve"
       ],
-      "release_date": "2013년 7월 10일",
+      "release_date": "2013년 7월 9일",
       "short_description": "매일, 전 세계 수백 만의 플레이어가 백여 명의 도타 영웅 중 하나가 되어 전장에 뛰어듭니다. 10시간을 했든, 1,000시간을 했든 언제나 새롭게 느껴지는 무언가가 있습니다. 정기적인 업데이트로 게임플레이, 기능, 영웅이 끊임없이 진화하는 도타 2는 그 자체의 생명력으로 살아 숨 쉬는 게임입니다.",
       "tags": [
         "무료 플레이",
@@ -230,28 +230,6 @@
       ]
     },
     {
-      "appid": 3240220,
-      "name": "Grand Theft Auto V 인핸스드",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
-      "developers": [
-        "Rockstar North"
-      ],
-      "release_date": "2025년 3월 4일",
-      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
-      "tags": [
-        "오픈 월드",
-        "선정적 콘텐츠",
-        "액션",
-        "멀티플레이어",
-        "범죄",
-        "슈팅",
-        "3인칭",
-        "어드벤처",
-        "1인칭",
-        "레이싱"
-      ]
-    },
-    {
       "appid": 236390,
       "name": "War Thunder",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/09150b32d79fc827c2d24bc7ee200748a3c1e43e/header.jpg?t=1795793702",
@@ -271,6 +249,28 @@
         "제2차 세계 대전",
         "전쟁",
         "군사"
+      ]
+    },
+    {
+      "appid": 3240220,
+      "name": "Grand Theft Auto V 인핸스드",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
+      "developers": [
+        "Rockstar North"
+      ],
+      "release_date": "2025년 3월 4일",
+      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
+      "tags": [
+        "오픈 월드",
+        "선정적 콘텐츠",
+        "액션",
+        "멀티플레이어",
+        "범죄",
+        "슈팅",
+        "3인칭",
+        "어드벤처",
+        "1인칭",
+        "레이싱"
       ]
     },
     {
@@ -315,28 +315,6 @@
         "싱글 플레이어",
         "슈팅",
         "말"
-      ]
-    },
-    {
-      "appid": 1973530,
-      "name": "Limbus Company",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796298951",
-      "developers": [
-        "ProjectMoon"
-      ],
-      "release_date": "2023년 2월 26일",
-      "short_description": "림버스 컴퍼니의 관리자가 되어 12명의 수감자를 이끌고, 폐쇄된 로보토미 코퍼레이션 지부로 들어가 황금가지를 탈환하세요.",
-      "tags": [
-        "풍부한 스토리",
-        "깊은 세계관",
-        "무료 플레이",
-        "턴제 전투",
-        "비주얼 노벨",
-        "턴제 전술",
-        "웅장한 사운드트랙",
-        "싱글 플레이어",
-        "전략",
-        "RPG"
       ]
     },
     {
@@ -398,11 +376,55 @@
         "히어로 슈팅",
         "3인칭 슈팅",
         "슈퍼 히어로",
-        "PvP",
         "선정적 콘텐츠",
+        "PvP",
         "액션",
         "팀 기반",
         "경쟁"
+      ]
+    },
+    {
+      "appid": 1973530,
+      "name": "Limbus Company",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796298951",
+      "developers": [
+        "ProjectMoon"
+      ],
+      "release_date": "2023년 2월 26일",
+      "short_description": "림버스 컴퍼니의 관리자가 되어 12명의 수감자를 이끌고, 폐쇄된 로보토미 코퍼레이션 지부로 들어가 황금가지를 탈환하세요.",
+      "tags": [
+        "풍부한 스토리",
+        "깊은 세계관",
+        "무료 플레이",
+        "턴제 전투",
+        "비주얼 노벨",
+        "턴제 전술",
+        "웅장한 사운드트랙",
+        "싱글 플레이어",
+        "전략",
+        "RPG"
+      ]
+    },
+    {
+      "appid": 252490,
+      "name": "Rust",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+      "developers": [
+        "Facepunch Studios"
+      ],
+      "release_date": "2018년 2월 8일",
+      "short_description": "Rust에서의 목표는 오직 하나, 바로 살아남는 것입니다. 섬의 야생 동물, 다른 주민, 환경, 다른 생존자 모두가 여러분의 목숨을 노립니다. 하루 더 살아남을 수 있다면 수단과 방법을 가리지 마세요.",
+      "tags": [
+        "생존",
+        "크래프팅",
+        "멀티플레이어",
+        "오픈 월드",
+        "오픈 월드 생존 제작",
+        "건설",
+        "PvP",
+        "샌드박스",
+        "어드벤처",
+        "1인칭"
       ]
     },
     {
@@ -517,70 +539,25 @@
       ]
     },
     {
-      "appid": 252490,
-      "name": "Rust",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+      "appid": 2272360,
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796418993",
       "developers": [
-        "Facepunch Studios"
+        "KING Art"
       ],
-      "release_date": "2018년 2월 8일",
-      "short_description": "Rust에서의 목표는 오직 하나, 바로 살아남는 것입니다. 섬의 야생 동물, 다른 주민, 환경, 다른 생존자 모두가 여러분의 목숨을 노립니다. 하루 더 살아남을 수 있다면 수단과 방법을 가리지 마세요.",
+      "release_date": "2026년 12월 3일",
+      "short_description": "한층 더 깊은 만족감을 주는 전략 게임플레이로 RTS 시리즈의 근본으로 회귀합니다. 시리즈 최초로 등장하는 아뎁투스 메카니쿠스를 포함한 Warhammer 40,000의 네 가지 개성 넘치는 진영을 지휘해 보세요! 70개 이상의 장대한 캠페인 임무를 완수하고, 여러 번 다시 플레이하고 싶게 만드는 라스트 스탠드, 스커미시, 멀티플레이어 모드에서 전투를 벌이세요.",
       "tags": [
-        "생존",
-        "크래프팅",
-        "멀티플레이어",
-        "오픈 월드",
-        "오픈 월드 생존 제작",
-        "건설",
-        "PvP",
-        "샌드박스",
-        "어드벤처",
-        "1인칭"
-      ]
-    },
-    {
-      "appid": 440,
-      "name": "Team Fortress 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
-      "developers": [
-        "Valve"
-      ],
-      "release_date": "2007년 10월 10일",
-      "short_description": "다양한 전술적 능력과 뚜렷한 개성을 갖춘 9가지 병과의 캐릭터를 플레이하세요. 끊임없이 업데이트되는 새로운 게임 모드, 맵, 장비 그리고 가장 중요한 모자까지 지금 바로 즐겨보세요!",
-      "tags": [
-        "무료 플레이",
-        "히어로 슈팅",
-        "멀티플레이어",
-        "1인칭 슈팅",
-        "슈팅",
+        "전략",
+        "실시간 전략",
+        "협동",
+        "액션 RTS",
+        "실시간 전술",
+        "3D",
+        "시네마틱",
         "액션",
-        "클래스 기반",
-        "유머",
-        "팀 기반",
-        "1인칭"
-      ]
-    },
-    {
-      "appid": 4080220,
-      "name": "EA SPORTS FC™ 27",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1793610006",
-      "developers": [
-        "EA CANADA",
-        "EA Romania"
-      ],
-      "release_date": "2026년 9월 24일",
-      "short_description": "EA SPORTS FC™ 27의 The World’s Game에 오신 것을 환영합니다. The Grounds에 입장해 스트리트와 스타디움이 만나는 축구 플레이그라운드를 경험해 보세요. 커뮤니티의 피드백을 반영한 혁신을 통해 더욱 현실적인 축구 게임플레이를 구현하여 모든 모드에서 더욱 향상된 컨트롤을 제공합니다.",
-      "tags": [
-        "스포츠",
-        "축구",
-        "멀티플레이어",
-        "싱글 플레이어",
-        "오픈 월드",
-        "로컬 협동",
-        "온라인 협동",
-        "시뮬레이션",
-        "로컬 멀티플레이어",
-        "인공 지능"
+        "외계인",
+        "현실적"
       ]
     },
     {
@@ -628,6 +605,51 @@
       ]
     },
     {
+      "appid": 4080220,
+      "name": "EA SPORTS FC™ 27",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1796407205",
+      "developers": [
+        "EA CANADA",
+        "EA Romania"
+      ],
+      "release_date": "2026년 9월 24일",
+      "short_description": "EA SPORTS FC™ 27의 The World’s Game에 오신 것을 환영합니다. The Grounds에 입장해 스트리트와 스타디움이 만나는 축구 플레이그라운드를 경험해 보세요. 커뮤니티의 피드백을 반영한 혁신을 통해 더욱 현실적인 축구 게임플레이를 구현하여 모든 모드에서 더욱 향상된 컨트롤을 제공합니다.",
+      "tags": [
+        "스포츠",
+        "축구",
+        "멀티플레이어",
+        "싱글 플레이어",
+        "오픈 월드",
+        "로컬 협동",
+        "온라인 협동",
+        "시뮬레이션",
+        "로컬 멀티플레이어",
+        "인공 지능"
+      ]
+    },
+    {
+      "appid": 440,
+      "name": "Team Fortress 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
+      "developers": [
+        "Valve"
+      ],
+      "release_date": "2007년 10월 10일",
+      "short_description": "다양한 전술적 능력과 뚜렷한 개성을 갖춘 9가지 병과의 캐릭터를 플레이하세요. 끊임없이 업데이트되는 새로운 게임 모드, 맵, 장비 그리고 가장 중요한 모자까지 지금 바로 즐겨보세요!",
+      "tags": [
+        "무료 플레이",
+        "히어로 슈팅",
+        "멀티플레이어",
+        "1인칭 슈팅",
+        "슈팅",
+        "액션",
+        "클래스 기반",
+        "유머",
+        "팀 기반",
+        "1인칭"
+      ]
+    },
+    {
       "appid": 438100,
       "name": "VRChat",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1795528802",
@@ -672,47 +694,25 @@
       ]
     },
     {
-      "appid": 322330,
-      "name": "Don't Starve Together",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1793044716",
+      "appid": 550,
+      "name": "Left 4 Dead 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
       "developers": [
-        "Klei Entertainment"
+        "Valve"
       ],
-      "release_date": "2016년 4월 21일",
-      "short_description": "Don't Starve Together는 혹독한 생존 게임인 Don't Starve의 독립형 멀티플레이어 익스팬션입니다.",
+      "release_date": "2009년 11월 16일",
+      "short_description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
       "tags": [
-        "생존",
-        "오픈 월드 생존 제작",
+        "좀비",
+        "협동",
+        "1인칭 슈팅",
         "멀티플레이어",
-        "협동",
-        "오픈 월드",
-        "어드벤처",
-        "크래프팅",
+        "슈팅",
         "온라인 협동",
-        "샌드박스",
-        "초고난도"
-      ]
-    },
-    {
-      "appid": 2272360,
-      "name": "Warhammer 40,000: Dawn of War IV",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796377260",
-      "developers": [
-        "KING Art"
-      ],
-      "release_date": "2026년 12월 3일",
-      "short_description": "한층 더 깊은 만족감을 주는 전략 게임플레이로 RTS 시리즈의 근본으로 회귀합니다. 시리즈 최초로 등장하는 아뎁투스 메카니쿠스를 포함한 Warhammer 40,000의 네 가지 개성 넘치는 진영을 지휘해 보세요! 70개 이상의 장대한 캠페인 임무를 완수하고, 여러 번 다시 플레이하고 싶게 만드는 라스트 스탠드, 스커미시, 멀티플레이어 모드에서 전투를 벌이세요.",
-      "tags": [
-        "전략",
-        "실시간 전략",
-        "협동",
-        "액션 RTS",
-        "실시간 전술",
-        "3D",
-        "시네마틱",
         "액션",
-        "외계인",
-        "현실적"
+        "생존",
+        "공포",
+        "유혈"
       ]
     },
     {
@@ -738,25 +738,25 @@
       ]
     },
     {
-      "appid": 550,
-      "name": "Left 4 Dead 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
+      "appid": 322330,
+      "name": "Don't Starve Together",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1793044716",
       "developers": [
-        "Valve"
+        "Klei Entertainment"
       ],
-      "release_date": "2009년 11월 16일",
-      "short_description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
+      "release_date": "2016년 4월 21일",
+      "short_description": "Don't Starve Together는 혹독한 생존 게임인 Don't Starve의 독립형 멀티플레이어 익스팬션입니다.",
       "tags": [
-        "좀비",
-        "협동",
-        "1인칭 슈팅",
-        "멀티플레이어",
-        "슈팅",
-        "온라인 협동",
-        "액션",
         "생존",
-        "공포",
-        "유혈"
+        "오픈 월드 생존 제작",
+        "멀티플레이어",
+        "협동",
+        "오픈 월드",
+        "어드벤처",
+        "크래프팅",
+        "온라인 협동",
+        "샌드박스",
+        "초고난도"
       ]
     },
     {
@@ -804,91 +804,25 @@
       ]
     },
     {
-      "appid": 1867240,
-      "name": "WARDOGS",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1794488577",
+      "appid": 3419430,
+      "name": "Bongo Cat",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/2e6c93c020fe13d09d8120bb9164ed7cb58f00c5/header.jpg?t=1796136296",
       "developers": [
-        "BULKHEAD"
+        "Irox Games"
       ],
-      "release_date": "2026년 9월 10일",
-      "short_description": "WARDOGS는 최대 100명의 플레이어가 참가하는 대규모 밀리터리 샌드박스 FPS이며 전술적인 교전, 제병합동 전투와 건축 및 파괴 메커니즘을 결합한 게임입니다.",
+      "release_date": "2025년 3월 5일",
+      "short_description": "Bongo Cat은 당신의 도움이 필요합니다. Bongo Cat에게는 더 많은 모자가 필요해요!!! 당신이 키를 누를 때 마다 Bongo Cat은 작업 표시줄을 때릴 겁니다. 더 많은 포인트를 모으기 위해 키보드를 누르고, 마우스를 누르고, 게임을 하고, 업무를 보세요. 어떤 모자를 얻게 될까요?",
       "tags": [
-        "앞서 해보기",
-        "1인칭 슈팅",
-        "군사",
-        "멀티플레이어",
-        "액션",
-        "전술",
-        "PvP",
-        "슈팅",
-        "현실적",
-        "전투"
-      ]
-    },
-    {
-      "appid": 960090,
-      "name": "Bloons TD 6",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/header.jpg?t=1782123772",
-      "developers": [
-        "Ninja Kiwi"
-      ],
-      "release_date": "2018년 12월 17일",
-      "short_description": "공전의 히트를 기록한 타워 디펜스 게임",
-      "tags": [
-        "타워 디펜스",
-        "전략",
-        "멀티플레이어",
-        "싱글 플레이어",
-        "온라인 협동",
-        "협동",
-        "전체 이용가",
-        "캐주얼",
-        "3D",
-        "만화 같은"
-      ]
-    },
-    {
-      "appid": 1086940,
-      "name": "Baldur's Gate 3",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
-      "developers": [
-        "Larian Studios"
-      ],
-      "release_date": "2023년 8월 3일",
-      "short_description": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
-      "tags": [
-        "RPG",
+        "데스크톱 컴패니언",
+        "무료 플레이",
+        "고양이",
+        "귀여운",
+        "아이들러",
+        "타자",
         "캐릭터 커스터마이즈",
-        "선택의 중요성",
-        "턴제 전투",
-        "풍부한 스토리",
-        "선정적 콘텐츠",
-        "CRPG",
-        "판타지",
-        "어드벤처",
-        "로맨스"
-      ]
-    },
-    {
-      "appid": 1808500,
-      "name": "ARC Raiders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
-      "developers": [
-        "Embark Studios"
-      ],
-      "release_date": "2025년 10월 30일",
-      "short_description": "ARC Raiders는 아크라 불리는 미지의 머신들에게 침공당한 위험천만한 미래 지구를 배경으로 하는 멀티플레이어 구출 어드벤처 게임입니다.",
-      "tags": [
-        "익스트랙션 슈터",
-        "멀티플레이어",
-        "PvE",
-        "PvP",
-        "3인칭 슈팅",
-        "슈팅",
-        "온라인 협동",
-        "포스트아포칼립스",
-        "생존",
-        "공상과학"
+        "캐주얼",
+        "2D",
+        "인크리멘탈"
       ]
     },
     {
@@ -936,25 +870,25 @@
       ]
     },
     {
-      "appid": 252950,
-      "name": "Rocket League®",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/3abd9ab079c8896a4762dbe34a853d89b7f704df/header_alt_assets_17.jpg?t=1791210513",
+      "appid": 1449850,
+      "name": "Yu-Gi-Oh! Master Duel",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/c3f87e2374fab93f9f05661493bdf4e43ea70776/header.jpg?t=1793252158",
       "developers": [
-        "Psyonix LLC"
+        "KONAMI"
       ],
-      "release_date": "2015년 7월 6일",
-      "short_description": "수많은 팬을 거느리는 Supersonic Acrobatic Rocket-Powered Battle-Cars의 물리 기반 게임 속편에서 다시 한번 축구와 드라이빙이 만납니다!",
+      "release_date": "2022년 1월 18일",
+      "short_description": "사상 최고봉의 디지털 카드 게임으로!",
       "tags": [
+        "카드 게임",
+        "무료 플레이",
+        "트레이딩 카드 게임",
+        "전략",
         "멀티플레이어",
-        "축구",
-        "경쟁",
-        "스포츠",
-        "레이싱",
-        "팀 기반",
-        "온라인 협동",
-        "미식축구",
-        "빠른 진행",
-        "협동"
+        "PvP",
+        "애니메이션",
+        "카드 배틀",
+        "턴제 전술",
+        "시뮬레이션"
       ]
     },
     {
@@ -980,69 +914,113 @@
       ]
     },
     {
-      "appid": 4348910,
-      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/837d8597c8e8f6c8f75c4b35fc435d780803a922/header.jpg?t=1795024727",
+      "appid": 1867240,
+      "name": "WARDOGS",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1794488577",
       "developers": [
-        "Questing Goose Studio"
+        "BULKHEAD"
       ],
-      "release_date": "2026년 10월 28일",
-      "short_description": "Probably Stolen은 디스토피아 우주정거장에서 펼쳐지는 사이버펑크 가게 경영 시뮬레이터입니다. 출처가 의심스러운 상품을 제작하고 거래하고 밀수하며, 세력들의 충성도를 관리하고, 사업을 유지하기 위해 선을 어디까지 넘을지 결정하세요. 올라가는 임대료가 목을 조이기 전에 충분히 벌어서 가게를 매입하세요.",
+      "release_date": "2026년 9월 10일",
+      "short_description": "WARDOGS는 최대 100명의 플레이어가 참가하는 대규모 밀리터리 샌드박스 FPS이며 전술적인 교전, 제병합동 전투와 건축 및 파괴 메커니즘을 결합한 게임입니다.",
       "tags": [
-        "가게 운영",
-        "시뮬레이션",
-        "거래",
-        "사이버펑크",
-        "경영",
-        "인벤토리 관리",
-        "크래프팅",
-        "경제",
-        "직업 시뮬레이션",
-        "선택의 중요성"
+        "앞서 해보기",
+        "1인칭 슈팅",
+        "군사",
+        "멀티플레이어",
+        "액션",
+        "전술",
+        "PvP",
+        "슈팅",
+        "현실적",
+        "전투"
       ]
     },
     {
-      "appid": 1449850,
-      "name": "Yu-Gi-Oh! Master Duel",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/c3f87e2374fab93f9f05661493bdf4e43ea70776/header.jpg?t=1793252158",
+      "appid": 1086940,
+      "name": "Baldur's Gate 3",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
       "developers": [
-        "KONAMI"
+        "Larian Studios"
       ],
-      "release_date": "2022년 1월 18일",
-      "short_description": "사상 최고봉의 디지털 카드 게임으로!",
+      "release_date": "2023년 8월 3일",
+      "short_description": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
       "tags": [
-        "카드 게임",
-        "무료 플레이",
-        "트레이딩 카드 게임",
+        "RPG",
+        "캐릭터 커스터마이즈",
+        "선택의 중요성",
+        "턴제 전투",
+        "풍부한 스토리",
+        "선정적 콘텐츠",
+        "CRPG",
+        "판타지",
+        "어드벤처",
+        "로맨스"
+      ]
+    },
+    {
+      "appid": 1808500,
+      "name": "ARC Raiders",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
+      "developers": [
+        "Embark Studios"
+      ],
+      "release_date": "2025년 10월 30일",
+      "short_description": "ARC Raiders는 아크라 불리는 미지의 머신들에게 침공당한 위험천만한 미래 지구를 배경으로 하는 멀티플레이어 구출 어드벤처 게임입니다.",
+      "tags": [
+        "익스트랙션 슈터",
+        "멀티플레이어",
+        "PvE",
+        "PvP",
+        "3인칭 슈팅",
+        "슈팅",
+        "온라인 협동",
+        "포스트아포칼립스",
+        "생존",
+        "공상과학"
+      ]
+    },
+    {
+      "appid": 252950,
+      "name": "Rocket League®",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/3abd9ab079c8896a4762dbe34a853d89b7f704df/header_alt_assets_17.jpg?t=1791210513",
+      "developers": [
+        "Psyonix LLC"
+      ],
+      "release_date": "2015년 7월 6일",
+      "short_description": "수많은 팬을 거느리는 Supersonic Acrobatic Rocket-Powered Battle-Cars의 물리 기반 게임 속편에서 다시 한번 축구와 드라이빙이 만납니다!",
+      "tags": [
+        "멀티플레이어",
+        "축구",
+        "경쟁",
+        "스포츠",
+        "레이싱",
+        "팀 기반",
+        "온라인 협동",
+        "미식축구",
+        "빠른 진행",
+        "협동"
+      ]
+    },
+    {
+      "appid": 960090,
+      "name": "Bloons TD 6",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/header.jpg?t=1782123772",
+      "developers": [
+        "Ninja Kiwi"
+      ],
+      "release_date": "2018년 12월 17일",
+      "short_description": "공전의 히트를 기록한 타워 디펜스 게임",
+      "tags": [
+        "타워 디펜스",
         "전략",
         "멀티플레이어",
-        "PvP",
-        "애니메이션",
-        "카드 배틀",
-        "턴제 전술",
-        "시뮬레이션"
-      ]
-    },
-    {
-      "appid": 108600,
-      "name": "Project Zomboid",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-      "developers": [
-        "The Indie Stone"
-      ],
-      "release_date": "2013년 11월 8일",
-      "short_description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite..",
-      "tags": [
-        "생존",
-        "좀비",
-        "오픈 월드",
-        "멀티플레이어",
-        "오픈 월드 생존 제작",
-        "샌드박스",
-        "포스트아포칼립스",
+        "싱글 플레이어",
+        "온라인 협동",
         "협동",
-        "크래프팅",
-        "건설"
+        "전체 이용가",
+        "캐주얼",
+        "3D",
+        "만화 같은"
       ]
     },
     {
@@ -1065,6 +1043,28 @@
         "1인칭",
         "싱글 플레이어",
         "1인칭 슈팅"
+      ]
+    },
+    {
+      "appid": 552990,
+      "name": "World of Warships",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/ff9ff26d35b84845cf97e2d1a8b6d3f7353811e0/header.jpg?t=1796389398",
+      "developers": [
+        "Wargaming Group Limited"
+      ],
+      "release_date": "2017년 11월 15일",
+      "short_description": "기습에 능한 구축함부터 거함거포의 상징인 전함 등 20세기 초반부터 등장한 800척의 다양한 군함을 직접 운용하여 치열한 해상 전투가 벌어지는 전장에 참전할 수 있는 기회를 놓치지 마십시오. 취향에 따라 군함 외관을 장식하고 강화 장치를 장착하여 해상을 정복해 보십시오!",
+      "tags": [
+        "해상 전투",
+        "해군",
+        "제2차 세계 대전",
+        "MMO",
+        "턴제 전투",
+        "역사",
+        "현실적",
+        "군사",
+        "전쟁",
+        "전략"
       ]
     }
   ]
