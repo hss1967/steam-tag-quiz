@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T04:57:24.750094+00:00",
+  "updated_at": "2026-12-08T08:53:06.258514+00:00",
   "count": 48,
   "games": [
     {
@@ -179,28 +179,6 @@
       ]
     },
     {
-      "appid": 359550,
-      "name": "톰 클랜시의 레인보우식스 시즈",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796294343",
-      "developers": [
-        "Ubisoft Montreal"
-      ],
-      "release_date": "2015년 12월 1일",
-      "short_description": "톰 클랜시의 레인보우식스 시즈는 탁월한 계획과 기술이 승부를 좌우하는 전술적인 정예 팀 기반 슈팅 게임입니다.",
-      "tags": [
-        "1인칭 슈팅",
-        "PvP",
-        "멀티플레이어",
-        "슈팅",
-        "전술",
-        "e스포츠",
-        "경쟁",
-        "온라인 협동",
-        "액션",
-        "히어로 슈팅"
-      ]
-    },
-    {
       "appid": 1938090,
       "name": "콜 오브 듀티®",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/00ee0d1f8e6f3d351695d0d70603afd3eecd68bf/header_koreana.jpg?t=1794591176",
@@ -230,6 +208,28 @@
       ]
     },
     {
+      "appid": 359550,
+      "name": "톰 클랜시의 레인보우식스 시즈",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796294343",
+      "developers": [
+        "Ubisoft Montreal"
+      ],
+      "release_date": "2015년 12월 1일",
+      "short_description": "톰 클랜시의 레인보우식스 시즈는 탁월한 계획과 기술이 승부를 좌우하는 전술적인 정예 팀 기반 슈팅 게임입니다.",
+      "tags": [
+        "1인칭 슈팅",
+        "PvP",
+        "멀티플레이어",
+        "슈팅",
+        "전술",
+        "e스포츠",
+        "경쟁",
+        "온라인 협동",
+        "액션",
+        "히어로 슈팅"
+      ]
+    },
+    {
       "appid": 236390,
       "name": "War Thunder",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/09150b32d79fc827c2d24bc7ee200748a3c1e43e/header.jpg?t=1795793702",
@@ -249,28 +249,6 @@
         "제2차 세계 대전",
         "전쟁",
         "군사"
-      ]
-    },
-    {
-      "appid": 3240220,
-      "name": "Grand Theft Auto V 인핸스드",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
-      "developers": [
-        "Rockstar North"
-      ],
-      "release_date": "2025년 3월 4일",
-      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
-      "tags": [
-        "오픈 월드",
-        "선정적 콘텐츠",
-        "액션",
-        "멀티플레이어",
-        "범죄",
-        "슈팅",
-        "3인칭",
-        "어드벤처",
-        "1인칭",
-        "레이싱"
       ]
     },
     {
@@ -318,6 +296,50 @@
       ]
     },
     {
+      "appid": 3240220,
+      "name": "Grand Theft Auto V 인핸스드",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
+      "developers": [
+        "Rockstar North"
+      ],
+      "release_date": "2025년 3월 4일",
+      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
+      "tags": [
+        "오픈 월드",
+        "선정적 콘텐츠",
+        "액션",
+        "멀티플레이어",
+        "범죄",
+        "슈팅",
+        "3인칭",
+        "어드벤처",
+        "1인칭",
+        "레이싱"
+      ]
+    },
+    {
+      "appid": 381210,
+      "name": "Dead by Daylight",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/c5cf48bd5676caa7e505ef7e552598d2a01effcd/header_alt_assets_11.jpg?t=1796321605",
+      "developers": [
+        "Behaviour Interactive Inc."
+      ],
+      "release_date": "2016년 6월 14일",
+      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
+      "tags": [
+        "공포",
+        "멀티플레이어",
+        "생존 공포",
+        "유혈",
+        "온라인 협동",
+        "협동",
+        "생존",
+        "팀 기반",
+        "폭력",
+        "3인칭"
+      ]
+    },
+    {
       "appid": 2767030,
       "name": "마블 라이벌즈",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/7478b178af13d5ca22214631366b08e867f7f9b0/header_alt_assets_11.jpg?t=1796112012",
@@ -362,31 +384,9 @@
       ]
     },
     {
-      "appid": 381210,
-      "name": "Dead by Daylight",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/c5cf48bd5676caa7e505ef7e552598d2a01effcd/header_alt_assets_11.jpg?t=1796321605",
-      "developers": [
-        "Behaviour Interactive Inc."
-      ],
-      "release_date": "2016년 6월 14일",
-      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
-      "tags": [
-        "공포",
-        "멀티플레이어",
-        "생존 공포",
-        "유혈",
-        "온라인 협동",
-        "협동",
-        "생존",
-        "팀 기반",
-        "폭력",
-        "3인칭"
-      ]
-    },
-    {
       "appid": 1973530,
       "name": "Limbus Company",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796298951",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596",
       "developers": [
         "ProjectMoon"
       ],
@@ -403,6 +403,28 @@
         "싱글 플레이어",
         "전략",
         "RPG"
+      ]
+    },
+    {
+      "appid": 230410,
+      "name": "Warframe",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/1a3e7c2a05ce4e5cad5ac4c7e858cf5b0934704e/header.jpg?t=1794847104",
+      "developers": [
+        "Digital Extremes"
+      ],
+      "release_date": "2013년 3월 25일",
+      "short_description": "이 스토리 중심의 부분 유료 온라인 액션 게임에서 그 누구도 멈출 수 없는 강력한 전사로 깨어나 동료들과 함께 싸움에 임하세요. 여러 행성에 걸쳐 뻗어나가는 성계 이곳저곳에서 전쟁을 벌이는 세력들과 맞서며, 신비로운 인물, 로터스의 안내에 따르며 워프레임을 레벨업하고, 파괴적인 화력을 가진 무기고를 쌓아올리고, 이 짜릿한, 전혀 새로운 장르의 3인칭 전투 경험 속의 거대한 오픈 월드에서 여러분의 진짜 잠재력을 불러일으키세요.",
+      "tags": [
+        "무료 플레이",
+        "약탈 슈팅",
+        "액션 RPG",
+        "3인칭 슈팅",
+        "액션",
+        "RPG",
+        "3인칭",
+        "MMO",
+        "온라인 협동",
+        "캐릭터 커스터마이즈"
       ]
     },
     {
@@ -428,47 +450,26 @@
       ]
     },
     {
-      "appid": 4115450,
-      "name": "Phantom Blade Zero",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
+      "appid": 250900,
+      "name": "The Binding of Isaac: Rebirth",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365",
       "developers": [
-        "S-GAME Studio"
+        "Nicalis, Inc.",
+        "Edmund McMillen"
       ],
-      "release_date": "2026년 10월 28일",
-      "short_description": "「팬텀 블레이드 제로」는 S-GAME이 개발, 발행하고 언리얼 엔진5로 제작된 다크 무협 ARPG입니다. 치명상을 입은 검객에게 남은 시간 단 66일. 죽음의 도주에서 무림의 거대한 음모를 밝혀내고, 규율이 무너진 혼돈 속에서 무도를 증명하고 자아와 진실을 되찾으세요.",
+      "release_date": "2014년 11월 4일",
+      "short_description": "The Binding of Isaac: Rebirth is a randomly generated action RPG shooter with heavy Rogue-like elements. Following Isaac on his journey players will find bizarre treasures that change Isaac’s form giving him super human abilities and enabling him to fight off droves of mysterious creatures, discover secrets and fight his way to safety.",
       "tags": [
-        "액션 RPG",
-        "무협",
-        "무술",
-        "액션",
-        "핵 앤 슬래시",
+        "액션 로그라이크",
+        "로그라이크",
+        "인디",
+        "리플레이 가치",
+        "초고난도",
+        "픽셀 그래픽",
+        "던전 크롤러",
+        "웅장한 사운드트랙",
         "싱글 플레이어",
-        "소울라이크",
-        "다크 판타지",
-        "전투",
-        "3인칭"
-      ]
-    },
-    {
-      "appid": 230410,
-      "name": "Warframe",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/1a3e7c2a05ce4e5cad5ac4c7e858cf5b0934704e/header.jpg?t=1794847104",
-      "developers": [
-        "Digital Extremes"
-      ],
-      "release_date": "2013년 3월 25일",
-      "short_description": "이 스토리 중심의 부분 유료 온라인 액션 게임에서 그 누구도 멈출 수 없는 강력한 전사로 깨어나 동료들과 함께 싸움에 임하세요. 여러 행성에 걸쳐 뻗어나가는 성계 이곳저곳에서 전쟁을 벌이는 세력들과 맞서며, 신비로운 인물, 로터스의 안내에 따르며 워프레임을 레벨업하고, 파괴적인 화력을 가진 무기고를 쌓아올리고, 이 짜릿한, 전혀 새로운 장르의 3인칭 전투 경험 속의 거대한 오픈 월드에서 여러분의 진짜 잠재력을 불러일으키세요.",
-      "tags": [
-        "무료 플레이",
-        "약탈 슈팅",
-        "액션 RPG",
-        "3인칭 슈팅",
-        "액션",
-        "RPG",
-        "3인칭",
-        "MMO",
-        "온라인 협동",
-        "캐릭터 커스터마이즈"
+        "어두운"
       ]
     },
     {
@@ -516,26 +517,25 @@
       ]
     },
     {
-      "appid": 250900,
-      "name": "The Binding of Isaac: Rebirth",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365",
+      "appid": 4115450,
+      "name": "Phantom Blade Zero",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
       "developers": [
-        "Nicalis, Inc.",
-        "Edmund McMillen"
+        "S-GAME Studio"
       ],
-      "release_date": "2014년 11월 4일",
-      "short_description": "The Binding of Isaac: Rebirth is a randomly generated action RPG shooter with heavy Rogue-like elements. Following Isaac on his journey players will find bizarre treasures that change Isaac’s form giving him super human abilities and enabling him to fight off droves of mysterious creatures, discover secrets and fight his way to safety.",
+      "release_date": "2026년 10월 28일",
+      "short_description": "「팬텀 블레이드 제로」는 S-GAME이 개발, 발행하고 언리얼 엔진5로 제작된 다크 무협 ARPG입니다. 치명상을 입은 검객에게 남은 시간 단 66일. 죽음의 도주에서 무림의 거대한 음모를 밝혀내고, 규율이 무너진 혼돈 속에서 무도를 증명하고 자아와 진실을 되찾으세요.",
       "tags": [
-        "액션 로그라이크",
-        "로그라이크",
-        "인디",
-        "리플레이 가치",
-        "초고난도",
-        "픽셀 그래픽",
-        "던전 크롤러",
-        "웅장한 사운드트랙",
+        "액션 RPG",
+        "무협",
+        "무술",
+        "액션",
+        "핵 앤 슬래시",
         "싱글 플레이어",
-        "어두운"
+        "소울라이크",
+        "다크 판타지",
+        "전투",
+        "3인칭"
       ]
     },
     {
@@ -558,94 +558,6 @@
         "크래프팅",
         "건설",
         "탐험"
-      ]
-    },
-    {
-      "appid": 227300,
-      "name": "Euro Truck Simulator 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1796222631",
-      "developers": [
-        "SCS Software"
-      ],
-      "release_date": "2012년 10월 12일",
-      "short_description": "도로의 왕이 되어 인상적인 거리를 가로질러 중요한 화물을 배달하는 트럭 운전사가 되어 유럽을 여행하세요! 탐험할 도시가 수십 개나 되므로, 당신의 인내심, 기술, 속도가 모두 한계에 도달할 것입니다.",
-      "tags": [
-        "운전",
-        "교통 수단",
-        "시뮬레이션",
-        "오픈 월드",
-        "자동차 시뮬레이션",
-        "현실적",
-        "모드 가능",
-        "릴랙싱",
-        "탐험",
-        "경제"
-      ]
-    },
-    {
-      "appid": 2272360,
-      "name": "Warhammer 40,000: Dawn of War IV",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796418993",
-      "developers": [
-        "KING Art"
-      ],
-      "release_date": "2026년 12월 3일",
-      "short_description": "한층 더 깊은 만족감을 주는 전략 게임플레이로 RTS 시리즈의 근본으로 회귀합니다. 시리즈 최초로 등장하는 아뎁투스 메카니쿠스를 포함한 Warhammer 40,000의 네 가지 개성 넘치는 진영을 지휘해 보세요! 70개 이상의 장대한 캠페인 임무를 완수하고, 여러 번 다시 플레이하고 싶게 만드는 라스트 스탠드, 스커미시, 멀티플레이어 모드에서 전투를 벌이세요.",
-      "tags": [
-        "전략",
-        "실시간 전략",
-        "협동",
-        "액션 RTS",
-        "실시간 전술",
-        "3D",
-        "시네마틱",
-        "액션",
-        "외계인",
-        "현실적"
-      ]
-    },
-    {
-      "appid": 438100,
-      "name": "VRChat",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1795528802",
-      "developers": [
-        "VRChat Inc."
-      ],
-      "release_date": "2017년 2월 1일",
-      "short_description": "Join our growing community as you explore, play, and help craft the future of social VR. Create worlds and custom avatars. Welcome to VRChat.",
-      "tags": [
-        "VR",
-        "무료 플레이",
-        "멀티플레이어",
-        "애니메이션",
-        "밈",
-        "유머",
-        "MMO",
-        "1인칭",
-        "오픈 월드",
-        "앞서 해보기"
-      ]
-    },
-    {
-      "appid": 550,
-      "name": "Left 4 Dead 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
-      "developers": [
-        "Valve"
-      ],
-      "release_date": "2009년 11월 16일",
-      "short_description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
-      "tags": [
-        "좀비",
-        "협동",
-        "1인칭 슈팅",
-        "멀티플레이어",
-        "슈팅",
-        "온라인 협동",
-        "액션",
-        "생존",
-        "공포",
-        "유혈"
       ]
     },
     {
@@ -672,47 +584,69 @@
       ]
     },
     {
-      "appid": 2807960,
-      "name": "Battlefield™ 6",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1794834044",
+      "appid": 2272360,
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796659705",
       "developers": [
-        "Battlefield Studios"
+        "KING Art"
       ],
-      "release_date": "2025년 10월 10일",
-      "short_description": "최고의 전면전을 경험하세요. 전차, 전투기, 거대한 병기로 가득한 전쟁에서 가장 치명적인 무기는 여러분의 분대입니다.",
+      "release_date": "2026년 12월 3일",
+      "short_description": "한층 더 깊은 만족감을 주는 전략 게임플레이로 RTS 시리즈의 근본으로 회귀합니다. 시리즈 최초로 등장하는 아뎁투스 메카니쿠스를 포함한 Warhammer 40,000의 네 가지 개성 넘치는 진영을 지휘해 보세요! 70개 이상의 장대한 캠페인 임무를 완수하고, 여러 번 다시 플레이하고 싶게 만드는 라스트 스탠드, 스커미시, 멀티플레이어 모드에서 전투를 벌이세요.",
       "tags": [
-        "멀티플레이어",
-        "1인칭 슈팅",
-        "군사",
-        "싱글 플레이어",
-        "슈팅",
+        "전략",
+        "실시간 전략",
+        "협동",
+        "액션 RTS",
+        "실시간 전술",
+        "3D",
+        "시네마틱",
         "액션",
-        "전쟁",
-        "현대",
-        "전투",
-        "배틀 로얄"
+        "외계인",
+        "현실적"
       ]
     },
     {
-      "appid": 2507950,
-      "name": "Delta Force",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1796177710",
+      "appid": 438100,
+      "name": "VRChat",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1796663735",
       "developers": [
-        "Team Jade"
+        "VRChat Inc."
       ],
-      "release_date": "2024년 12월 4일",
-      "short_description": "차세대 전술 사격 게임의 새로운 기준. 엘리트 오퍼레이터가 되어 전용 무기를 커스터마이징하고, 치열한 익스트랙션과 웅장한 전면전을 넘나들며 극한의 임무를 수행하십시오.",
+      "release_date": "2017년 2월 1일",
+      "short_description": "Join our growing community as you explore, play, and help craft the future of social VR. Create worlds and custom avatars. Welcome to VRChat.",
       "tags": [
+        "VR",
         "무료 플레이",
-        "1인칭 슈팅",
         "멀티플레이어",
-        "익스트랙션 슈터",
+        "애니메이션",
+        "밈",
+        "유머",
         "MMO",
-        "싱글 플레이어",
-        "슈팅",
-        "온라인 협동",
-        "액션",
-        "총 커스터마이즈"
+        "1인칭",
+        "오픈 월드",
+        "앞서 해보기"
+      ]
+    },
+    {
+      "appid": 227300,
+      "name": "Euro Truck Simulator 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1796640432",
+      "developers": [
+        "SCS Software"
+      ],
+      "release_date": "2012년 10월 12일",
+      "short_description": "도로의 왕이 되어 인상적인 거리를 가로질러 중요한 화물을 배달하는 트럭 운전사가 되어 유럽을 여행하세요! 탐험할 도시가 수십 개나 되므로, 당신의 인내심, 기술, 속도가 모두 한계에 도달할 것입니다.",
+      "tags": [
+        "운전",
+        "교통 수단",
+        "시뮬레이션",
+        "오픈 월드",
+        "자동차 시뮬레이션",
+        "현실적",
+        "모드 가능",
+        "릴랙싱",
+        "탐험",
+        "경제"
       ]
     },
     {
@@ -738,25 +672,69 @@
       ]
     },
     {
-      "appid": 3241660,
-      "name": "R.E.P.O.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1793278962",
+      "appid": 2507950,
+      "name": "Delta Force",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1796177710",
       "developers": [
-        "semiwork"
+        "Team Jade"
       ],
-      "release_date": "2025년 2월 26일",
-      "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
+      "release_date": "2024년 12월 4일",
+      "short_description": "차세대 전술 사격 게임의 새로운 기준. 엘리트 오퍼레이터가 되어 전용 무기를 커스터마이징하고, 치열한 익스트랙션과 웅장한 전면전을 넘나들며 극한의 임무를 수행하십시오.",
       "tags": [
-        "공포",
-        "온라인 협동",
+        "무료 플레이",
+        "1인칭 슈팅",
         "멀티플레이어",
-        "코미디",
+        "익스트랙션 슈터",
+        "MMO",
+        "싱글 플레이어",
+        "슈팅",
+        "온라인 협동",
+        "액션",
+        "총 커스터마이즈"
+      ]
+    },
+    {
+      "appid": 550,
+      "name": "Left 4 Dead 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
+      "developers": [
+        "Valve"
+      ],
+      "release_date": "2009년 11월 16일",
+      "short_description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
+      "tags": [
+        "좀비",
         "협동",
-        "물리",
-        "1인칭",
-        "3D",
-        "잠입",
-        "생존"
+        "1인칭 슈팅",
+        "멀티플레이어",
+        "슈팅",
+        "온라인 협동",
+        "액션",
+        "생존",
+        "공포",
+        "유혈"
+      ]
+    },
+    {
+      "appid": 2807960,
+      "name": "Battlefield™ 6",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1794834044",
+      "developers": [
+        "Battlefield Studios"
+      ],
+      "release_date": "2025년 10월 10일",
+      "short_description": "최고의 전면전을 경험하세요. 전차, 전투기, 거대한 병기로 가득한 전쟁에서 가장 치명적인 무기는 여러분의 분대입니다.",
+      "tags": [
+        "멀티플레이어",
+        "1인칭 슈팅",
+        "군사",
+        "싱글 플레이어",
+        "슈팅",
+        "액션",
+        "전쟁",
+        "현대",
+        "전투",
+        "배틀 로얄"
       ]
     },
     {
@@ -819,76 +797,32 @@
         "턴제 전투",
         "풍부한 스토리",
         "선정적 콘텐츠",
-        "판타지",
         "CRPG",
+        "판타지",
         "어드벤처",
         "로맨스"
       ]
     },
     {
-      "appid": 284160,
-      "name": "BeamNG.drive",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1792417797",
+      "appid": 3241660,
+      "name": "R.E.P.O.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1793278962",
       "developers": [
-        "BeamNG"
+        "semiwork"
       ],
-      "release_date": "2015년 5월 29일",
-      "short_description": "뭐든지 할 수 있는 동적 소프트 보디 물리 시뮬레이터입니다.",
+      "release_date": "2025년 2월 26일",
+      "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
       "tags": [
-        "시뮬레이션",
-        "운전",
+        "공포",
+        "온라인 협동",
+        "멀티플레이어",
+        "코미디",
+        "협동",
         "물리",
-        "현실적",
-        "파괴",
-        "자동차 시뮬레이션",
-        "샌드박스",
-        "오픈 월드",
-        "레이싱",
-        "멀티플레이어"
-      ]
-    },
-    {
-      "appid": 1867240,
-      "name": "WARDOGS",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1794488577",
-      "developers": [
-        "BULKHEAD"
-      ],
-      "release_date": "2026년 9월 10일",
-      "short_description": "WARDOGS는 최대 100명의 플레이어가 참가하는 대규모 밀리터리 샌드박스 FPS이며 전술적인 교전, 제병합동 전투와 건축 및 파괴 메커니즘을 결합한 게임입니다.",
-      "tags": [
-        "앞서 해보기",
-        "1인칭 슈팅",
-        "군사",
-        "멀티플레이어",
-        "액션",
-        "전술",
-        "PvP",
-        "현실적",
-        "슈팅",
-        "전투"
-      ]
-    },
-    {
-      "appid": 394360,
-      "name": "Hearts of Iron IV",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1795531455",
-      "developers": [
-        "Paradox Development Studio"
-      ],
-      "release_date": "2016년 6월 6일",
-      "short_description": "Victory is at your fingertips! Your ability to lead your nation is your supreme weapon, the strategy game Hearts of Iron IV lets you take command of any nation in World War II; the most engaging conflict in world history.",
-      "tags": [
-        "전략",
-        "제2차 세계 대전",
-        "대전략",
-        "전쟁",
-        "역사",
-        "군사",
-        "대체 역사",
-        "멀티플레이어",
-        "시뮬레이션",
-        "전술"
+        "1인칭",
+        "3D",
+        "잠입",
+        "생존"
       ]
     },
     {
@@ -911,6 +845,28 @@
         "MMO",
         "격투",
         "생존"
+      ]
+    },
+    {
+      "appid": 1867240,
+      "name": "WARDOGS",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1794488577",
+      "developers": [
+        "BULKHEAD"
+      ],
+      "release_date": "2026년 9월 10일",
+      "short_description": "WARDOGS는 최대 100명의 플레이어가 참가하는 대규모 밀리터리 샌드박스 FPS이며 전술적인 교전, 제병합동 전투와 건축 및 파괴 메커니즘을 결합한 게임입니다.",
+      "tags": [
+        "앞서 해보기",
+        "1인칭 슈팅",
+        "군사",
+        "멀티플레이어",
+        "액션",
+        "전술",
+        "PvP",
+        "현실적",
+        "슈팅",
+        "전투"
       ]
     },
     {
@@ -938,7 +894,7 @@
     {
       "appid": 1808500,
       "name": "ARC Raiders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1796713175",
       "developers": [
         "Embark Studios"
       ],
@@ -947,36 +903,14 @@
       "tags": [
         "익스트랙션 슈터",
         "멀티플레이어",
-        "PvE",
         "PvP",
+        "PvE",
         "3인칭 슈팅",
         "슈팅",
         "온라인 협동",
         "포스트아포칼립스",
         "생존",
         "공상과학"
-      ]
-    },
-    {
-      "appid": 4000,
-      "name": "Garry's Mod",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1796336837",
-      "developers": [
-        "Facepunch Studios"
-      ],
-      "release_date": "2006년 11월 29일",
-      "short_description": "Garry's Mod is a physics sandbox. There aren't any predefined aims or goals. We give you the tools and leave you to play.",
-      "tags": [
-        "샌드박스",
-        "모드 가능",
-        "멀티플레이어",
-        "물리",
-        "건설",
-        "유머",
-        "캐주얼",
-        "1인칭",
-        "싱글 플레이어",
-        "1인칭 슈팅"
       ]
     },
     {
@@ -1002,6 +936,28 @@
       ]
     },
     {
+      "appid": 284160,
+      "name": "BeamNG.drive",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1792417797",
+      "developers": [
+        "BeamNG"
+      ],
+      "release_date": "2015년 5월 29일",
+      "short_description": "뭐든지 할 수 있는 동적 소프트 보디 물리 시뮬레이터입니다.",
+      "tags": [
+        "시뮬레이션",
+        "운전",
+        "물리",
+        "현실적",
+        "파괴",
+        "자동차 시뮬레이션",
+        "샌드박스",
+        "오픈 월드",
+        "레이싱",
+        "멀티플레이어"
+      ]
+    },
+    {
       "appid": 252950,
       "name": "Rocket League®",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/3abd9ab079c8896a4762dbe34a853d89b7f704df/header_alt_assets_17.jpg?t=1791210513",
@@ -1021,6 +977,50 @@
         "미식축구",
         "빠른 진행",
         "협동"
+      ]
+    },
+    {
+      "appid": 394360,
+      "name": "Hearts of Iron IV",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1795531455",
+      "developers": [
+        "Paradox Development Studio"
+      ],
+      "release_date": "2016년 6월 6일",
+      "short_description": "Victory is at your fingertips! Your ability to lead your nation is your supreme weapon, the strategy game Hearts of Iron IV lets you take command of any nation in World War II; the most engaging conflict in world history.",
+      "tags": [
+        "전략",
+        "제2차 세계 대전",
+        "대전략",
+        "전쟁",
+        "역사",
+        "군사",
+        "대체 역사",
+        "멀티플레이어",
+        "시뮬레이션",
+        "전술"
+      ]
+    },
+    {
+      "appid": 1665460,
+      "name": "eFootball™",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665460/86619d0fb7126b3d5276004175f9a62181223c0f/header.jpg?t=1796263208",
+      "developers": [
+        "KONAMI"
+      ],
+      "release_date": "2021년 9월 29일",
+      "short_description": "합계 10억 다운로드를 돌파한 열광적인 축구의 세계가 여기에! 전 세계의 유저와 eFootball™을 즐기자!",
+      "tags": [
+        "축구",
+        "무료 플레이",
+        "컨트롤러",
+        "멀티플레이어",
+        "스포츠",
+        "e스포츠",
+        "PvP",
+        "로컬 멀티플레이어",
+        "시뮬레이션",
+        "싱글 플레이어"
       ]
     },
     {
@@ -1046,25 +1046,25 @@
       ]
     },
     {
-      "appid": 892970,
-      "name": "Valheim",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/df65cafab20dae97a243c7cc988e8bf959e4b906/header.jpg?t=1791544831",
+      "appid": 3419430,
+      "name": "Bongo Cat",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/086adf69c18cb8094ad0a7e5ddf0e88548d04aa2/header_alt_assets_2.jpg?t=1796636954",
       "developers": [
-        "Iron Gate AB"
+        "Irox Games"
       ],
-      "release_date": "2026년 9월 9일",
-      "short_description": "바이킹 문화를 기반으로 한 자동 생성 사후 세계를 배경으로 하는 1~10인 협동 탐험 및 생존 게임입니다. 전투하고, 건설하고, 정복하며 오딘의 가호 아래 전설을 만들어가세요!",
+      "release_date": "2025년 3월 5일",
+      "short_description": "Bongo Cat은 당신의 도움이 필요합니다. Bongo Cat에게는 더 많은 모자가 필요해요!!! 당신이 키를 누를 때 마다 Bongo Cat은 작업 표시줄을 때릴 겁니다. 더 많은 포인트를 모으기 위해 키보드를 누르고, 마우스를 누르고, 게임을 하고, 업무를 보세요. 어떤 모자를 얻게 될까요?",
       "tags": [
-        "오픈 월드 생존 제작",
-        "생존",
-        "온라인 협동",
-        "오픈 월드",
-        "멀티플레이어",
-        "건설",
-        "크래프팅",
-        "기지 건설",
-        "탐험",
-        "협동"
+        "데스크톱 컴패니언",
+        "무료 플레이",
+        "고양이",
+        "귀여운",
+        "아이들러",
+        "타자",
+        "캐릭터 커스터마이즈",
+        "캐주얼",
+        "2D",
+        "인크리멘탈"
       ]
     }
   ]
