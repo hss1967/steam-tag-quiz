@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:47:10.391893+00:00",
+  "updated_at": "2026-12-13T10:36:24.913040+00:00",
   "count": 47,
   "games": [
     {
@@ -25,28 +25,6 @@
       ]
     },
     {
-      "appid": 570,
-      "name": "Dota 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
-      "developers": [
-        "Valve"
-      ],
-      "release_date": "2013년 7월 9일",
-      "short_description": "매일, 전 세계 수백 만의 플레이어가 백여 명의 도타 영웅 중 하나가 되어 전장에 뛰어듭니다. 10시간을 했든, 1,000시간을 했든 언제나 새롭게 느껴지는 무언가가 있습니다. 정기적인 업데이트로 게임플레이, 기능, 영웅이 끊임없이 진화하는 도타 2는 그 자체의 생명력으로 살아 숨 쉬는 게임입니다.",
-      "tags": [
-        "무료 플레이",
-        "MOBA",
-        "멀티플레이어",
-        "전략",
-        "e스포츠",
-        "팀 기반",
-        "경쟁",
-        "액션",
-        "온라인 협동",
-        "PvP"
-      ]
-    },
-    {
       "appid": 578080,
       "name": "PUBG: BATTLEGROUNDS",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1796284799",
@@ -66,6 +44,28 @@
         "액션",
         "온라인 협동",
         "전술"
+      ]
+    },
+    {
+      "appid": 570,
+      "name": "Dota 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
+      "developers": [
+        "Valve"
+      ],
+      "release_date": "2013년 7월 9일",
+      "short_description": "매일, 전 세계 수백 만의 플레이어가 백여 명의 도타 영웅 중 하나가 되어 전장에 뛰어듭니다. 10시간을 했든, 1,000시간을 했든 언제나 새롭게 느껴지는 무언가가 있습니다. 정기적인 업데이트로 게임플레이, 기능, 영웅이 끊임없이 진화하는 도타 2는 그 자체의 생명력으로 살아 숨 쉬는 게임입니다.",
+      "tags": [
+        "무료 플레이",
+        "MOBA",
+        "멀티플레이어",
+        "전략",
+        "e스포츠",
+        "팀 기반",
+        "경쟁",
+        "액션",
+        "온라인 협동",
+        "PvP"
       ]
     },
     {
@@ -157,6 +157,28 @@
       ]
     },
     {
+      "appid": 1030300,
+      "name": "Hollow Knight: Silksong",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "developers": [
+        "Team Cherry"
+      ],
+      "release_date": "2025년 9월 4일",
+      "short_description": "할로우 나이트: 실크송에서 광활하고 저주받은 왕국을 탐험하세요! 실크와 노래가 지배하는 땅의 정상에 오르며 탐험하고, 싸우고, 살아남으세요.",
+      "tags": [
+        "메트로배니아",
+        "초고난도",
+        "인디",
+        "웅장한 사운드트랙",
+        "소울라이크",
+        "2D",
+        "싱글 플레이어",
+        "플랫폼",
+        "탐험",
+        "여주인공"
+      ]
+    },
+    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309",
@@ -195,54 +217,10 @@
         "복수 결말",
         "인디",
         "헨타이",
-        "심리적 공포",
         "로그라이트",
+        "심리적 공포",
         "어두운",
-        "캐주얼"
-      ]
-    },
-    {
-      "appid": 1030300,
-      "name": "Hollow Knight: Silksong",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
-      "developers": [
-        "Team Cherry"
-      ],
-      "release_date": "2025년 9월 4일",
-      "short_description": "할로우 나이트: 실크송에서 광활하고 저주받은 왕국을 탐험하세요! 실크와 노래가 지배하는 땅의 정상에 오르며 탐험하고, 싸우고, 살아남으세요.",
-      "tags": [
-        "메트로배니아",
-        "초고난도",
-        "인디",
-        "웅장한 사운드트랙",
-        "소울라이크",
-        "2D",
-        "싱글 플레이어",
-        "플랫폼",
-        "탐험",
-        "여주인공"
-      ]
-    },
-    {
-      "appid": 230410,
-      "name": "Warframe",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
-      "developers": [
-        "Digital Extremes"
-      ],
-      "release_date": "2013년 3월 25일",
-      "short_description": "이 스토리 중심의 부분 유료 온라인 액션 게임에서 그 누구도 멈출 수 없는 강력한 전사로 깨어나 동료들과 함께 싸움에 임하세요. 여러 행성에 걸쳐 뻗어나가는 성계 이곳저곳에서 전쟁을 벌이는 세력들과 맞서며, 신비로운 인물, 로터스의 안내에 따르며 워프레임을 레벨업하고, 파괴적인 화력을 가진 무기고를 쌓아올리고, 이 짜릿한, 전혀 새로운 장르의 3인칭 전투 경험 속의 거대한 오픈 월드에서 여러분의 진짜 잠재력을 불러일으키세요.",
-      "tags": [
-        "무료 플레이",
-        "약탈 슈팅",
-        "액션 RPG",
-        "3인칭 슈팅",
-        "액션",
-        "RPG",
-        "3인칭",
-        "MMO",
-        "온라인 협동",
-        "캐릭터 커스터마이즈"
+        "선정적 콘텐츠"
       ]
     },
     {
@@ -257,8 +235,8 @@
       "tags": [
         "무료 플레이",
         "차량 전투",
-        "액션",
         "시뮬레이션",
+        "액션",
         "전투",
         "제트",
         "VR",
@@ -287,6 +265,28 @@
         "온라인 협동",
         "액션",
         "히어로 슈팅"
+      ]
+    },
+    {
+      "appid": 230410,
+      "name": "Warframe",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "developers": [
+        "Digital Extremes"
+      ],
+      "release_date": "2013년 3월 25일",
+      "short_description": "이 스토리 중심의 부분 유료 온라인 액션 게임에서 그 누구도 멈출 수 없는 강력한 전사로 깨어나 동료들과 함께 싸움에 임하세요. 여러 행성에 걸쳐 뻗어나가는 성계 이곳저곳에서 전쟁을 벌이는 세력들과 맞서며, 신비로운 인물, 로터스의 안내에 따르며 워프레임을 레벨업하고, 파괴적인 화력을 가진 무기고를 쌓아올리고, 이 짜릿한, 전혀 새로운 장르의 3인칭 전투 경험 속의 거대한 오픈 월드에서 여러분의 진짜 잠재력을 불러일으키세요.",
+      "tags": [
+        "무료 플레이",
+        "약탈 슈팅",
+        "액션 RPG",
+        "3인칭 슈팅",
+        "액션",
+        "RPG",
+        "3인칭",
+        "MMO",
+        "온라인 협동",
+        "캐릭터 커스터마이즈"
       ]
     },
     {
@@ -341,50 +341,6 @@
       ]
     },
     {
-      "appid": 381210,
-      "name": "Dead by Daylight",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
-      "developers": [
-        "Behaviour Interactive Inc."
-      ],
-      "release_date": "2016년 6월 14일",
-      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
-      "tags": [
-        "공포",
-        "멀티플레이어",
-        "생존 공포",
-        "유혈",
-        "온라인 협동",
-        "협동",
-        "생존",
-        "팀 기반",
-        "폭력",
-        "3인칭"
-      ]
-    },
-    {
-      "appid": 1973530,
-      "name": "Limbus Company",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596",
-      "developers": [
-        "ProjectMoon"
-      ],
-      "release_date": "2023년 2월 26일",
-      "short_description": "림버스 컴퍼니의 관리자가 되어 12명의 수감자를 이끌고, 폐쇄된 로보토미 코퍼레이션 지부로 들어가 황금가지를 탈환하세요.",
-      "tags": [
-        "풍부한 스토리",
-        "깊은 세계관",
-        "무료 플레이",
-        "턴제 전투",
-        "비주얼 노벨",
-        "턴제 전술",
-        "웅장한 사운드트랙",
-        "싱글 플레이어",
-        "전략",
-        "RPG"
-      ]
-    },
-    {
       "appid": 2767030,
       "name": "마블 라이벌즈",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
@@ -404,6 +360,28 @@
         "액션",
         "팀 기반",
         "경쟁"
+      ]
+    },
+    {
+      "appid": 381210,
+      "name": "Dead by Daylight",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
+      "developers": [
+        "Behaviour Interactive Inc."
+      ],
+      "release_date": "2016년 6월 14일",
+      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
+      "tags": [
+        "공포",
+        "멀티플레이어",
+        "생존 공포",
+        "유혈",
+        "온라인 협동",
+        "협동",
+        "생존",
+        "팀 기반",
+        "폭력",
+        "3인칭"
       ]
     },
     {
@@ -473,6 +451,28 @@
       ]
     },
     {
+      "appid": 1973530,
+      "name": "Limbus Company",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596",
+      "developers": [
+        "ProjectMoon"
+      ],
+      "release_date": "2023년 2월 26일",
+      "short_description": "림버스 컴퍼니의 관리자가 되어 12명의 수감자를 이끌고, 폐쇄된 로보토미 코퍼레이션 지부로 들어가 황금가지를 탈환하세요.",
+      "tags": [
+        "풍부한 스토리",
+        "깊은 세계관",
+        "무료 플레이",
+        "턴제 전투",
+        "비주얼 노벨",
+        "턴제 전술",
+        "웅장한 사운드트랙",
+        "싱글 플레이어",
+        "전략",
+        "RPG"
+      ]
+    },
+    {
       "appid": 553850,
       "name": "HELLDIVERS™ 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
@@ -539,49 +539,6 @@
       ]
     },
     {
-      "appid": 250900,
-      "name": "The Binding of Isaac: Rebirth",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365",
-      "developers": [
-        "Nicalis, Inc.",
-        "Edmund McMillen"
-      ],
-      "release_date": "2014년 11월 4일",
-      "short_description": "The Binding of Isaac: Rebirth is a randomly generated action RPG shooter with heavy Rogue-like elements. Following Isaac on his journey players will find bizarre treasures that change Isaac’s form giving him super human abilities and enabling him to fight off droves of mysterious creatures, discover secrets and fight his way to safety.",
-      "tags": [
-        "액션 로그라이크",
-        "로그라이크",
-        "인디",
-        "리플레이 가치",
-        "초고난도",
-        "픽셀 그래픽",
-        "던전 크롤러",
-        "웅장한 사운드트랙",
-        "싱글 플레이어",
-        "어두운"
-      ]
-    },
-    {
-      "appid": 3065170,
-      "name": "Monster Hunter Wilds: Ascendance Beta test",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065170/c23f56f792a888e18851a9cc045f01d8d6eedf6c/header.jpg?t=1796956105",
-      "developers": [],
-      "release_date": "2026년 12월 10일",
-      "short_description": "",
-      "tags": [
-        "사냥",
-        "액션",
-        "멀티플레이어",
-        "온라인 협동",
-        "협동",
-        "캐릭터 커스터마이즈",
-        "오픈 월드",
-        "용",
-        "3인칭",
-        "액션 RPG"
-      ]
-    },
-    {
       "appid": 413150,
       "name": "Stardew Valley",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
@@ -623,6 +580,29 @@
         "슈팅",
         "어드벤처",
         "싱글 플레이어"
+      ]
+    },
+    {
+      "appid": 250900,
+      "name": "The Binding of Isaac: Rebirth",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365",
+      "developers": [
+        "Nicalis, Inc.",
+        "Edmund McMillen"
+      ],
+      "release_date": "2014년 11월 4일",
+      "short_description": "The Binding of Isaac: Rebirth is a randomly generated action RPG shooter with heavy Rogue-like elements. Following Isaac on his journey players will find bizarre treasures that change Isaac’s form giving him super human abilities and enabling him to fight off droves of mysterious creatures, discover secrets and fight his way to safety.",
+      "tags": [
+        "액션 로그라이크",
+        "로그라이크",
+        "인디",
+        "리플레이 가치",
+        "초고난도",
+        "픽셀 그래픽",
+        "던전 크롤러",
+        "웅장한 사운드트랙",
+        "싱글 플레이어",
+        "어두운"
       ]
     },
     {
@@ -692,51 +672,6 @@
       ]
     },
     {
-      "appid": 4080220,
-      "name": "EA SPORTS FC™ 27",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1796407205",
-      "developers": [
-        "EA CANADA",
-        "EA Romania"
-      ],
-      "release_date": "2026년 9월 24일",
-      "short_description": "EA SPORTS FC™ 27의 The World’s Game에 오신 것을 환영합니다. The Grounds에 입장해 스트리트와 스타디움이 만나는 축구 플레이그라운드를 경험해 보세요. 커뮤니티의 피드백을 반영한 혁신을 통해 더욱 현실적인 축구 게임플레이를 구현하여 모든 모드에서 더욱 향상된 컨트롤을 제공합니다.",
-      "tags": [
-        "스포츠",
-        "축구",
-        "멀티플레이어",
-        "싱글 플레이어",
-        "오픈 월드",
-        "로컬 협동",
-        "온라인 협동",
-        "인공 지능",
-        "시뮬레이션",
-        "로컬 멀티플레이어"
-      ]
-    },
-    {
-      "appid": 2507950,
-      "name": "Delta Force",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/cef9606bf23e45dd41d91582a779d310a9d5ff84/header_alt_assets_15_koreana.jpg?t=1796177710",
-      "developers": [
-        "Team Jade"
-      ],
-      "release_date": "2024년 12월 4일",
-      "short_description": "차세대 전술 사격 게임의 새로운 기준. 엘리트 오퍼레이터가 되어 전용 무기를 커스터마이징하고, 치열한 익스트랙션과 웅장한 전면전을 넘나들며 극한의 임무를 수행하십시오.",
-      "tags": [
-        "무료 플레이",
-        "1인칭 슈팅",
-        "익스트랙션 슈터",
-        "멀티플레이어",
-        "MMO",
-        "싱글 플레이어",
-        "슈팅",
-        "온라인 협동",
-        "액션",
-        "총 커스터마이즈"
-      ]
-    },
-    {
       "appid": 4115450,
       "name": "Phantom Blade Zero",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
@@ -778,6 +713,93 @@
         "생존",
         "공포",
         "유혈"
+      ]
+    },
+    {
+      "appid": 3065170,
+      "name": "Monster Hunter Wilds: Ascendance Beta test",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065170/c23f56f792a888e18851a9cc045f01d8d6eedf6c/header.jpg?t=1796956105",
+      "developers": [],
+      "release_date": "2026년 12월 10일",
+      "short_description": "",
+      "tags": [
+        "사냥",
+        "액션",
+        "멀티플레이어",
+        "온라인 협동",
+        "협동",
+        "캐릭터 커스터마이즈",
+        "오픈 월드",
+        "용",
+        "3인칭",
+        "액션 RPG"
+      ]
+    },
+    {
+      "appid": 2507950,
+      "name": "Delta Force",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/cef9606bf23e45dd41d91582a779d310a9d5ff84/header_alt_assets_15_koreana.jpg?t=1796177710",
+      "developers": [
+        "Team Jade"
+      ],
+      "release_date": "2024년 12월 4일",
+      "short_description": "차세대 전술 사격 게임의 새로운 기준. 엘리트 오퍼레이터가 되어 전용 무기를 커스터마이징하고, 치열한 익스트랙션과 웅장한 전면전을 넘나들며 극한의 임무를 수행하십시오.",
+      "tags": [
+        "무료 플레이",
+        "1인칭 슈팅",
+        "익스트랙션 슈터",
+        "멀티플레이어",
+        "MMO",
+        "싱글 플레이어",
+        "슈팅",
+        "온라인 협동",
+        "액션",
+        "총 커스터마이즈"
+      ]
+    },
+    {
+      "appid": 4080220,
+      "name": "EA SPORTS FC™ 27",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1796407205",
+      "developers": [
+        "EA CANADA",
+        "EA Romania"
+      ],
+      "release_date": "2026년 9월 24일",
+      "short_description": "EA SPORTS FC™ 27의 The World’s Game에 오신 것을 환영합니다. The Grounds에 입장해 스트리트와 스타디움이 만나는 축구 플레이그라운드를 경험해 보세요. 커뮤니티의 피드백을 반영한 혁신을 통해 더욱 현실적인 축구 게임플레이를 구현하여 모든 모드에서 더욱 향상된 컨트롤을 제공합니다.",
+      "tags": [
+        "스포츠",
+        "축구",
+        "멀티플레이어",
+        "싱글 플레이어",
+        "오픈 월드",
+        "로컬 협동",
+        "온라인 협동",
+        "인공 지능",
+        "시뮬레이션",
+        "로컬 멀티플레이어"
+      ]
+    },
+    {
+      "appid": 3241660,
+      "name": "R.E.P.O.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+      "developers": [
+        "semiwork"
+      ],
+      "release_date": "2025년 2월 26일",
+      "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
+      "tags": [
+        "공포",
+        "온라인 협동",
+        "멀티플레이어",
+        "코미디",
+        "협동",
+        "물리",
+        "1인칭",
+        "3D",
+        "잠입",
+        "생존"
       ]
     },
     {
@@ -825,28 +847,6 @@
       ]
     },
     {
-      "appid": 3241660,
-      "name": "R.E.P.O.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
-      "developers": [
-        "semiwork"
-      ],
-      "release_date": "2025년 2월 26일",
-      "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
-      "tags": [
-        "공포",
-        "온라인 협동",
-        "멀티플레이어",
-        "코미디",
-        "협동",
-        "물리",
-        "1인칭",
-        "3D",
-        "잠입",
-        "생존"
-      ]
-    },
-    {
       "appid": 322330,
       "name": "Don't Starve Together",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1793044716",
@@ -866,28 +866,6 @@
         "온라인 협동",
         "샌드박스",
         "초고난도"
-      ]
-    },
-    {
-      "appid": 1808500,
-      "name": "ARC Raiders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
-      "developers": [
-        "Embark Studios"
-      ],
-      "release_date": "2025년 10월 30일",
-      "short_description": "ARC Raiders는 아크라 불리는 미지의 머신들에게 침공당한 위험천만한 미래 지구를 배경으로 하는 멀티플레이어 구출 어드벤처 게임입니다.",
-      "tags": [
-        "익스트랙션 슈터",
-        "멀티플레이어",
-        "PvE",
-        "PvP",
-        "3인칭 슈팅",
-        "슈팅",
-        "온라인 협동",
-        "포스트아포칼립스",
-        "생존",
-        "공상과학"
       ]
     },
     {
@@ -935,91 +913,25 @@
       ]
     },
     {
-      "appid": 1203220,
-      "name": "NARAKA: BLADEPOINT",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
+      "appid": 1808500,
+      "name": "ARC Raiders",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
       "developers": [
-        "24 Entertainment"
+        "Embark Studios"
       ],
-      "release_date": "2021년 8월 11일",
-      "short_description": "나라카: 블레이드포인트는 60명의 유저가 동시에 플레이하며, 와이어 액션과 근거리 전투가 합쳐져 화려한 난전을 연출합니다. 중력을 거스르는 움직임, 방대한 근거리 및 원거리 무기, 디테일한 커스터마이징 기능 등 각각의 스타일이 다른 다양한 영웅들과 개성 넘치는 스킨 등 아시아의 배경 속 전설적인 전투 액션을 지금 바로 느껴보세요.",
+      "release_date": "2025년 10월 30일",
+      "short_description": "ARC Raiders는 아크라 불리는 미지의 머신들에게 침공당한 위험천만한 미래 지구를 배경으로 하는 멀티플레이어 구출 어드벤처 게임입니다.",
       "tags": [
-        "배틀 로얄",
+        "익스트랙션 슈터",
         "멀티플레이어",
-        "무술",
+        "PvE",
         "PvP",
-        "액션",
-        "캐릭터 커스터마이즈",
-        "여주인공",
-        "MMO",
-        "격투",
-        "생존"
-      ]
-    },
-    {
-      "appid": 3419430,
-      "name": "Bongo Cat",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/086adf69c18cb8094ad0a7e5ddf0e88548d04aa2/header_alt_assets_2.jpg?t=1796896761",
-      "developers": [
-        "Irox Games"
-      ],
-      "release_date": "2025년 3월 5일",
-      "short_description": "Bongo Cat은 당신의 도움이 필요합니다. Bongo Cat에게는 더 많은 모자가 필요해요!!! 당신이 키를 누를 때 마다 Bongo Cat은 작업 표시줄을 때릴 겁니다. 더 많은 포인트를 모으기 위해 키보드를 누르고, 마우스를 누르고, 게임을 하고, 업무를 보세요. 어떤 모자를 얻게 될까요?",
-      "tags": [
-        "데스크톱 컴패니언",
-        "무료 플레이",
-        "고양이",
-        "귀여운",
-        "아이들러",
-        "타자",
-        "캐릭터 커스터마이즈",
-        "캐주얼",
-        "2D",
-        "인크리멘탈"
-      ]
-    },
-    {
-      "appid": 2272360,
-      "name": "Warhammer 40,000: Dawn of War IV",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796889810",
-      "developers": [
-        "KING Art"
-      ],
-      "release_date": "2026년 12월 3일",
-      "short_description": "한층 더 깊은 만족감을 주는 전략 게임플레이로 RTS 시리즈의 근본으로 회귀합니다. 시리즈 최초로 등장하는 아뎁투스 메카니쿠스를 포함한 Warhammer 40,000의 네 가지 개성 넘치는 진영을 지휘해 보세요! 70개 이상의 장대한 캠페인 임무를 완수하고, 여러 번 다시 플레이하고 싶게 만드는 라스트 스탠드, 스커미시, 멀티플레이어 모드에서 전투를 벌이세요.",
-      "tags": [
-        "전략",
-        "실시간 전략",
-        "협동",
-        "액션 RTS",
-        "실시간 전술",
-        "3D",
-        "시네마틱",
-        "액션",
-        "외계인",
-        "현실적"
-      ]
-    },
-    {
-      "appid": 252950,
-      "name": "Rocket League®",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/3abd9ab079c8896a4762dbe34a853d89b7f704df/header_alt_assets_17.jpg?t=1791210513",
-      "developers": [
-        "Psyonix LLC"
-      ],
-      "release_date": "2015년 7월 6일",
-      "short_description": "수많은 팬을 거느리는 Supersonic Acrobatic Rocket-Powered Battle-Cars의 물리 기반 게임 속편에서 다시 한번 축구와 드라이빙이 만납니다!",
-      "tags": [
-        "멀티플레이어",
-        "축구",
-        "경쟁",
-        "스포츠",
-        "레이싱",
-        "팀 기반",
+        "3인칭 슈팅",
+        "슈팅",
         "온라인 협동",
-        "미식축구",
-        "빠른 진행",
-        "협동"
+        "포스트아포칼립스",
+        "생존",
+        "공상과학"
       ]
     },
     {
@@ -1042,6 +954,94 @@
         "판타지",
         "어드벤처",
         "로맨스"
+      ]
+    },
+    {
+      "appid": 1203220,
+      "name": "NARAKA: BLADEPOINT",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
+      "developers": [
+        "24 Entertainment"
+      ],
+      "release_date": "2021년 8월 11일",
+      "short_description": "나라카: 블레이드포인트는 60명의 유저가 동시에 플레이하며, 와이어 액션과 근거리 전투가 합쳐져 화려한 난전을 연출합니다. 중력을 거스르는 움직임, 방대한 근거리 및 원거리 무기, 디테일한 커스터마이징 기능 등 각각의 스타일이 다른 다양한 영웅들과 개성 넘치는 스킨 등 아시아의 배경 속 전설적인 전투 액션을 지금 바로 느껴보세요.",
+      "tags": [
+        "배틀 로얄",
+        "멀티플레이어",
+        "무술",
+        "PvP",
+        "액션",
+        "캐릭터 커스터마이즈",
+        "여주인공",
+        "MMO",
+        "격투",
+        "생존"
+      ]
+    },
+    {
+      "appid": 4000,
+      "name": "Garry's Mod",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1796661749",
+      "developers": [
+        "Facepunch Studios"
+      ],
+      "release_date": "2006년 11월 29일",
+      "short_description": "Garry's Mod is a physics sandbox. There aren't any predefined aims or goals. We give you the tools and leave you to play.",
+      "tags": [
+        "샌드박스",
+        "모드 가능",
+        "멀티플레이어",
+        "물리",
+        "건설",
+        "유머",
+        "캐주얼",
+        "1인칭",
+        "싱글 플레이어",
+        "1인칭 슈팅"
+      ]
+    },
+    {
+      "appid": 4348910,
+      "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/0357b4890067afce8437d92245a43fca73f2b2fe/header_alt_assets_3_koreana.jpg?t=1796994197",
+      "developers": [
+        "Questing Goose Studio"
+      ],
+      "release_date": "2026년 10월 28일",
+      "short_description": "Probably Stolen은 디스토피아 우주정거장에서 펼쳐지는 사이버펑크 가게 경영 시뮬레이터입니다. 출처가 의심스러운 상품을 제작하고 거래하고 밀수하며, 세력들의 충성도를 관리하고, 사업을 유지하기 위해 선을 어디까지 넘을지 결정하세요. 올라가는 임대료가 목을 조이기 전에 충분히 벌어서 가게를 매입하세요.",
+      "tags": [
+        "가게 운영",
+        "시뮬레이션",
+        "거래",
+        "사이버펑크",
+        "경영",
+        "인벤토리 관리",
+        "크래프팅",
+        "경제",
+        "직업 시뮬레이션",
+        "선택의 중요성"
+      ]
+    },
+    {
+      "appid": 1623730,
+      "name": "Palworld / 팰월드",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+      "developers": [
+        "Pocketpair"
+      ],
+      "release_date": "2026년 7월 9일",
+      "short_description": "드넓은 세계에 서식하는 신비한 생물 &quot;팰&quot;을 수집하여 전투, 건축, 농업에 투입하거나 공장에서 일을 시키는 등, 전에 없던 새로운 체험을 선사하는 멀티 지원 오픈월드 서바이벌 크래프트 게임입니다.",
+      "tags": [
+        "오픈 월드",
+        "생존",
+        "생명체 수집",
+        "멀티플레이어",
+        "오픈 월드 생존 제작",
+        "크래프팅",
+        "온라인 협동",
+        "인디",
+        "협동",
+        "어드벤처"
       ]
     }
   ]
