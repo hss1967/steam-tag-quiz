@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:23:03.192985+00:00",
+  "updated_at": "2026-12-16T10:29:00.507579+00:00",
   "count": 47,
   "games": [
     {
@@ -179,6 +179,72 @@
       ]
     },
     {
+      "appid": 359550,
+      "name": "톰 클랜시의 레인보우식스 시즈",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/f9fa77ab29e5e5b1f034ef5ab74858cdfba05e00/header_alt_assets_30.jpg?t=1797341176",
+      "developers": [
+        "Ubisoft Montreal"
+      ],
+      "release_date": "2015년 12월 1일",
+      "short_description": "톰 클랜시의 레인보우식스 시즈는 탁월한 계획과 기술이 승부를 좌우하는 전술적인 정예 팀 기반 슈팅 게임입니다.",
+      "tags": [
+        "1인칭 슈팅",
+        "PvP",
+        "멀티플레이어",
+        "슈팅",
+        "전술",
+        "e스포츠",
+        "경쟁",
+        "온라인 협동",
+        "액션",
+        "히어로 슈팅"
+      ]
+    },
+    {
+      "appid": 236390,
+      "name": "War Thunder",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1797412150",
+      "developers": [
+        "Gaijin Entertainment"
+      ],
+      "release_date": "2013년 8월 15일",
+      "short_description": "War Thunder는 제 2차 세계대전부터 현대전까지의 항공기, 전차, 함선, 헬리콥터를 플레이 할 수 있는 온라인 게임 역사상 가장 거대한 스케일과 광범위한 크로스 플랫폼 기능을 자랑하는 밀리터리 MMO 게임입니다. 지금 게임에 참여하셔서 War Thunder가 제공하는 지상, 공중, 해상의 거대한 전장 서사시에 직접 참여해보세요.",
+      "tags": [
+        "무료 플레이",
+        "차량 전투",
+        "시뮬레이션",
+        "액션",
+        "전투",
+        "제트",
+        "VR",
+        "제2차 세계 대전",
+        "전쟁",
+        "군사"
+      ]
+    },
+    {
+      "appid": 230410,
+      "name": "Warframe",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "developers": [
+        "Digital Extremes"
+      ],
+      "release_date": "2013년 3월 25일",
+      "short_description": "이 스토리 중심의 부분 유료 온라인 액션 게임에서 그 누구도 멈출 수 없는 강력한 전사로 깨어나 동료들과 함께 싸움에 임하세요. 여러 행성에 걸쳐 뻗어나가는 성계 이곳저곳에서 전쟁을 벌이는 세력들과 맞서며, 신비로운 인물, 로터스의 안내에 따르며 워프레임을 레벨업하고, 파괴적인 화력을 가진 무기고를 쌓아올리고, 이 짜릿한, 전혀 새로운 장르의 3인칭 전투 경험 속의 거대한 오픈 월드에서 여러분의 진짜 잠재력을 불러일으키세요.",
+      "tags": [
+        "무료 플레이",
+        "약탈 슈팅",
+        "액션 RPG",
+        "3인칭 슈팅",
+        "액션",
+        "RPG",
+        "3인칭",
+        "MMO",
+        "온라인 협동",
+        "캐릭터 커스터마이즈"
+      ]
+    },
+    {
       "appid": 1030300,
       "name": "Hollow Knight: Silksong",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
@@ -220,73 +286,7 @@
         "로그라이트",
         "심리적 공포",
         "귀여운",
-        "선정적 콘텐츠"
-      ]
-    },
-    {
-      "appid": 359550,
-      "name": "톰 클랜시의 레인보우식스 시즈",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/f9fa77ab29e5e5b1f034ef5ab74858cdfba05e00/header_alt_assets_30.jpg?t=1797341176",
-      "developers": [
-        "Ubisoft Montreal"
-      ],
-      "release_date": "2015년 12월 1일",
-      "short_description": "톰 클랜시의 레인보우식스 시즈는 탁월한 계획과 기술이 승부를 좌우하는 전술적인 정예 팀 기반 슈팅 게임입니다.",
-      "tags": [
-        "1인칭 슈팅",
-        "PvP",
-        "멀티플레이어",
-        "슈팅",
-        "전술",
-        "e스포츠",
-        "경쟁",
-        "온라인 협동",
-        "액션",
-        "히어로 슈팅"
-      ]
-    },
-    {
-      "appid": 236390,
-      "name": "War Thunder",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/09150b32d79fc827c2d24bc7ee200748a3c1e43e/header.jpg?t=1795793702",
-      "developers": [
-        "Gaijin Entertainment"
-      ],
-      "release_date": "2013년 8월 15일",
-      "short_description": "War Thunder는 제 2차 세계대전부터 현대전까지의 항공기, 전차, 함선, 헬리콥터를 플레이 할 수 있는 온라인 게임 역사상 가장 거대한 스케일과 광범위한 크로스 플랫폼 기능을 자랑하는 밀리터리 MMO 게임입니다. 지금 게임에 참여하셔서 War Thunder가 제공하는 지상, 공중, 해상의 거대한 전장 서사시에 직접 참여해보세요.",
-      "tags": [
-        "무료 플레이",
-        "차량 전투",
-        "시뮬레이션",
-        "액션",
-        "전투",
-        "제트",
-        "VR",
-        "제2차 세계 대전",
-        "전쟁",
-        "군사"
-      ]
-    },
-    {
-      "appid": 230410,
-      "name": "Warframe",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
-      "developers": [
-        "Digital Extremes"
-      ],
-      "release_date": "2013년 3월 25일",
-      "short_description": "이 스토리 중심의 부분 유료 온라인 액션 게임에서 그 누구도 멈출 수 없는 강력한 전사로 깨어나 동료들과 함께 싸움에 임하세요. 여러 행성에 걸쳐 뻗어나가는 성계 이곳저곳에서 전쟁을 벌이는 세력들과 맞서며, 신비로운 인물, 로터스의 안내에 따르며 워프레임을 레벨업하고, 파괴적인 화력을 가진 무기고를 쌓아올리고, 이 짜릿한, 전혀 새로운 장르의 3인칭 전투 경험 속의 거대한 오픈 월드에서 여러분의 진짜 잠재력을 불러일으키세요.",
-      "tags": [
-        "무료 플레이",
-        "약탈 슈팅",
-        "액션 RPG",
-        "3인칭 슈팅",
-        "액션",
-        "RPG",
-        "3인칭",
-        "MMO",
-        "온라인 협동",
-        "캐릭터 커스터마이즈"
+        "어두운"
       ]
     },
     {
@@ -363,6 +363,28 @@
       ]
     },
     {
+      "appid": 322170,
+      "name": "Geometry Dash",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg?t=1775300400",
+      "developers": [
+        "RobTop Games"
+      ],
+      "release_date": "2014년 12월 22일",
+      "short_description": "Jump and fly your way through danger in this rhythm-based action platformer!",
+      "tags": [
+        "초고난도",
+        "음악",
+        "레벨 에디터",
+        "웅장한 사운드트랙",
+        "2D",
+        "정밀 플랫폼",
+        "리듬",
+        "싱글 플레이어",
+        "플랫폼",
+        "다채로운"
+      ]
+    },
+    {
       "appid": 3240220,
       "name": "Grand Theft Auto V 인핸스드",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
@@ -385,25 +407,25 @@
       ]
     },
     {
-      "appid": 322170,
-      "name": "Geometry Dash",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg?t=1775300400",
+      "appid": 553850,
+      "name": "HELLDIVERS™ 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
       "developers": [
-        "RobTop Games"
+        "Arrowhead Game Studios"
       ],
-      "release_date": "2014년 12월 22일",
-      "short_description": "Jump and fly your way through danger in this rhythm-based action platformer!",
+      "release_date": "2024년 2월 8일",
+      "short_description": "은하계 최고의 공격 부대. 빠르고, 정신없고, 격렬한 3인칭 슈팅 게임에서 헬다이버가 되어 적대적인 은하계 전역을 누비며 자유를 위해 싸우세요.",
       "tags": [
-        "초고난도",
-        "음악",
-        "레벨 에디터",
-        "웅장한 사운드트랙",
-        "2D",
-        "정밀 플랫폼",
-        "리듬",
-        "싱글 플레이어",
-        "플랫폼",
-        "다채로운"
+        "온라인 협동",
+        "PvE",
+        "3인칭 슈팅",
+        "멀티플레이어",
+        "슈팅",
+        "액션",
+        "협동",
+        "공상과학",
+        "익스트랙션 슈터",
+        "자본주의"
       ]
     },
     {
@@ -473,25 +495,25 @@
       ]
     },
     {
-      "appid": 553850,
-      "name": "HELLDIVERS™ 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
+      "appid": 440,
+      "name": "Team Fortress 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
       "developers": [
-        "Arrowhead Game Studios"
+        "Valve"
       ],
-      "release_date": "2024년 2월 8일",
-      "short_description": "은하계 최고의 공격 부대. 빠르고, 정신없고, 격렬한 3인칭 슈팅 게임에서 헬다이버가 되어 적대적인 은하계 전역을 누비며 자유를 위해 싸우세요.",
+      "release_date": "2007년 10월 10일",
+      "short_description": "다양한 전술적 능력과 뚜렷한 개성을 갖춘 9가지 병과의 캐릭터를 플레이하세요. 끊임없이 업데이트되는 새로운 게임 모드, 맵, 장비 그리고 가장 중요한 모자까지 지금 바로 즐겨보세요!",
       "tags": [
-        "온라인 협동",
-        "PvE",
-        "3인칭 슈팅",
+        "무료 플레이",
+        "히어로 슈팅",
         "멀티플레이어",
+        "1인칭 슈팅",
         "슈팅",
         "액션",
-        "협동",
-        "공상과학",
-        "익스트랙션 슈터",
-        "자본주의"
+        "클래스 기반",
+        "유머",
+        "팀 기반",
+        "1인칭"
       ]
     },
     {
@@ -513,28 +535,6 @@
         "PvP",
         "샌드박스",
         "어드벤처",
-        "1인칭"
-      ]
-    },
-    {
-      "appid": 440,
-      "name": "Team Fortress 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
-      "developers": [
-        "Valve"
-      ],
-      "release_date": "2007년 10월 10일",
-      "short_description": "다양한 전술적 능력과 뚜렷한 개성을 갖춘 9가지 병과의 캐릭터를 플레이하세요. 끊임없이 업데이트되는 새로운 게임 모드, 맵, 장비 그리고 가장 중요한 모자까지 지금 바로 즐겨보세요!",
-      "tags": [
-        "무료 플레이",
-        "히어로 슈팅",
-        "멀티플레이어",
-        "1인칭 슈팅",
-        "슈팅",
-        "액션",
-        "클래스 기반",
-        "유머",
-        "팀 기반",
         "1인칭"
       ]
     },
@@ -584,25 +584,25 @@
       ]
     },
     {
-      "appid": 438100,
-      "name": "VRChat",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1796663735",
+      "appid": 105600,
+      "name": "Terraria",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636",
       "developers": [
-        "VRChat Inc."
+        "Re-Logic"
       ],
-      "release_date": "2017년 2월 1일",
-      "short_description": "Join our growing community as you explore, play, and help craft the future of social VR. Create worlds and custom avatars. Welcome to VRChat.",
+      "release_date": "2011년 5월 16일",
+      "short_description": "Dig, fight, explore, build! Nothing is impossible in this action-packed adventure game. Four Pack also available!",
       "tags": [
-        "VR",
-        "무료 플레이",
+        "오픈 월드 생존 제작",
+        "샌드박스",
+        "생존",
         "멀티플레이어",
-        "애니메이션",
-        "밈",
-        "유머",
-        "MMO",
-        "1인칭",
-        "오픈 월드",
-        "앞서 해보기"
+        "2D",
+        "픽셀 그래픽",
+        "어드벤처",
+        "크래프팅",
+        "건설",
+        "탐험"
       ]
     },
     {
@@ -628,25 +628,69 @@
       ]
     },
     {
-      "appid": 105600,
-      "name": "Terraria",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636",
+      "appid": 284160,
+      "name": "BeamNG.drive",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1797333371",
       "developers": [
-        "Re-Logic"
+        "BeamNG"
       ],
-      "release_date": "2011년 5월 16일",
-      "short_description": "Dig, fight, explore, build! Nothing is impossible in this action-packed adventure game. Four Pack also available!",
+      "release_date": "2015년 5월 29일",
+      "short_description": "뭐든지 할 수 있는 동적 소프트 보디 물리 시뮬레이터입니다.",
       "tags": [
-        "오픈 월드 생존 제작",
+        "시뮬레이션",
+        "운전",
+        "물리",
+        "현실적",
+        "파괴",
+        "자동차 시뮬레이션",
         "샌드박스",
-        "생존",
+        "오픈 월드",
+        "레이싱",
+        "멀티플레이어"
+      ]
+    },
+    {
+      "appid": 438100,
+      "name": "VRChat",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1796663735",
+      "developers": [
+        "VRChat Inc."
+      ],
+      "release_date": "2017년 2월 1일",
+      "short_description": "Join our growing community as you explore, play, and help craft the future of social VR. Create worlds and custom avatars. Welcome to VRChat.",
+      "tags": [
+        "VR",
+        "무료 플레이",
         "멀티플레이어",
-        "2D",
-        "픽셀 그래픽",
-        "어드벤처",
+        "애니메이션",
+        "밈",
+        "유머",
+        "MMO",
+        "1인칭",
+        "오픈 월드",
+        "앞서 해보기"
+      ]
+    },
+    {
+      "appid": 1623730,
+      "name": "Palworld / 팰월드",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "developers": [
+        "Pocketpair"
+      ],
+      "release_date": "2026년 7월 10일",
+      "short_description": "드넓은 세계에 서식하는 신비한 생물 &quot;팰&quot;을 수집하여 전투, 건축, 농업에 투입하거나 공장에서 일을 시키는 등, 전에 없던 새로운 체험을 선사하는 멀티 지원 오픈월드 서바이벌 크래프트 게임입니다.",
+      "tags": [
+        "오픈 월드",
+        "생존",
+        "생명체 수집",
+        "멀티플레이어",
+        "오픈 월드 생존 제작",
+        "온라인 협동",
         "크래프팅",
-        "건설",
-        "탐험"
+        "인디",
+        "협동",
+        "어드벤처"
       ]
     },
     {
@@ -871,28 +915,6 @@
       ]
     },
     {
-      "appid": 1086940,
-      "name": "Baldur's Gate 3",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
-      "developers": [
-        "Larian Studios"
-      ],
-      "release_date": "2023년 8월 3일",
-      "short_description": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
-      "tags": [
-        "RPG",
-        "캐릭터 커스터마이즈",
-        "선택의 중요성",
-        "턴제 전투",
-        "풍부한 스토리",
-        "선정적 콘텐츠",
-        "CRPG",
-        "판타지",
-        "어드벤처",
-        "로맨스"
-      ]
-    },
-    {
       "appid": 252950,
       "name": "Rocket League®",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/f7e14a6463d87a6820d25cdaff177b7ffe459dfc/header_alt_assets_18.jpg?t=1797267586",
@@ -912,6 +934,28 @@
         "미식축구",
         "빠른 진행",
         "협동"
+      ]
+    },
+    {
+      "appid": 1086940,
+      "name": "Baldur's Gate 3",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
+      "developers": [
+        "Larian Studios"
+      ],
+      "release_date": "2023년 8월 3일",
+      "short_description": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
+      "tags": [
+        "RPG",
+        "캐릭터 커스터마이즈",
+        "선택의 중요성",
+        "턴제 전투",
+        "풍부한 스토리",
+        "선정적 콘텐츠",
+        "CRPG",
+        "판타지",
+        "어드벤처",
+        "로맨스"
       ]
     },
     {
@@ -937,28 +981,6 @@
       ]
     },
     {
-      "appid": 284160,
-      "name": "BeamNG.drive",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1797333371",
-      "developers": [
-        "BeamNG"
-      ],
-      "release_date": "2015년 5월 29일",
-      "short_description": "뭐든지 할 수 있는 동적 소프트 보디 물리 시뮬레이터입니다.",
-      "tags": [
-        "시뮬레이션",
-        "운전",
-        "물리",
-        "현실적",
-        "파괴",
-        "자동차 시뮬레이션",
-        "샌드박스",
-        "오픈 월드",
-        "레이싱",
-        "멀티플레이어"
-      ]
-    },
-    {
       "appid": 394360,
       "name": "Hearts of Iron IV",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1795531455",
@@ -981,25 +1003,25 @@
       ]
     },
     {
-      "appid": 1867240,
-      "name": "WARDOGS",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1794488577",
+      "appid": 1449850,
+      "name": "Yu-Gi-Oh! Master Duel",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/c3f87e2374fab93f9f05661493bdf4e43ea70776/header.jpg?t=1793252158",
       "developers": [
-        "BULKHEAD"
+        "KONAMI"
       ],
-      "release_date": "2026년 9월 10일",
-      "short_description": "WARDOGS는 최대 100명의 플레이어가 참가하는 대규모 밀리터리 샌드박스 FPS이며 전술적인 교전, 제병합동 전투와 건축 및 파괴 메커니즘을 결합한 게임입니다.",
+      "release_date": "2022년 1월 18일",
+      "short_description": "사상 최고봉의 디지털 카드 게임으로!",
       "tags": [
-        "앞서 해보기",
-        "1인칭 슈팅",
+        "카드 게임",
+        "무료 플레이",
+        "트레이딩 카드 게임",
+        "전략",
         "멀티플레이어",
-        "군사",
-        "액션",
-        "전술",
         "PvP",
-        "현실적",
-        "슈팅",
-        "전투"
+        "애니메이션",
+        "카드 배틀",
+        "턴제 전술",
+        "시뮬레이션"
       ]
     },
     {
@@ -1022,28 +1044,6 @@
         "경제",
         "직업 시뮬레이션",
         "선택의 중요성"
-      ]
-    },
-    {
-      "appid": 1449850,
-      "name": "Yu-Gi-Oh! Master Duel",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/c3f87e2374fab93f9f05661493bdf4e43ea70776/header.jpg?t=1793252158",
-      "developers": [
-        "KONAMI"
-      ],
-      "release_date": "2022년 1월 18일",
-      "short_description": "사상 최고봉의 디지털 카드 게임으로!",
-      "tags": [
-        "카드 게임",
-        "무료 플레이",
-        "트레이딩 카드 게임",
-        "전략",
-        "멀티플레이어",
-        "PvP",
-        "애니메이션",
-        "카드 배틀",
-        "턴제 전술",
-        "시뮬레이션"
       ]
     }
   ]
