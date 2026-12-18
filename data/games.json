@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:45:49.836772+00:00",
+  "updated_at": "2026-12-18T02:59:21.923738+00:00",
   "count": 47,
   "games": [
     {
@@ -274,28 +274,6 @@
       ]
     },
     {
-      "appid": 381210,
-      "name": "Dead by Daylight",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
-      "developers": [
-        "Behaviour Interactive Inc."
-      ],
-      "release_date": "2016년 6월 14일",
-      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
-      "tags": [
-        "공포",
-        "멀티플레이어",
-        "생존 공포",
-        "유혈",
-        "온라인 협동",
-        "협동",
-        "생존",
-        "팀 기반",
-        "폭력",
-        "3인칭"
-      ]
-    },
-    {
       "appid": 2767030,
       "name": "마블 라이벌즈",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
@@ -318,9 +296,119 @@
       ]
     },
     {
+      "appid": 1973530,
+      "name": "Limbus Company",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596",
+      "developers": [
+        "ProjectMoon"
+      ],
+      "release_date": "2023년 2월 26일",
+      "short_description": "림버스 컴퍼니의 관리자가 되어 12명의 수감자를 이끌고, 폐쇄된 로보토미 코퍼레이션 지부로 들어가 황금가지를 탈환하세요.",
+      "tags": [
+        "풍부한 스토리",
+        "깊은 세계관",
+        "무료 플레이",
+        "턴제 전투",
+        "비주얼 노벨",
+        "턴제 전술",
+        "웅장한 사운드트랙",
+        "싱글 플레이어",
+        "전략",
+        "RPG"
+      ]
+    },
+    {
+      "appid": 381210,
+      "name": "Dead by Daylight",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
+      "developers": [
+        "Behaviour Interactive Inc."
+      ],
+      "release_date": "2016년 6월 14일",
+      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
+      "tags": [
+        "공포",
+        "멀티플레이어",
+        "생존 공포",
+        "유혈",
+        "온라인 협동",
+        "협동",
+        "생존",
+        "팀 기반",
+        "폭력",
+        "3인칭"
+      ]
+    },
+    {
+      "appid": 322170,
+      "name": "Geometry Dash",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg?t=1775300400",
+      "developers": [
+        "RobTop Games"
+      ],
+      "release_date": "2014년 12월 22일",
+      "short_description": "Jump and fly your way through danger in this rhythm-based action platformer!",
+      "tags": [
+        "초고난도",
+        "음악",
+        "레벨 에디터",
+        "웅장한 사운드트랙",
+        "2D",
+        "정밀 플랫폼",
+        "리듬",
+        "싱글 플레이어",
+        "플랫폼",
+        "다채로운"
+      ]
+    },
+    {
+      "appid": 3240220,
+      "name": "Grand Theft Auto V 인핸스드",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
+      "developers": [
+        "Rockstar North"
+      ],
+      "release_date": "2025년 3월 4일",
+      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
+      "tags": [
+        "오픈 월드",
+        "선정적 콘텐츠",
+        "액션",
+        "멀티플레이어",
+        "범죄",
+        "슈팅",
+        "3인칭",
+        "어드벤처",
+        "1인칭",
+        "레이싱"
+      ]
+    },
+    {
+      "appid": 553850,
+      "name": "HELLDIVERS™ 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
+      "developers": [
+        "Arrowhead Game Studios"
+      ],
+      "release_date": "2024년 2월 8일",
+      "short_description": "은하계 최고의 공격 부대. 빠르고, 정신없고, 격렬한 3인칭 슈팅 게임에서 헬다이버가 되어 적대적인 은하계 전역을 누비며 자유를 위해 싸우세요.",
+      "tags": [
+        "온라인 협동",
+        "PvE",
+        "3인칭 슈팅",
+        "멀티플레이어",
+        "슈팅",
+        "액션",
+        "협동",
+        "공상과학",
+        "익스트랙션 슈터",
+        "자본주의"
+      ]
+    },
+    {
       "appid": 4150720,
       "name": "PUKEY GODDESS SHOT TRICK",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596",
       "developers": [
         "Alliance Arts",
         "WHO YOU"
@@ -363,91 +451,25 @@
       ]
     },
     {
-      "appid": 553850,
-      "name": "HELLDIVERS™ 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
+      "appid": 252490,
+      "name": "Rust",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
       "developers": [
-        "Arrowhead Game Studios"
+        "Facepunch Studios"
       ],
-      "release_date": "2024년 2월 8일",
-      "short_description": "은하계 최고의 공격 부대. 빠르고, 정신없고, 격렬한 3인칭 슈팅 게임에서 헬다이버가 되어 적대적인 은하계 전역을 누비며 자유를 위해 싸우세요.",
+      "release_date": "2018년 2월 8일",
+      "short_description": "Rust에서의 목표는 오직 하나, 바로 살아남는 것입니다. 섬의 야생 동물, 다른 주민, 환경, 다른 생존자 모두가 여러분의 목숨을 노립니다. 하루 더 살아남을 수 있다면 수단과 방법을 가리지 마세요.",
       "tags": [
-        "온라인 협동",
-        "PvE",
-        "3인칭 슈팅",
+        "생존",
+        "크래프팅",
         "멀티플레이어",
-        "슈팅",
-        "액션",
-        "협동",
-        "공상과학",
-        "익스트랙션 슈터",
-        "자본주의"
-      ]
-    },
-    {
-      "appid": 322170,
-      "name": "Geometry Dash",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg?t=1775300400",
-      "developers": [
-        "RobTop Games"
-      ],
-      "release_date": "2014년 12월 22일",
-      "short_description": "Jump and fly your way through danger in this rhythm-based action platformer!",
-      "tags": [
-        "초고난도",
-        "음악",
-        "레벨 에디터",
-        "웅장한 사운드트랙",
-        "2D",
-        "정밀 플랫폼",
-        "리듬",
-        "싱글 플레이어",
-        "플랫폼",
-        "다채로운"
-      ]
-    },
-    {
-      "appid": 1973530,
-      "name": "Limbus Company",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596",
-      "developers": [
-        "ProjectMoon"
-      ],
-      "release_date": "2023년 2월 26일",
-      "short_description": "림버스 컴퍼니의 관리자가 되어 12명의 수감자를 이끌고, 폐쇄된 로보토미 코퍼레이션 지부로 들어가 황금가지를 탈환하세요.",
-      "tags": [
-        "풍부한 스토리",
-        "깊은 세계관",
-        "무료 플레이",
-        "턴제 전투",
-        "비주얼 노벨",
-        "턴제 전술",
-        "웅장한 사운드트랙",
-        "싱글 플레이어",
-        "전략",
-        "RPG"
-      ]
-    },
-    {
-      "appid": 3240220,
-      "name": "Grand Theft Auto V 인핸스드",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
-      "developers": [
-        "Rockstar North"
-      ],
-      "release_date": "2025년 3월 4일",
-      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
-      "tags": [
         "오픈 월드",
-        "선정적 콘텐츠",
-        "액션",
-        "멀티플레이어",
-        "범죄",
-        "슈팅",
-        "3인칭",
+        "오픈 월드 생존 제작",
+        "건설",
+        "PvP",
+        "샌드박스",
         "어드벤처",
-        "1인칭",
-        "레이싱"
+        "1인칭"
       ]
     },
     {
@@ -517,28 +539,6 @@
       ]
     },
     {
-      "appid": 252490,
-      "name": "Rust",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
-      "developers": [
-        "Facepunch Studios"
-      ],
-      "release_date": "2018년 2월 8일",
-      "short_description": "Rust에서의 목표는 오직 하나, 바로 살아남는 것입니다. 섬의 야생 동물, 다른 주민, 환경, 다른 생존자 모두가 여러분의 목숨을 노립니다. 하루 더 살아남을 수 있다면 수단과 방법을 가리지 마세요.",
-      "tags": [
-        "생존",
-        "크래프팅",
-        "멀티플레이어",
-        "오픈 월드",
-        "오픈 월드 생존 제작",
-        "건설",
-        "PvP",
-        "샌드박스",
-        "어드벤처",
-        "1인칭"
-      ]
-    },
-    {
       "appid": 250900,
       "name": "The Binding of Isaac: Rebirth",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365",
@@ -579,30 +579,8 @@
         "RPG",
         "시뮬레이션",
         "농업",
-        "샌드박스",
-        "크래프팅"
-      ]
-    },
-    {
-      "appid": 284160,
-      "name": "BeamNG.drive",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1797333371",
-      "developers": [
-        "BeamNG"
-      ],
-      "release_date": "2015년 5월 29일",
-      "short_description": "뭐든지 할 수 있는 동적 소프트 보디 물리 시뮬레이터입니다.",
-      "tags": [
-        "시뮬레이션",
-        "운전",
-        "물리",
-        "현실적",
-        "파괴",
-        "자동차 시뮬레이션",
-        "샌드박스",
-        "오픈 월드",
-        "레이싱",
-        "멀티플레이어"
+        "크래프팅",
+        "샌드박스"
       ]
     },
     {
@@ -650,28 +628,6 @@
       ]
     },
     {
-      "appid": 1623730,
-      "name": "Palworld / 팰월드",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
-      "developers": [
-        "Pocketpair"
-      ],
-      "release_date": "2026년 7월 9일",
-      "short_description": "드넓은 세계에 서식하는 신비한 생물 &quot;팰&quot;을 수집하여 전투, 건축, 농업에 투입하거나 공장에서 일을 시키는 등, 전에 없던 새로운 체험을 선사하는 멀티 지원 오픈월드 서바이벌 크래프트 게임입니다.",
-      "tags": [
-        "오픈 월드",
-        "생존",
-        "생명체 수집",
-        "멀티플레이어",
-        "오픈 월드 생존 제작",
-        "크래프팅",
-        "온라인 협동",
-        "인디",
-        "협동",
-        "어드벤처"
-      ]
-    },
-    {
       "appid": 271590,
       "name": "Grand Theft Auto V 레거시",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
@@ -691,6 +647,28 @@
         "슈팅",
         "어드벤처",
         "싱글 플레이어"
+      ]
+    },
+    {
+      "appid": 284160,
+      "name": "BeamNG.drive",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1797333371",
+      "developers": [
+        "BeamNG"
+      ],
+      "release_date": "2015년 5월 29일",
+      "short_description": "뭐든지 할 수 있는 동적 소프트 보디 물리 시뮬레이터입니다.",
+      "tags": [
+        "시뮬레이션",
+        "운전",
+        "물리",
+        "현실적",
+        "파괴",
+        "자동차 시뮬레이션",
+        "샌드박스",
+        "오픈 월드",
+        "레이싱",
+        "멀티플레이어"
       ]
     },
     {
@@ -739,6 +717,28 @@
       ]
     },
     {
+      "appid": 1623730,
+      "name": "Palworld / 팰월드",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "developers": [
+        "Pocketpair"
+      ],
+      "release_date": "2026년 7월 9일",
+      "short_description": "드넓은 세계에 서식하는 신비한 생물 &quot;팰&quot;을 수집하여 전투, 건축, 농업에 투입하거나 공장에서 일을 시키는 등, 전에 없던 새로운 체험을 선사하는 멀티 지원 오픈월드 서바이벌 크래프트 게임입니다.",
+      "tags": [
+        "오픈 월드",
+        "생존",
+        "생명체 수집",
+        "멀티플레이어",
+        "오픈 월드 생존 제작",
+        "크래프팅",
+        "온라인 협동",
+        "인디",
+        "협동",
+        "어드벤처"
+      ]
+    },
+    {
       "appid": 2507950,
       "name": "Delta Force",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/cef9606bf23e45dd41d91582a779d310a9d5ff84/header_alt_assets_15_koreana.jpg?t=1796177710",
@@ -780,6 +780,28 @@
         "생존",
         "공포",
         "유혈"
+      ]
+    },
+    {
+      "appid": 3241660,
+      "name": "R.E.P.O.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+      "developers": [
+        "semiwork"
+      ],
+      "release_date": "2025년 2월 26일",
+      "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
+      "tags": [
+        "공포",
+        "온라인 협동",
+        "멀티플레이어",
+        "코미디",
+        "협동",
+        "물리",
+        "1인칭",
+        "3D",
+        "잠입",
+        "생존"
       ]
     },
     {
@@ -827,31 +849,9 @@
       ]
     },
     {
-      "appid": 3241660,
-      "name": "R.E.P.O.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
-      "developers": [
-        "semiwork"
-      ],
-      "release_date": "2025년 2월 26일",
-      "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
-      "tags": [
-        "공포",
-        "온라인 협동",
-        "멀티플레이어",
-        "코미디",
-        "협동",
-        "물리",
-        "1인칭",
-        "3D",
-        "잠입",
-        "생존"
-      ]
-    },
-    {
       "appid": 322330,
       "name": "Don't Starve Together",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1793044716",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/8f41bb4a25f7f77460894b82356e61e66541cf5b/header_alt_assets_48.jpg?t=1797535746",
       "developers": [
         "Klei Entertainment"
       ],
@@ -871,31 +871,9 @@
       ]
     },
     {
-      "appid": 1808500,
-      "name": "ARC Raiders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
-      "developers": [
-        "Embark Studios"
-      ],
-      "release_date": "2025년 10월 30일",
-      "short_description": "ARC Raiders는 아크라 불리는 미지의 머신들에게 침공당한 위험천만한 미래 지구를 배경으로 하는 멀티플레이어 구출 어드벤처 게임입니다.",
-      "tags": [
-        "익스트랙션 슈터",
-        "PvE",
-        "멀티플레이어",
-        "PvP",
-        "3인칭 슈팅",
-        "슈팅",
-        "온라인 협동",
-        "포스트아포칼립스",
-        "생존",
-        "공상과학"
-      ]
-    },
-    {
       "appid": 252950,
       "name": "Rocket League®",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/f7e14a6463d87a6820d25cdaff177b7ffe459dfc/header_alt_assets_18.jpg?t=1797267586",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/f7e14a6463d87a6820d25cdaff177b7ffe459dfc/header_alt_assets_18.jpg?t=1797529800",
       "developers": [
         "Psyonix LLC"
       ],
@@ -912,6 +890,28 @@
         "미식축구",
         "빠른 진행",
         "협동"
+      ]
+    },
+    {
+      "appid": 1808500,
+      "name": "ARC Raiders",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
+      "developers": [
+        "Embark Studios"
+      ],
+      "release_date": "2025년 10월 30일",
+      "short_description": "ARC Raiders는 아크라 불리는 미지의 머신들에게 침공당한 위험천만한 미래 지구를 배경으로 하는 멀티플레이어 구출 어드벤처 게임입니다.",
+      "tags": [
+        "익스트랙션 슈터",
+        "멀티플레이어",
+        "PvE",
+        "PvP",
+        "3인칭 슈팅",
+        "슈팅",
+        "온라인 협동",
+        "포스트아포칼립스",
+        "생존",
+        "공상과학"
       ]
     },
     {
@@ -959,6 +959,28 @@
       ]
     },
     {
+      "appid": 394360,
+      "name": "Hearts of Iron IV",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1797515928",
+      "developers": [
+        "Paradox Development Studio"
+      ],
+      "release_date": "2016년 6월 6일",
+      "short_description": "Victory is at your fingertips! Your ability to lead your nation is your supreme weapon, the strategy game Hearts of Iron IV lets you take command of any nation in World War II; the most engaging conflict in world history.",
+      "tags": [
+        "전략",
+        "제2차 세계 대전",
+        "대전략",
+        "전쟁",
+        "역사",
+        "군사",
+        "대체 역사",
+        "멀티플레이어",
+        "시뮬레이션",
+        "전술"
+      ]
+    },
+    {
       "appid": 1203220,
       "name": "NARAKA: BLADEPOINT",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
@@ -981,50 +1003,6 @@
       ]
     },
     {
-      "appid": 394360,
-      "name": "Hearts of Iron IV",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1795531455",
-      "developers": [
-        "Paradox Development Studio"
-      ],
-      "release_date": "2016년 6월 6일",
-      "short_description": "Victory is at your fingertips! Your ability to lead your nation is your supreme weapon, the strategy game Hearts of Iron IV lets you take command of any nation in World War II; the most engaging conflict in world history.",
-      "tags": [
-        "전략",
-        "제2차 세계 대전",
-        "대전략",
-        "전쟁",
-        "역사",
-        "군사",
-        "대체 역사",
-        "멀티플레이어",
-        "시뮬레이션",
-        "전술"
-      ]
-    },
-    {
-      "appid": 1449850,
-      "name": "Yu-Gi-Oh! Master Duel",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/c3f87e2374fab93f9f05661493bdf4e43ea70776/header.jpg?t=1793252158",
-      "developers": [
-        "KONAMI"
-      ],
-      "release_date": "2022년 1월 18일",
-      "short_description": "사상 최고봉의 디지털 카드 게임으로!",
-      "tags": [
-        "카드 게임",
-        "무료 플레이",
-        "트레이딩 카드 게임",
-        "전략",
-        "멀티플레이어",
-        "PvP",
-        "애니메이션",
-        "카드 배틀",
-        "턴제 전술",
-        "시뮬레이션"
-      ]
-    },
-    {
       "appid": 4000,
       "name": "Garry's Mod",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1796661749",
@@ -1044,6 +1022,28 @@
         "1인칭",
         "싱글 플레이어",
         "1인칭 슈팅"
+      ]
+    },
+    {
+      "appid": 1364780,
+      "name": "Street Fighter 6",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1796962430",
+      "developers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "release_date": "2023년 6월 1일",
+      "short_description": "시리즈 최신작 『Street Fighter 6』, 2023년 6월 2일 발매 결정! RE ENGINE으로 개발된 본 작품은 대형 모드 「World Tour」, 「Fighting Ground」, 「Battle Hub」로 구성되어 있다. 새로운 「스트리트 파이터」에는 지금까지의 시리즈에는 없었던 새로운 체험이 기다리고 있다.",
+      "tags": [
+        "2D 격투",
+        "격투",
+        "아케이드",
+        "캐릭터 커스터마이즈",
+        "멀티플레이어",
+        "액션",
+        "PvP",
+        "경쟁",
+        "어드벤처",
+        "로컬 멀티플레이어"
       ]
     }
   ]
