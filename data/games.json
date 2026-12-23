@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:41:29.300817+00:00",
+  "updated_at": "2026-12-23T03:53:17.991160+00:00",
   "count": 46,
   "games": [
     {
@@ -274,25 +274,47 @@
       ]
     },
     {
-      "appid": 230410,
-      "name": "Warframe",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "appid": 322170,
+      "name": "Geometry Dash",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg?t=1775300400",
       "developers": [
-        "Digital Extremes"
+        "RobTop Games"
       ],
-      "release_date": "2013년 3월 25일",
-      "short_description": "이 스토리 중심의 부분 유료 온라인 액션 게임에서 그 누구도 멈출 수 없는 강력한 전사로 깨어나 동료들과 함께 싸움에 임하세요. 여러 행성에 걸쳐 뻗어나가는 성계 이곳저곳에서 전쟁을 벌이는 세력들과 맞서며, 신비로운 인물, 로터스의 안내에 따르며 워프레임을 레벨업하고, 파괴적인 화력을 가진 무기고를 쌓아올리고, 이 짜릿한, 전혀 새로운 장르의 3인칭 전투 경험 속의 거대한 오픈 월드에서 여러분의 진짜 잠재력을 불러일으키세요.",
+      "release_date": "2014년 12월 22일",
+      "short_description": "Jump and fly your way through danger in this rhythm-based action platformer!",
       "tags": [
-        "무료 플레이",
-        "약탈 슈팅",
-        "액션 RPG",
-        "3인칭 슈팅",
-        "액션",
-        "RPG",
-        "3인칭",
-        "MMO",
+        "초고난도",
+        "음악",
+        "레벨 에디터",
+        "웅장한 사운드트랙",
+        "2D",
+        "정밀 플랫폼",
+        "리듬",
+        "싱글 플레이어",
+        "플랫폼",
+        "다채로운"
+      ]
+    },
+    {
+      "appid": 381210,
+      "name": "Dead by Daylight",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1797955144",
+      "developers": [
+        "Behaviour Interactive Inc."
+      ],
+      "release_date": "2016년 6월 14일",
+      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
+      "tags": [
+        "공포",
+        "멀티플레이어",
+        "생존 공포",
+        "유혈",
         "온라인 협동",
-        "캐릭터 커스터마이즈"
+        "협동",
+        "생존",
+        "팀 기반",
+        "폭력",
+        "3인칭"
       ]
     },
     {
@@ -318,47 +340,25 @@
       ]
     },
     {
-      "appid": 322170,
-      "name": "Geometry Dash",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg?t=1775300400",
+      "appid": 230410,
+      "name": "Warframe",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
       "developers": [
-        "RobTop Games"
+        "Digital Extremes"
       ],
-      "release_date": "2014년 12월 22일",
-      "short_description": "Jump and fly your way through danger in this rhythm-based action platformer!",
+      "release_date": "2013년 3월 25일",
+      "short_description": "이 스토리 중심의 부분 유료 온라인 액션 게임에서 그 누구도 멈출 수 없는 강력한 전사로 깨어나 동료들과 함께 싸움에 임하세요. 여러 행성에 걸쳐 뻗어나가는 성계 이곳저곳에서 전쟁을 벌이는 세력들과 맞서며, 신비로운 인물, 로터스의 안내에 따르며 워프레임을 레벨업하고, 파괴적인 화력을 가진 무기고를 쌓아올리고, 이 짜릿한, 전혀 새로운 장르의 3인칭 전투 경험 속의 거대한 오픈 월드에서 여러분의 진짜 잠재력을 불러일으키세요.",
       "tags": [
-        "초고난도",
-        "음악",
-        "레벨 에디터",
-        "웅장한 사운드트랙",
-        "2D",
-        "정밀 플랫폼",
-        "리듬",
-        "싱글 플레이어",
-        "플랫폼",
-        "다채로운"
-      ]
-    },
-    {
-      "appid": 381210,
-      "name": "Dead by Daylight",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
-      "developers": [
-        "Behaviour Interactive Inc."
-      ],
-      "release_date": "2016년 6월 14일",
-      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
-      "tags": [
-        "공포",
-        "멀티플레이어",
-        "생존 공포",
-        "유혈",
+        "무료 플레이",
+        "약탈 슈팅",
+        "액션 RPG",
+        "3인칭 슈팅",
+        "액션",
+        "RPG",
+        "3인칭",
+        "MMO",
         "온라인 협동",
-        "협동",
-        "생존",
-        "팀 기반",
-        "폭력",
-        "3인칭"
+        "캐릭터 커스터마이즈"
       ]
     },
     {
@@ -384,28 +384,6 @@
       ]
     },
     {
-      "appid": 3240220,
-      "name": "Grand Theft Auto V 인핸스드",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
-      "developers": [
-        "Rockstar North"
-      ],
-      "release_date": "2025년 3월 4일",
-      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
-      "tags": [
-        "오픈 월드",
-        "선정적 콘텐츠",
-        "액션",
-        "멀티플레이어",
-        "범죄",
-        "슈팅",
-        "3인칭",
-        "어드벤처",
-        "1인칭",
-        "레이싱"
-      ]
-    },
-    {
       "appid": 105600,
       "name": "Terraria",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636",
@@ -428,25 +406,25 @@
       ]
     },
     {
-      "appid": 550,
-      "name": "Left 4 Dead 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
+      "appid": 3240220,
+      "name": "Grand Theft Auto V 인핸스드",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
       "developers": [
-        "Valve"
+        "Rockstar North"
       ],
-      "release_date": "2009년 11월 16일",
-      "short_description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
+      "release_date": "2025년 3월 4일",
+      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
       "tags": [
-        "좀비",
-        "협동",
-        "1인칭 슈팅",
-        "멀티플레이어",
-        "슈팅",
-        "온라인 협동",
+        "오픈 월드",
+        "선정적 콘텐츠",
         "액션",
-        "생존",
-        "공포",
-        "유혈"
+        "멀티플레이어",
+        "범죄",
+        "슈팅",
+        "3인칭",
+        "어드벤처",
+        "1인칭",
+        "레이싱"
       ]
     },
     {
@@ -469,6 +447,28 @@
         "공상과학",
         "익스트랙션 슈터",
         "자본주의"
+      ]
+    },
+    {
+      "appid": 550,
+      "name": "Left 4 Dead 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
+      "developers": [
+        "Valve"
+      ],
+      "release_date": "2009년 11월 16일",
+      "short_description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
+      "tags": [
+        "좀비",
+        "협동",
+        "1인칭 슈팅",
+        "멀티플레이어",
+        "슈팅",
+        "온라인 협동",
+        "액션",
+        "생존",
+        "공포",
+        "유혈"
       ]
     },
     {
@@ -538,29 +538,6 @@
       ]
     },
     {
-      "appid": 250900,
-      "name": "The Binding of Isaac: Rebirth",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365",
-      "developers": [
-        "Nicalis, Inc.",
-        "Edmund McMillen"
-      ],
-      "release_date": "2014년 11월 4일",
-      "short_description": "The Binding of Isaac: Rebirth is a randomly generated action RPG shooter with heavy Rogue-like elements. Following Isaac on his journey players will find bizarre treasures that change Isaac’s form giving him super human abilities and enabling him to fight off droves of mysterious creatures, discover secrets and fight his way to safety.",
-      "tags": [
-        "액션 로그라이크",
-        "로그라이크",
-        "인디",
-        "리플레이 가치",
-        "초고난도",
-        "픽셀 그래픽",
-        "던전 크롤러",
-        "웅장한 사운드트랙",
-        "싱글 플레이어",
-        "어두운"
-      ]
-    },
-    {
       "appid": 440,
       "name": "Team Fortress 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
@@ -583,25 +560,26 @@
       ]
     },
     {
-      "appid": 1030300,
-      "name": "Hollow Knight: Silksong",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "appid": 250900,
+      "name": "The Binding of Isaac: Rebirth",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365",
       "developers": [
-        "Team Cherry"
+        "Nicalis, Inc.",
+        "Edmund McMillen"
       ],
-      "release_date": "2025년 9월 4일",
-      "short_description": "할로우 나이트: 실크송에서 광활하고 저주받은 왕국을 탐험하세요! 실크와 노래가 지배하는 땅의 정상에 오르며 탐험하고, 싸우고, 살아남으세요.",
+      "release_date": "2014년 11월 4일",
+      "short_description": "The Binding of Isaac: Rebirth is a randomly generated action RPG shooter with heavy Rogue-like elements. Following Isaac on his journey players will find bizarre treasures that change Isaac’s form giving him super human abilities and enabling him to fight off droves of mysterious creatures, discover secrets and fight his way to safety.",
       "tags": [
-        "메트로배니아",
-        "초고난도",
+        "액션 로그라이크",
+        "로그라이크",
         "인디",
+        "리플레이 가치",
+        "초고난도",
+        "픽셀 그래픽",
+        "던전 크롤러",
         "웅장한 사운드트랙",
-        "소울라이크",
-        "2D",
         "싱글 플레이어",
-        "플랫폼",
-        "탐험",
-        "여주인공"
+        "어두운"
       ]
     },
     {
@@ -650,26 +628,25 @@
       ]
     },
     {
-      "appid": 4150720,
-      "name": "PUKEY GODDESS SHOT TRICK",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596",
+      "appid": 1030300,
+      "name": "Hollow Knight: Silksong",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
       "developers": [
-        "Alliance Arts",
-        "WHO YOU"
+        "Team Cherry"
       ],
-      "release_date": "2026년 12월 8일",
-      "short_description": "당신을 죽이고 싶을 만큼 사랑하는 악마와 펼치는 러시안룰렛 음주 서바이벌! 영혼을 토하는 쪽은 과연... 악마일까, 당신일까? 취할수록 룰은 무너지고... 죽도록 황홀한 하룻밤을 마음껏 즐겨라!",
+      "release_date": "2025년 9월 4일",
+      "short_description": "할로우 나이트: 실크송에서 광활하고 저주받은 왕국을 탐험하세요! 실크와 노래가 지배하는 땅의 정상에 오르며 탐험하고, 싸우고, 살아남으세요.",
       "tags": [
-        "도박",
-        "애니메이션",
-        "악령",
-        "복수 결말",
+        "메트로배니아",
+        "초고난도",
         "인디",
-        "로그라이트",
-        "헨타이",
-        "심리적 공포",
-        "귀여운",
-        "어두운"
+        "웅장한 사운드트랙",
+        "소울라이크",
+        "2D",
+        "싱글 플레이어",
+        "플랫폼",
+        "탐험",
+        "여주인공"
       ]
     },
     {
@@ -695,25 +672,26 @@
       ]
     },
     {
-      "appid": 271590,
-      "name": "Grand Theft Auto V 레거시",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
+      "appid": 4150720,
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596",
       "developers": [
-        "Rockstar North"
+        "Alliance Arts",
+        "WHO YOU"
       ],
-      "release_date": "2015년 4월 13일",
-      "short_description": "PC용 Grand Theft Auto V는 각종 수상에 빛나는 로스 산토스와 블레인 카운티의 거대한 세상을 최대 4K 이상의 해상도로 둘러볼 수 있는 기회를 플레이어에게 제공하며, 초당 60프레임으로 게임을 실행할 수도 있습니다.",
+      "release_date": "2026년 12월 8일",
+      "short_description": "당신을 죽이고 싶을 만큼 사랑하는 악마와 펼치는 러시안룰렛 음주 서바이벌! 영혼을 토하는 쪽은 과연... 악마일까, 당신일까? 취할수록 룰은 무너지고... 죽도록 황홀한 하룻밤을 마음껏 즐겨라!",
       "tags": [
-        "오픈 월드",
-        "액션",
-        "멀티플레이어",
-        "범죄",
-        "자동차 시뮬레이션",
-        "3인칭",
-        "1인칭",
-        "슈팅",
-        "어드벤처",
-        "싱글 플레이어"
+        "도박",
+        "애니메이션",
+        "악령",
+        "복수 결말",
+        "인디",
+        "로그라이트",
+        "헨타이",
+        "심리적 공포",
+        "귀여운",
+        "어두운"
       ]
     },
     {
@@ -739,6 +717,50 @@
       ]
     },
     {
+      "appid": 1203220,
+      "name": "NARAKA: BLADEPOINT",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
+      "developers": [
+        "24 Entertainment"
+      ],
+      "release_date": "2021년 8월 11일",
+      "short_description": "나라카: 블레이드포인트는 60명의 유저가 동시에 플레이하며, 와이어 액션과 근거리 전투가 합쳐져 화려한 난전을 연출합니다. 중력을 거스르는 움직임, 방대한 근거리 및 원거리 무기, 디테일한 커스터마이징 기능 등 각각의 스타일이 다른 다양한 영웅들과 개성 넘치는 스킨 등 아시아의 배경 속 전설적인 전투 액션을 지금 바로 느껴보세요.",
+      "tags": [
+        "배틀 로얄",
+        "멀티플레이어",
+        "무술",
+        "PvP",
+        "액션",
+        "캐릭터 커스터마이즈",
+        "여주인공",
+        "MMO",
+        "격투",
+        "생존"
+      ]
+    },
+    {
+      "appid": 271590,
+      "name": "Grand Theft Auto V 레거시",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
+      "developers": [
+        "Rockstar North"
+      ],
+      "release_date": "2015년 4월 13일",
+      "short_description": "PC용 Grand Theft Auto V는 각종 수상에 빛나는 로스 산토스와 블레인 카운티의 거대한 세상을 최대 4K 이상의 해상도로 둘러볼 수 있는 기회를 플레이어에게 제공하며, 초당 60프레임으로 게임을 실행할 수도 있습니다.",
+      "tags": [
+        "오픈 월드",
+        "액션",
+        "멀티플레이어",
+        "범죄",
+        "자동차 시뮬레이션",
+        "3인칭",
+        "1인칭",
+        "슈팅",
+        "어드벤처",
+        "싱글 플레이어"
+      ]
+    },
+    {
       "appid": 284160,
       "name": "BeamNG.drive",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1797333371",
@@ -758,6 +780,28 @@
         "오픈 월드",
         "멀티플레이어",
         "레이싱"
+      ]
+    },
+    {
+      "appid": 2807960,
+      "name": "Battlefield™ 6",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1796745552",
+      "developers": [
+        "Battlefield Studios"
+      ],
+      "release_date": "2025년 10월 10일",
+      "short_description": "최고의 전면전을 경험하세요. 전차, 전투기, 거대한 병기로 가득한 전쟁에서 가장 치명적인 무기는 여러분의 분대입니다.",
+      "tags": [
+        "멀티플레이어",
+        "1인칭 슈팅",
+        "싱글 플레이어",
+        "군사",
+        "슈팅",
+        "액션",
+        "전쟁",
+        "현대",
+        "전투",
+        "배틀 로얄"
       ]
     },
     {
@@ -802,50 +846,6 @@
         "온라인 협동",
         "액션",
         "총 커스터마이즈"
-      ]
-    },
-    {
-      "appid": 1203220,
-      "name": "NARAKA: BLADEPOINT",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
-      "developers": [
-        "24 Entertainment"
-      ],
-      "release_date": "2021년 8월 11일",
-      "short_description": "나라카: 블레이드포인트는 60명의 유저가 동시에 플레이하며, 와이어 액션과 근거리 전투가 합쳐져 화려한 난전을 연출합니다. 중력을 거스르는 움직임, 방대한 근거리 및 원거리 무기, 디테일한 커스터마이징 기능 등 각각의 스타일이 다른 다양한 영웅들과 개성 넘치는 스킨 등 아시아의 배경 속 전설적인 전투 액션을 지금 바로 느껴보세요.",
-      "tags": [
-        "배틀 로얄",
-        "멀티플레이어",
-        "무술",
-        "PvP",
-        "액션",
-        "캐릭터 커스터마이즈",
-        "여주인공",
-        "MMO",
-        "격투",
-        "생존"
-      ]
-    },
-    {
-      "appid": 2807960,
-      "name": "Battlefield™ 6",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1796745552",
-      "developers": [
-        "Battlefield Studios"
-      ],
-      "release_date": "2025년 10월 10일",
-      "short_description": "최고의 전면전을 경험하세요. 전차, 전투기, 거대한 병기로 가득한 전쟁에서 가장 치명적인 무기는 여러분의 분대입니다.",
-      "tags": [
-        "멀티플레이어",
-        "1인칭 슈팅",
-        "군사",
-        "싱글 플레이어",
-        "슈팅",
-        "액션",
-        "전쟁",
-        "현대",
-        "전투",
-        "배틀 로얄"
       ]
     },
     {
@@ -917,7 +917,7 @@
     {
       "appid": 1808500,
       "name": "ARC Raiders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1796894673",
       "developers": [
         "Embark Studios"
       ],
