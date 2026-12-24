@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:53:17.991160+00:00",
+  "updated_at": "2026-12-24T03:56:51.741133+00:00",
   "count": 46,
   "games": [
     {
@@ -181,7 +181,7 @@
     {
       "appid": 236390,
       "name": "War Thunder",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1797412150",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798023459",
       "developers": [
         "Gaijin Entertainment"
       ],
@@ -190,8 +190,8 @@
       "tags": [
         "무료 플레이",
         "차량 전투",
-        "액션",
         "시뮬레이션",
+        "액션",
         "전투",
         "제트",
         "VR",
@@ -242,6 +242,28 @@
         "액션",
         "팀 기반",
         "경쟁"
+      ]
+    },
+    {
+      "appid": 381210,
+      "name": "Dead by Daylight",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1797955144",
+      "developers": [
+        "Behaviour Interactive Inc."
+      ],
+      "release_date": "2016년 6월 14일",
+      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
+      "tags": [
+        "공포",
+        "멀티플레이어",
+        "생존 공포",
+        "유혈",
+        "온라인 협동",
+        "협동",
+        "생존",
+        "팀 기반",
+        "폭력",
+        "3인칭"
       ]
     },
     {
@@ -296,28 +318,6 @@
       ]
     },
     {
-      "appid": 381210,
-      "name": "Dead by Daylight",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1797955144",
-      "developers": [
-        "Behaviour Interactive Inc."
-      ],
-      "release_date": "2016년 6월 14일",
-      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
-      "tags": [
-        "공포",
-        "멀티플레이어",
-        "생존 공포",
-        "유혈",
-        "온라인 협동",
-        "협동",
-        "생존",
-        "팀 기반",
-        "폭력",
-        "3인칭"
-      ]
-    },
-    {
       "appid": 413150,
       "name": "Stardew Valley",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
@@ -337,6 +337,28 @@
         "농업",
         "샌드박스",
         "크래프팅"
+      ]
+    },
+    {
+      "appid": 553850,
+      "name": "HELLDIVERS™ 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
+      "developers": [
+        "Arrowhead Game Studios"
+      ],
+      "release_date": "2024년 2월 8일",
+      "short_description": "은하계 최고의 공격 부대. 빠르고, 정신없고, 격렬한 3인칭 슈팅 게임에서 헬다이버가 되어 적대적인 은하계 전역을 누비며 자유를 위해 싸우세요.",
+      "tags": [
+        "온라인 협동",
+        "PvE",
+        "3인칭 슈팅",
+        "멀티플레이어",
+        "슈팅",
+        "액션",
+        "협동",
+        "공상과학",
+        "익스트랙션 슈터",
+        "자본주의"
       ]
     },
     {
@@ -428,25 +450,25 @@
       ]
     },
     {
-      "appid": 553850,
-      "name": "HELLDIVERS™ 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
+      "appid": 1973530,
+      "name": "Limbus Company",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506",
       "developers": [
-        "Arrowhead Game Studios"
+        "ProjectMoon"
       ],
-      "release_date": "2024년 2월 8일",
-      "short_description": "은하계 최고의 공격 부대. 빠르고, 정신없고, 격렬한 3인칭 슈팅 게임에서 헬다이버가 되어 적대적인 은하계 전역을 누비며 자유를 위해 싸우세요.",
+      "release_date": "2023년 2월 26일",
+      "short_description": "림버스 컴퍼니의 관리자가 되어 12명의 수감자를 이끌고, 폐쇄된 로보토미 코퍼레이션 지부로 들어가 황금가지를 탈환하세요.",
       "tags": [
-        "온라인 협동",
-        "PvE",
-        "3인칭 슈팅",
-        "멀티플레이어",
-        "슈팅",
-        "액션",
-        "협동",
-        "공상과학",
-        "익스트랙션 슈터",
-        "자본주의"
+        "풍부한 스토리",
+        "깊은 세계관",
+        "무료 플레이",
+        "턴제 전투",
+        "비주얼 노벨",
+        "웅장한 사운드트랙",
+        "턴제 전술",
+        "싱글 플레이어",
+        "전략",
+        "RPG"
       ]
     },
     {
@@ -472,25 +494,25 @@
       ]
     },
     {
-      "appid": 1973530,
-      "name": "Limbus Company",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506",
+      "appid": 440,
+      "name": "Team Fortress 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
       "developers": [
-        "ProjectMoon"
+        "Valve"
       ],
-      "release_date": "2023년 2월 26일",
-      "short_description": "림버스 컴퍼니의 관리자가 되어 12명의 수감자를 이끌고, 폐쇄된 로보토미 코퍼레이션 지부로 들어가 황금가지를 탈환하세요.",
+      "release_date": "2007년 10월 10일",
+      "short_description": "다양한 전술적 능력과 뚜렷한 개성을 갖춘 9가지 병과의 캐릭터를 플레이하세요. 끊임없이 업데이트되는 새로운 게임 모드, 맵, 장비 그리고 가장 중요한 모자까지 지금 바로 즐겨보세요!",
       "tags": [
-        "풍부한 스토리",
-        "깊은 세계관",
         "무료 플레이",
-        "턴제 전투",
-        "비주얼 노벨",
-        "턴제 전술",
-        "웅장한 사운드트랙",
-        "싱글 플레이어",
-        "전략",
-        "RPG"
+        "히어로 슈팅",
+        "멀티플레이어",
+        "1인칭 슈팅",
+        "슈팅",
+        "액션",
+        "클래스 기반",
+        "유머",
+        "팀 기반",
+        "1인칭"
       ]
     },
     {
@@ -534,28 +556,6 @@
         "1인칭 슈팅",
         "공상과학",
         "미래적",
-        "1인칭"
-      ]
-    },
-    {
-      "appid": 440,
-      "name": "Team Fortress 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
-      "developers": [
-        "Valve"
-      ],
-      "release_date": "2007년 10월 10일",
-      "short_description": "다양한 전술적 능력과 뚜렷한 개성을 갖춘 9가지 병과의 캐릭터를 플레이하세요. 끊임없이 업데이트되는 새로운 게임 모드, 맵, 장비 그리고 가장 중요한 모자까지 지금 바로 즐겨보세요!",
-      "tags": [
-        "무료 플레이",
-        "히어로 슈팅",
-        "멀티플레이어",
-        "1인칭 슈팅",
-        "슈팅",
-        "액션",
-        "클래스 기반",
-        "유머",
-        "팀 기반",
         "1인칭"
       ]
     },
@@ -672,51 +672,6 @@
       ]
     },
     {
-      "appid": 4150720,
-      "name": "PUKEY GODDESS SHOT TRICK",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596",
-      "developers": [
-        "Alliance Arts",
-        "WHO YOU"
-      ],
-      "release_date": "2026년 12월 8일",
-      "short_description": "당신을 죽이고 싶을 만큼 사랑하는 악마와 펼치는 러시안룰렛 음주 서바이벌! 영혼을 토하는 쪽은 과연... 악마일까, 당신일까? 취할수록 룰은 무너지고... 죽도록 황홀한 하룻밤을 마음껏 즐겨라!",
-      "tags": [
-        "도박",
-        "애니메이션",
-        "악령",
-        "복수 결말",
-        "인디",
-        "로그라이트",
-        "헨타이",
-        "심리적 공포",
-        "귀여운",
-        "어두운"
-      ]
-    },
-    {
-      "appid": 322330,
-      "name": "Don't Starve Together",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/8f41bb4a25f7f77460894b82356e61e66541cf5b/header_alt_assets_48.jpg?t=1797535746",
-      "developers": [
-        "Klei Entertainment"
-      ],
-      "release_date": "2016년 4월 21일",
-      "short_description": "Don't Starve Together는 혹독한 생존 게임인 Don't Starve의 독립형 멀티플레이어 익스팬션입니다.",
-      "tags": [
-        "생존",
-        "오픈 월드 생존 제작",
-        "멀티플레이어",
-        "협동",
-        "오픈 월드",
-        "어드벤처",
-        "크래프팅",
-        "온라인 협동",
-        "샌드박스",
-        "초고난도"
-      ]
-    },
-    {
       "appid": 1203220,
       "name": "NARAKA: BLADEPOINT",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
@@ -736,28 +691,6 @@
         "MMO",
         "격투",
         "생존"
-      ]
-    },
-    {
-      "appid": 271590,
-      "name": "Grand Theft Auto V 레거시",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
-      "developers": [
-        "Rockstar North"
-      ],
-      "release_date": "2015년 4월 13일",
-      "short_description": "PC용 Grand Theft Auto V는 각종 수상에 빛나는 로스 산토스와 블레인 카운티의 거대한 세상을 최대 4K 이상의 해상도로 둘러볼 수 있는 기회를 플레이어에게 제공하며, 초당 60프레임으로 게임을 실행할 수도 있습니다.",
-      "tags": [
-        "오픈 월드",
-        "액션",
-        "멀티플레이어",
-        "범죄",
-        "자동차 시뮬레이션",
-        "3인칭",
-        "1인칭",
-        "슈팅",
-        "어드벤처",
-        "싱글 플레이어"
       ]
     },
     {
@@ -783,6 +716,50 @@
       ]
     },
     {
+      "appid": 322330,
+      "name": "Don't Starve Together",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/8f41bb4a25f7f77460894b82356e61e66541cf5b/header_alt_assets_48.jpg?t=1797535746",
+      "developers": [
+        "Klei Entertainment"
+      ],
+      "release_date": "2016년 4월 21일",
+      "short_description": "Don't Starve Together는 혹독한 생존 게임인 Don't Starve의 독립형 멀티플레이어 익스팬션입니다.",
+      "tags": [
+        "생존",
+        "오픈 월드 생존 제작",
+        "멀티플레이어",
+        "협동",
+        "오픈 월드",
+        "어드벤처",
+        "크래프팅",
+        "온라인 협동",
+        "샌드박스",
+        "초고난도"
+      ]
+    },
+    {
+      "appid": 271590,
+      "name": "Grand Theft Auto V 레거시",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
+      "developers": [
+        "Rockstar North"
+      ],
+      "release_date": "2015년 4월 13일",
+      "short_description": "PC용 Grand Theft Auto V는 각종 수상에 빛나는 로스 산토스와 블레인 카운티의 거대한 세상을 최대 4K 이상의 해상도로 둘러볼 수 있는 기회를 플레이어에게 제공하며, 초당 60프레임으로 게임을 실행할 수도 있습니다.",
+      "tags": [
+        "오픈 월드",
+        "액션",
+        "멀티플레이어",
+        "범죄",
+        "자동차 시뮬레이션",
+        "3인칭",
+        "1인칭",
+        "슈팅",
+        "어드벤처",
+        "싱글 플레이어"
+      ]
+    },
+    {
       "appid": 2807960,
       "name": "Battlefield™ 6",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1796745552",
@@ -794,8 +771,8 @@
       "tags": [
         "멀티플레이어",
         "1인칭 슈팅",
-        "싱글 플레이어",
         "군사",
+        "싱글 플레이어",
         "슈팅",
         "액션",
         "전쟁",
@@ -827,28 +804,6 @@
       ]
     },
     {
-      "appid": 2507950,
-      "name": "Delta Force",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480",
-      "developers": [
-        "Team Jade"
-      ],
-      "release_date": "2024년 12월 4일",
-      "short_description": "차세대 전술 사격 게임의 새로운 기준. 엘리트 오퍼레이터가 되어 전용 무기를 커스터마이징하고, 치열한 익스트랙션과 웅장한 전면전을 넘나들며 극한의 임무를 수행하십시오.",
-      "tags": [
-        "무료 플레이",
-        "1인칭 슈팅",
-        "익스트랙션 슈터",
-        "멀티플레이어",
-        "MMO",
-        "싱글 플레이어",
-        "슈팅",
-        "온라인 협동",
-        "액션",
-        "총 커스터마이즈"
-      ]
-    },
-    {
       "appid": 108600,
       "name": "Project Zomboid",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
@@ -868,6 +823,51 @@
         "협동",
         "크래프팅",
         "건설"
+      ]
+    },
+    {
+      "appid": 4150720,
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596",
+      "developers": [
+        "Alliance Arts",
+        "WHO YOU"
+      ],
+      "release_date": "2026년 12월 8일",
+      "short_description": "당신을 죽이고 싶을 만큼 사랑하는 악마와 펼치는 러시안룰렛 음주 서바이벌! 영혼을 토하는 쪽은 과연... 악마일까, 당신일까? 취할수록 룰은 무너지고... 죽도록 황홀한 하룻밤을 마음껏 즐겨라!",
+      "tags": [
+        "도박",
+        "애니메이션",
+        "악령",
+        "복수 결말",
+        "인디",
+        "로그라이트",
+        "심리적 공포",
+        "헨타이",
+        "귀여운",
+        "어두운"
+      ]
+    },
+    {
+      "appid": 2507950,
+      "name": "Delta Force",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480",
+      "developers": [
+        "Team Jade"
+      ],
+      "release_date": "2024년 12월 4일",
+      "short_description": "차세대 전술 사격 게임의 새로운 기준. 엘리트 오퍼레이터가 되어 전용 무기를 커스터마이징하고, 치열한 익스트랙션과 웅장한 전면전을 넘나들며 극한의 임무를 수행하십시오.",
+      "tags": [
+        "무료 플레이",
+        "1인칭 슈팅",
+        "익스트랙션 슈터",
+        "멀티플레이어",
+        "MMO",
+        "싱글 플레이어",
+        "슈팅",
+        "온라인 협동",
+        "액션",
+        "총 커스터마이즈"
       ]
     },
     {
