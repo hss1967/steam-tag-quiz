@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T03:42:43.673960+00:00",
-  "count": 46,
+  "updated_at": "2026-12-26T03:40:34.853016+00:00",
+  "count": 45,
   "games": [
     {
       "appid": 730,
@@ -25,28 +25,6 @@
       ]
     },
     {
-      "appid": 570,
-      "name": "Dota 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
-      "developers": [
-        "Valve"
-      ],
-      "release_date": "2013년 7월 9일",
-      "short_description": "매일, 전 세계 수백 만의 플레이어가 백여 명의 도타 영웅 중 하나가 되어 전장에 뛰어듭니다. 10시간을 했든, 1,000시간을 했든 언제나 새롭게 느껴지는 무언가가 있습니다. 정기적인 업데이트로 게임플레이, 기능, 영웅이 끊임없이 진화하는 도타 2는 그 자체의 생명력으로 살아 숨 쉬는 게임입니다.",
-      "tags": [
-        "무료 플레이",
-        "MOBA",
-        "멀티플레이어",
-        "전략",
-        "e스포츠",
-        "팀 기반",
-        "경쟁",
-        "액션",
-        "온라인 협동",
-        "PvP"
-      ]
-    },
-    {
       "appid": 578080,
       "name": "PUBG: BATTLEGROUNDS",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1796284799",
@@ -66,6 +44,28 @@
         "액션",
         "온라인 협동",
         "전술"
+      ]
+    },
+    {
+      "appid": 570,
+      "name": "Dota 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
+      "developers": [
+        "Valve"
+      ],
+      "release_date": "2013년 7월 9일",
+      "short_description": "매일, 전 세계 수백 만의 플레이어가 백여 명의 도타 영웅 중 하나가 되어 전장에 뛰어듭니다. 10시간을 했든, 1,000시간을 했든 언제나 새롭게 느껴지는 무언가가 있습니다. 정기적인 업데이트로 게임플레이, 기능, 영웅이 끊임없이 진화하는 도타 2는 그 자체의 생명력으로 살아 숨 쉬는 게임입니다.",
+      "tags": [
+        "무료 플레이",
+        "MOBA",
+        "멀티플레이어",
+        "전략",
+        "e스포츠",
+        "팀 기반",
+        "경쟁",
+        "액션",
+        "온라인 협동",
+        "PvP"
       ]
     },
     {
@@ -181,7 +181,7 @@
     {
       "appid": 236390,
       "name": "War Thunder",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798023459",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798181521",
       "developers": [
         "Gaijin Entertainment"
       ],
@@ -225,7 +225,7 @@
     {
       "appid": 2767030,
       "name": "마블 라이벌즈",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1798186226",
       "developers": [
         "NetEase Games"
       ],
@@ -242,6 +242,28 @@
         "액션",
         "팀 기반",
         "경쟁"
+      ]
+    },
+    {
+      "appid": 381210,
+      "name": "Dead by Daylight",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1797955144",
+      "developers": [
+        "Behaviour Interactive Inc."
+      ],
+      "release_date": "2016년 6월 14일",
+      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
+      "tags": [
+        "공포",
+        "멀티플레이어",
+        "생존 공포",
+        "유혈",
+        "온라인 협동",
+        "협동",
+        "생존",
+        "팀 기반",
+        "폭력",
+        "3인칭"
       ]
     },
     {
@@ -271,50 +293,6 @@
         "전쟁",
         "현대",
         "전술"
-      ]
-    },
-    {
-      "appid": 381210,
-      "name": "Dead by Daylight",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1797955144",
-      "developers": [
-        "Behaviour Interactive Inc."
-      ],
-      "release_date": "2016년 6월 14일",
-      "short_description": "10년의 호러. 10년간 돌발적으로 급습한 공포와 아슬아슬한 순간들. 10년의 잔혹한 희생과 짜릿한 탈출. 죽음조차도 피할 수 없는 섬뜩한 악의 영역에 영원히 갇힌 네 명의 생존자는 신경과 재치를 시험하는 잔혹한 게임에서 피에 굶주린 살인마에 맞서 싸워야 합니다. 어느 편에 설지 선택하고 공포 게임 최고의 비대칭 멀티플레이어에서 긴장감과 공포의 세계로 들어가보세요.",
-      "tags": [
-        "공포",
-        "멀티플레이어",
-        "생존 공포",
-        "유혈",
-        "온라인 협동",
-        "협동",
-        "생존",
-        "팀 기반",
-        "폭력",
-        "3인칭"
-      ]
-    },
-    {
-      "appid": 1973530,
-      "name": "Limbus Company",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506",
-      "developers": [
-        "ProjectMoon"
-      ],
-      "release_date": "2023년 2월 26일",
-      "short_description": "림버스 컴퍼니의 관리자가 되어 12명의 수감자를 이끌고, 폐쇄된 로보토미 코퍼레이션 지부로 들어가 황금가지를 탈환하세요.",
-      "tags": [
-        "풍부한 스토리",
-        "깊은 세계관",
-        "무료 플레이",
-        "턴제 전투",
-        "비주얼 노벨",
-        "웅장한 사운드트랙",
-        "턴제 전술",
-        "싱글 플레이어",
-        "전략",
-        "RPG"
       ]
     },
     {
@@ -357,30 +335,30 @@
         "RPG",
         "시뮬레이션",
         "농업",
-        "샌드박스",
-        "크래프팅"
+        "크래프팅",
+        "샌드박스"
       ]
     },
     {
-      "appid": 230410,
-      "name": "Warframe",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "appid": 1973530,
+      "name": "Limbus Company",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506",
       "developers": [
-        "Digital Extremes"
+        "ProjectMoon"
       ],
-      "release_date": "2013년 3월 25일",
-      "short_description": "이 스토리 중심의 부분 유료 온라인 액션 게임에서 그 누구도 멈출 수 없는 강력한 전사로 깨어나 동료들과 함께 싸움에 임하세요. 여러 행성에 걸쳐 뻗어나가는 성계 이곳저곳에서 전쟁을 벌이는 세력들과 맞서며, 신비로운 인물, 로터스의 안내에 따르며 워프레임을 레벨업하고, 파괴적인 화력을 가진 무기고를 쌓아올리고, 이 짜릿한, 전혀 새로운 장르의 3인칭 전투 경험 속의 거대한 오픈 월드에서 여러분의 진짜 잠재력을 불러일으키세요.",
+      "release_date": "2023년 2월 26일",
+      "short_description": "림버스 컴퍼니의 관리자가 되어 12명의 수감자를 이끌고, 폐쇄된 로보토미 코퍼레이션 지부로 들어가 황금가지를 탈환하세요.",
       "tags": [
+        "풍부한 스토리",
+        "깊은 세계관",
         "무료 플레이",
-        "약탈 슈팅",
-        "액션 RPG",
-        "3인칭 슈팅",
-        "액션",
-        "RPG",
-        "3인칭",
-        "MMO",
-        "온라인 협동",
-        "캐릭터 커스터마이즈"
+        "턴제 전투",
+        "비주얼 노벨",
+        "웅장한 사운드트랙",
+        "턴제 전술",
+        "싱글 플레이어",
+        "전략",
+        "RPG"
       ]
     },
     {
@@ -406,6 +384,28 @@
       ]
     },
     {
+      "appid": 230410,
+      "name": "Warframe",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "developers": [
+        "Digital Extremes"
+      ],
+      "release_date": "2013년 3월 25일",
+      "short_description": "이 스토리 중심의 부분 유료 온라인 액션 게임에서 그 누구도 멈출 수 없는 강력한 전사로 깨어나 동료들과 함께 싸움에 임하세요. 여러 행성에 걸쳐 뻗어나가는 성계 이곳저곳에서 전쟁을 벌이는 세력들과 맞서며, 신비로운 인물, 로터스의 안내에 따르며 워프레임을 레벨업하고, 파괴적인 화력을 가진 무기고를 쌓아올리고, 이 짜릿한, 전혀 새로운 장르의 3인칭 전투 경험 속의 거대한 오픈 월드에서 여러분의 진짜 잠재력을 불러일으키세요.",
+      "tags": [
+        "무료 플레이",
+        "약탈 슈팅",
+        "액션 RPG",
+        "3인칭 슈팅",
+        "액션",
+        "RPG",
+        "3인칭",
+        "MMO",
+        "온라인 협동",
+        "캐릭터 커스터마이즈"
+      ]
+    },
+    {
       "appid": 105600,
       "name": "Terraria",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636",
@@ -425,50 +425,6 @@
         "크래프팅",
         "건설",
         "탐험"
-      ]
-    },
-    {
-      "appid": 553850,
-      "name": "HELLDIVERS™ 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
-      "developers": [
-        "Arrowhead Game Studios"
-      ],
-      "release_date": "2024년 2월 8일",
-      "short_description": "은하계 최고의 공격 부대. 빠르고, 정신없고, 격렬한 3인칭 슈팅 게임에서 헬다이버가 되어 적대적인 은하계 전역을 누비며 자유를 위해 싸우세요.",
-      "tags": [
-        "온라인 협동",
-        "PvE",
-        "3인칭 슈팅",
-        "멀티플레이어",
-        "슈팅",
-        "액션",
-        "협동",
-        "공상과학",
-        "익스트랙션 슈터",
-        "자본주의"
-      ]
-    },
-    {
-      "appid": 3240220,
-      "name": "Grand Theft Auto V 인핸스드",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
-      "developers": [
-        "Rockstar North"
-      ],
-      "release_date": "2025년 3월 4일",
-      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
-      "tags": [
-        "오픈 월드",
-        "선정적 콘텐츠",
-        "액션",
-        "멀티플레이어",
-        "범죄",
-        "슈팅",
-        "3인칭",
-        "어드벤처",
-        "1인칭",
-        "레이싱"
       ]
     },
     {
@@ -494,69 +450,47 @@
       ]
     },
     {
-      "appid": 440,
-      "name": "Team Fortress 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
+      "appid": 3240220,
+      "name": "Grand Theft Auto V 인핸스드",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
       "developers": [
-        "Valve"
+        "Rockstar North"
       ],
-      "release_date": "2007년 10월 10일",
-      "short_description": "다양한 전술적 능력과 뚜렷한 개성을 갖춘 9가지 병과의 캐릭터를 플레이하세요. 끊임없이 업데이트되는 새로운 게임 모드, 맵, 장비 그리고 가장 중요한 모자까지 지금 바로 즐겨보세요!",
-      "tags": [
-        "무료 플레이",
-        "히어로 슈팅",
-        "멀티플레이어",
-        "1인칭 슈팅",
-        "슈팅",
-        "액션",
-        "클래스 기반",
-        "유머",
-        "팀 기반",
-        "1인칭"
-      ]
-    },
-    {
-      "appid": 1174180,
-      "name": "Red Dead Redemption 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-      "developers": [
-        "Rockstar Games"
-      ],
-      "release_date": "2019년 12월 5일",
-      "short_description": "아서 모건과 반 더 린드 갱단은 도주 중인 무법자입니다. 정부 요원과 현상금 사냥꾼들에게 추격당하는 그들은 살아남기 위해 강도질과 도둑질, 싸움을 거듭하며 미국의 험난한 심장부를 달려 나갑니다.",
+      "release_date": "2025년 3월 4일",
+      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
       "tags": [
         "오픈 월드",
-        "풍부한 스토리",
-        "웨스턴",
+        "선정적 콘텐츠",
+        "액션",
         "멀티플레이어",
+        "범죄",
+        "슈팅",
+        "3인칭",
         "어드벤처",
-        "액션",
-        "현실적",
-        "싱글 플레이어",
-        "슈팅",
-        "말"
+        "1인칭",
+        "레이싱"
       ]
     },
     {
-      "appid": 1091500,
-      "name": "Cyberpunk 2077",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/26b96fa9c8af43189cbecbbc329ade29d9c9cf3e/header_koreana.jpg?t=1794474878",
+      "appid": 553850,
+      "name": "HELLDIVERS™ 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
       "developers": [
-        "CD PROJEKT RED"
+        "Arrowhead Game Studios"
       ],
-      "release_date": "2020년 12월 9일",
-      "short_description": "사이버펑크 2077은 권력과 돈, 끝없는 신체 개조에 집착하는 어두운 미래의 위험천만한 메갈로폴리스, '나이트 시티'를 배경으로 한 오픈 월드 액션 어드벤처 RPG입니다.",
+      "release_date": "2024년 2월 8일",
+      "short_description": "은하계 최고의 공격 부대. 빠르고, 정신없고, 격렬한 3인칭 슈팅 게임에서 헬다이버가 되어 적대적인 은하계 전역을 누비며 자유를 위해 싸우세요.",
       "tags": [
-        "사이버펑크",
-        "오픈 월드",
-        "신체 노출",
-        "싱글 플레이어",
-        "RPG",
-        "풍부한 스토리",
-        "1인칭 슈팅",
+        "온라인 협동",
+        "PvE",
+        "3인칭 슈팅",
+        "멀티플레이어",
+        "슈팅",
+        "액션",
+        "협동",
         "공상과학",
-        "미래적",
-        "1인칭"
+        "익스트랙션 슈터",
+        "자본주의"
       ]
     },
     {
@@ -583,26 +517,69 @@
       ]
     },
     {
-      "appid": 4080220,
-      "name": "EA SPORTS FC™ 27",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
+      "appid": 1174180,
+      "name": "Red Dead Redemption 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
       "developers": [
-        "EA CANADA",
-        "EA Romania"
+        "Rockstar Games"
       ],
-      "release_date": "2026년 9월 24일",
-      "short_description": "EA SPORTS FC™ 27의 The World’s Game에 오신 것을 환영합니다. The Grounds에 입장해 스트리트와 스타디움이 만나는 축구 플레이그라운드를 경험해 보세요. 커뮤니티의 피드백을 반영한 혁신을 통해 더욱 현실적인 축구 게임플레이를 구현하여 모든 모드에서 더욱 향상된 컨트롤을 제공합니다.",
+      "release_date": "2019년 12월 5일",
+      "short_description": "아서 모건과 반 더 린드 갱단은 도주 중인 무법자입니다. 정부 요원과 현상금 사냥꾼들에게 추격당하는 그들은 살아남기 위해 강도질과 도둑질, 싸움을 거듭하며 미국의 험난한 심장부를 달려 나갑니다.",
       "tags": [
-        "스포츠",
-        "축구",
-        "멀티플레이어",
-        "싱글 플레이어",
         "오픈 월드",
-        "로컬 협동",
-        "온라인 협동",
-        "인공 지능",
-        "시뮬레이션",
-        "로컬 멀티플레이어"
+        "풍부한 스토리",
+        "웨스턴",
+        "멀티플레이어",
+        "어드벤처",
+        "액션",
+        "현실적",
+        "싱글 플레이어",
+        "슈팅",
+        "말"
+      ]
+    },
+    {
+      "appid": 440,
+      "name": "Team Fortress 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
+      "developers": [
+        "Valve"
+      ],
+      "release_date": "2007년 10월 10일",
+      "short_description": "다양한 전술적 능력과 뚜렷한 개성을 갖춘 9가지 병과의 캐릭터를 플레이하세요. 끊임없이 업데이트되는 새로운 게임 모드, 맵, 장비 그리고 가장 중요한 모자까지 지금 바로 즐겨보세요!",
+      "tags": [
+        "무료 플레이",
+        "히어로 슈팅",
+        "멀티플레이어",
+        "1인칭 슈팅",
+        "슈팅",
+        "액션",
+        "클래스 기반",
+        "유머",
+        "팀 기반",
+        "1인칭"
+      ]
+    },
+    {
+      "appid": 1091500,
+      "name": "Cyberpunk 2077",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/26b96fa9c8af43189cbecbbc329ade29d9c9cf3e/header_koreana.jpg?t=1794474878",
+      "developers": [
+        "CD PROJEKT RED"
+      ],
+      "release_date": "2020년 12월 9일",
+      "short_description": "사이버펑크 2077은 권력과 돈, 끝없는 신체 개조에 집착하는 어두운 미래의 위험천만한 메갈로폴리스, '나이트 시티'를 배경으로 한 오픈 월드 액션 어드벤처 RPG입니다.",
+      "tags": [
+        "사이버펑크",
+        "오픈 월드",
+        "신체 노출",
+        "싱글 플레이어",
+        "RPG",
+        "풍부한 스토리",
+        "1인칭 슈팅",
+        "공상과학",
+        "미래적",
+        "1인칭"
       ]
     },
     {
@@ -628,25 +605,26 @@
       ]
     },
     {
-      "appid": 1030300,
-      "name": "Hollow Knight: Silksong",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "appid": 4080220,
+      "name": "EA SPORTS FC™ 27",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
       "developers": [
-        "Team Cherry"
+        "EA CANADA",
+        "EA Romania"
       ],
-      "release_date": "2025년 9월 4일",
-      "short_description": "할로우 나이트: 실크송에서 광활하고 저주받은 왕국을 탐험하세요! 실크와 노래가 지배하는 땅의 정상에 오르며 탐험하고, 싸우고, 살아남으세요.",
+      "release_date": "2026년 9월 24일",
+      "short_description": "EA SPORTS FC™ 27의 The World’s Game에 오신 것을 환영합니다. The Grounds에 입장해 스트리트와 스타디움이 만나는 축구 플레이그라운드를 경험해 보세요. 커뮤니티의 피드백을 반영한 혁신을 통해 더욱 현실적인 축구 게임플레이를 구현하여 모든 모드에서 더욱 향상된 컨트롤을 제공합니다.",
       "tags": [
-        "메트로배니아",
-        "초고난도",
-        "인디",
-        "웅장한 사운드트랙",
-        "소울라이크",
-        "2D",
+        "스포츠",
+        "축구",
+        "멀티플레이어",
         "싱글 플레이어",
-        "플랫폼",
-        "탐험",
-        "여주인공"
+        "오픈 월드",
+        "로컬 협동",
+        "온라인 협동",
+        "인공 지능",
+        "시뮬레이션",
+        "로컬 멀티플레이어"
       ]
     },
     {
@@ -694,47 +672,25 @@
       ]
     },
     {
-      "appid": 1203220,
-      "name": "NARAKA: BLADEPOINT",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
+      "appid": 1030300,
+      "name": "Hollow Knight: Silksong",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
       "developers": [
-        "24 Entertainment"
+        "Team Cherry"
       ],
-      "release_date": "2021년 8월 11일",
-      "short_description": "나라카: 블레이드포인트는 60명의 유저가 동시에 플레이하며, 와이어 액션과 근거리 전투가 합쳐져 화려한 난전을 연출합니다. 중력을 거스르는 움직임, 방대한 근거리 및 원거리 무기, 디테일한 커스터마이징 기능 등 각각의 스타일이 다른 다양한 영웅들과 개성 넘치는 스킨 등 아시아의 배경 속 전설적인 전투 액션을 지금 바로 느껴보세요.",
+      "release_date": "2025년 9월 4일",
+      "short_description": "할로우 나이트: 실크송에서 광활하고 저주받은 왕국을 탐험하세요! 실크와 노래가 지배하는 땅의 정상에 오르며 탐험하고, 싸우고, 살아남으세요.",
       "tags": [
-        "배틀 로얄",
-        "멀티플레이어",
-        "무술",
-        "PvP",
-        "액션",
-        "캐릭터 커스터마이즈",
-        "여주인공",
-        "MMO",
-        "격투",
-        "생존"
-      ]
-    },
-    {
-      "appid": 271590,
-      "name": "Grand Theft Auto V 레거시",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
-      "developers": [
-        "Rockstar North"
-      ],
-      "release_date": "2015년 4월 13일",
-      "short_description": "PC용 Grand Theft Auto V는 각종 수상에 빛나는 로스 산토스와 블레인 카운티의 거대한 세상을 최대 4K 이상의 해상도로 둘러볼 수 있는 기회를 플레이어에게 제공하며, 초당 60프레임으로 게임을 실행할 수도 있습니다.",
-      "tags": [
-        "오픈 월드",
-        "액션",
-        "멀티플레이어",
-        "범죄",
-        "자동차 시뮬레이션",
-        "3인칭",
-        "1인칭",
-        "슈팅",
-        "어드벤처",
-        "싱글 플레이어"
+        "메트로배니아",
+        "초고난도",
+        "인디",
+        "웅장한 사운드트랙",
+        "소울라이크",
+        "2D",
+        "싱글 플레이어",
+        "플랫폼",
+        "탐험",
+        "여주인공"
       ]
     },
     {
@@ -760,6 +716,50 @@
       ]
     },
     {
+      "appid": 271590,
+      "name": "Grand Theft Auto V 레거시",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
+      "developers": [
+        "Rockstar North"
+      ],
+      "release_date": "2015년 4월 13일",
+      "short_description": "PC용 Grand Theft Auto V는 각종 수상에 빛나는 로스 산토스와 블레인 카운티의 거대한 세상을 최대 4K 이상의 해상도로 둘러볼 수 있는 기회를 플레이어에게 제공하며, 초당 60프레임으로 게임을 실행할 수도 있습니다.",
+      "tags": [
+        "오픈 월드",
+        "액션",
+        "멀티플레이어",
+        "범죄",
+        "자동차 시뮬레이션",
+        "3인칭",
+        "1인칭",
+        "슈팅",
+        "어드벤처",
+        "싱글 플레이어"
+      ]
+    },
+    {
+      "appid": 1203220,
+      "name": "NARAKA: BLADEPOINT",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/5857b2eed59cad31bea023c1b59fbb7c7064e222/header.jpg?t=1796268728",
+      "developers": [
+        "24 Entertainment"
+      ],
+      "release_date": "2021년 8월 11일",
+      "short_description": "나라카: 블레이드포인트는 60명의 유저가 동시에 플레이하며, 와이어 액션과 근거리 전투가 합쳐져 화려한 난전을 연출합니다. 중력을 거스르는 움직임, 방대한 근거리 및 원거리 무기, 디테일한 커스터마이징 기능 등 각각의 스타일이 다른 다양한 영웅들과 개성 넘치는 스킨 등 아시아의 배경 속 전설적인 전투 액션을 지금 바로 느껴보세요.",
+      "tags": [
+        "배틀 로얄",
+        "멀티플레이어",
+        "무술",
+        "PvP",
+        "액션",
+        "캐릭터 커스터마이즈",
+        "여주인공",
+        "MMO",
+        "격투",
+        "생존"
+      ]
+    },
+    {
       "appid": 2807960,
       "name": "Battlefield™ 6",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1796745552",
@@ -779,6 +779,51 @@
         "현대",
         "전투",
         "배틀 로얄"
+      ]
+    },
+    {
+      "appid": 4150720,
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596",
+      "developers": [
+        "Alliance Arts",
+        "WHO YOU"
+      ],
+      "release_date": "2026년 12월 8일",
+      "short_description": "당신을 죽이고 싶을 만큼 사랑하는 악마와 펼치는 러시안룰렛 음주 서바이벌! 영혼을 토하는 쪽은 과연... 악마일까, 당신일까? 취할수록 룰은 무너지고... 죽도록 황홀한 하룻밤을 마음껏 즐겨라!",
+      "tags": [
+        "도박",
+        "애니메이션",
+        "악령",
+        "복수 결말",
+        "인디",
+        "로그라이트",
+        "심리적 공포",
+        "귀여운",
+        "헨타이",
+        "어두운"
+      ]
+    },
+    {
+      "appid": 3241660,
+      "name": "R.E.P.O.",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+      "developers": [
+        "semiwork"
+      ],
+      "release_date": "2025년 2월 26일",
+      "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
+      "tags": [
+        "공포",
+        "온라인 협동",
+        "멀티플레이어",
+        "코미디",
+        "협동",
+        "물리",
+        "1인칭",
+        "3D",
+        "잠입",
+        "생존"
       ]
     },
     {
@@ -848,70 +893,25 @@
       ]
     },
     {
-      "appid": 4150720,
-      "name": "PUKEY GODDESS SHOT TRICK",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596",
+      "appid": 394360,
+      "name": "Hearts of Iron IV",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1797594898",
       "developers": [
-        "Alliance Arts",
-        "WHO YOU"
+        "Paradox Development Studio"
       ],
-      "release_date": "2026년 12월 8일",
-      "short_description": "당신을 죽이고 싶을 만큼 사랑하는 악마와 펼치는 러시안룰렛 음주 서바이벌! 영혼을 토하는 쪽은 과연... 악마일까, 당신일까? 취할수록 룰은 무너지고... 죽도록 황홀한 하룻밤을 마음껏 즐겨라!",
+      "release_date": "2016년 6월 6일",
+      "short_description": "Victory is at your fingertips! Your ability to lead your nation is your supreme weapon, the strategy game Hearts of Iron IV lets you take command of any nation in World War II; the most engaging conflict in world history.",
       "tags": [
-        "도박",
-        "애니메이션",
-        "악령",
-        "복수 결말",
-        "인디",
-        "로그라이트",
-        "심리적 공포",
-        "귀여운",
-        "헨타이",
-        "어두운"
-      ]
-    },
-    {
-      "appid": 3241660,
-      "name": "R.E.P.O.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
-      "developers": [
-        "semiwork"
-      ],
-      "release_date": "2025년 2월 26일",
-      "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
-      "tags": [
-        "공포",
-        "온라인 협동",
+        "전략",
+        "제2차 세계 대전",
+        "대전략",
+        "전쟁",
+        "역사",
+        "군사",
+        "대체 역사",
         "멀티플레이어",
-        "코미디",
-        "협동",
-        "물리",
-        "1인칭",
-        "3D",
-        "잠입",
-        "생존"
-      ]
-    },
-    {
-      "appid": 1086940,
-      "name": "Baldur's Gate 3",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-      "developers": [
-        "Larian Studios"
-      ],
-      "release_date": "2023년 8월 3일",
-      "short_description": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
-      "tags": [
-        "RPG",
-        "캐릭터 커스터마이즈",
-        "선택의 중요성",
-        "턴제 전투",
-        "풍부한 스토리",
-        "선정적 콘텐츠",
-        "CRPG",
-        "판타지",
-        "어드벤처",
-        "로맨스"
+        "시뮬레이션",
+        "전술"
       ]
     },
     {
@@ -937,47 +937,25 @@
       ]
     },
     {
-      "appid": 1808500,
-      "name": "ARC Raiders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1796894673",
+      "appid": 1086940,
+      "name": "Baldur's Gate 3",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
       "developers": [
-        "Embark Studios"
+        "Larian Studios"
       ],
-      "release_date": "2025년 10월 30일",
-      "short_description": "ARC Raiders는 아크라 불리는 미지의 머신들에게 침공당한 위험천만한 미래 지구를 배경으로 하는 멀티플레이어 구출 어드벤처 게임입니다.",
+      "release_date": "2023년 8월 3일",
+      "short_description": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
       "tags": [
-        "익스트랙션 슈터",
-        "멀티플레이어",
-        "PvE",
-        "PvP",
-        "3인칭 슈팅",
-        "슈팅",
-        "온라인 협동",
-        "포스트아포칼립스",
-        "생존",
-        "공상과학"
-      ]
-    },
-    {
-      "appid": 394360,
-      "name": "Hearts of Iron IV",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1797594898",
-      "developers": [
-        "Paradox Development Studio"
-      ],
-      "release_date": "2016년 6월 6일",
-      "short_description": "Victory is at your fingertips! Your ability to lead your nation is your supreme weapon, the strategy game Hearts of Iron IV lets you take command of any nation in World War II; the most engaging conflict in world history.",
-      "tags": [
-        "전략",
-        "제2차 세계 대전",
-        "대전략",
-        "전쟁",
-        "역사",
-        "군사",
-        "대체 역사",
-        "멀티플레이어",
-        "시뮬레이션",
-        "전술"
+        "RPG",
+        "캐릭터 커스터마이즈",
+        "선택의 중요성",
+        "턴제 전투",
+        "풍부한 스토리",
+        "선정적 콘텐츠",
+        "CRPG",
+        "판타지",
+        "어드벤처",
+        "로맨스"
       ]
     },
     {
@@ -1003,25 +981,25 @@
       ]
     },
     {
-      "appid": 252950,
-      "name": "Rocket League®",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/f7e14a6463d87a6820d25cdaff177b7ffe459dfc/header_alt_assets_18.jpg?t=1797529800",
+      "appid": 1808500,
+      "name": "ARC Raiders",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1796894673",
       "developers": [
-        "Psyonix LLC"
+        "Embark Studios"
       ],
-      "release_date": "2015년 7월 6일",
-      "short_description": "수많은 팬을 거느리는 Supersonic Acrobatic Rocket-Powered Battle-Cars의 물리 기반 게임 속편에서 다시 한번 축구와 드라이빙이 만납니다!",
+      "release_date": "2025년 10월 30일",
+      "short_description": "ARC Raiders는 아크라 불리는 미지의 머신들에게 침공당한 위험천만한 미래 지구를 배경으로 하는 멀티플레이어 구출 어드벤처 게임입니다.",
       "tags": [
+        "익스트랙션 슈터",
+        "PvE",
+        "PvP",
         "멀티플레이어",
-        "축구",
-        "경쟁",
-        "스포츠",
-        "레이싱",
-        "팀 기반",
+        "3인칭 슈팅",
+        "슈팅",
         "온라인 협동",
-        "미식축구",
-        "빠른 진행",
-        "협동"
+        "포스트아포칼립스",
+        "생존",
+        "공상과학"
       ]
     }
   ]
