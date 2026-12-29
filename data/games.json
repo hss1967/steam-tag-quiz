@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T03:43:32.070974+00:00",
-  "count": 46,
+  "updated_at": "2026-12-29T05:08:34.965655+00:00",
+  "count": 45,
   "games": [
     {
       "appid": 730,
@@ -25,28 +25,6 @@
       ]
     },
     {
-      "appid": 578080,
-      "name": "PUBG: BATTLEGROUNDS",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1796284799",
-      "developers": [
-        "PUBG Corporation"
-      ],
-      "release_date": "2017년 12월 21일",
-      "short_description": "배틀로얄 유행의 시작이자, 그 정수를 보여준 PUBG: 배틀그라운드를 지금 무료로 플레이하세요! 다양한 맵에 낙하하여 무기와 보급품을 확보하고, 점점 줄어드는 블루존 속에서 끝까지 살아남아 승리를 쟁취하세요.",
-      "tags": [
-        "생존",
-        "슈팅",
-        "배틀 로얄",
-        "멀티플레이어",
-        "1인칭 슈팅",
-        "PvP",
-        "3인칭 슈팅",
-        "액션",
-        "온라인 협동",
-        "전술"
-      ]
-    },
-    {
       "appid": 570,
       "name": "Dota 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
@@ -66,6 +44,28 @@
         "액션",
         "온라인 협동",
         "PvP"
+      ]
+    },
+    {
+      "appid": 578080,
+      "name": "PUBG: BATTLEGROUNDS",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1796284799",
+      "developers": [
+        "PUBG Corporation"
+      ],
+      "release_date": "2017년 12월 21일",
+      "short_description": "배틀로얄 유행의 시작이자, 그 정수를 보여준 PUBG: 배틀그라운드를 지금 무료로 플레이하세요! 다양한 맵에 낙하하여 무기와 보급품을 확보하고, 점점 줄어드는 블루존 속에서 끝까지 살아남아 승리를 쟁취하세요.",
+      "tags": [
+        "생존",
+        "슈팅",
+        "배틀 로얄",
+        "멀티플레이어",
+        "1인칭 슈팅",
+        "PvP",
+        "3인칭 슈팅",
+        "액션",
+        "온라인 협동",
+        "전술"
       ]
     },
     {
@@ -179,6 +179,28 @@
       ]
     },
     {
+      "appid": 359550,
+      "name": "톰 클랜시의 레인보우식스 시즈",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/f9fa77ab29e5e5b1f034ef5ab74858cdfba05e00/header_alt_assets_31.jpg?t=1797341176",
+      "developers": [
+        "Ubisoft Montreal"
+      ],
+      "release_date": "2015년 12월 1일",
+      "short_description": "톰 클랜시의 레인보우식스 시즈는 탁월한 계획과 기술이 승부를 좌우하는 전술적인 정예 팀 기반 슈팅 게임입니다.",
+      "tags": [
+        "1인칭 슈팅",
+        "PvP",
+        "멀티플레이어",
+        "슈팅",
+        "전술",
+        "e스포츠",
+        "경쟁",
+        "온라인 협동",
+        "액션",
+        "히어로 슈팅"
+      ]
+    },
+    {
       "appid": 236390,
       "name": "War Thunder",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798181521",
@@ -198,28 +220,6 @@
         "제2차 세계 대전",
         "전쟁",
         "군사"
-      ]
-    },
-    {
-      "appid": 359550,
-      "name": "톰 클랜시의 레인보우식스 시즈",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/f9fa77ab29e5e5b1f034ef5ab74858cdfba05e00/header_alt_assets_30.jpg?t=1797341176",
-      "developers": [
-        "Ubisoft Montreal"
-      ],
-      "release_date": "2015년 12월 1일",
-      "short_description": "톰 클랜시의 레인보우식스 시즈는 탁월한 계획과 기술이 승부를 좌우하는 전술적인 정예 팀 기반 슈팅 게임입니다.",
-      "tags": [
-        "1인칭 슈팅",
-        "PvP",
-        "멀티플레이어",
-        "슈팅",
-        "전술",
-        "e스포츠",
-        "경쟁",
-        "온라인 협동",
-        "액션",
-        "히어로 슈팅"
       ]
     },
     {
@@ -274,28 +274,6 @@
       ]
     },
     {
-      "appid": 413150,
-      "name": "Stardew Valley",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
-      "developers": [
-        "ConcernedApe"
-      ],
-      "release_date": "2016년 2월 26일",
-      "short_description": "You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home?",
-      "tags": [
-        "농장 시뮬레이션",
-        "픽셀 그래픽",
-        "멀티플레이어",
-        "생활 시뮬레이션",
-        "릴랙싱",
-        "RPG",
-        "시뮬레이션",
-        "농업",
-        "크래프팅",
-        "샌드박스"
-      ]
-    },
-    {
       "appid": 381210,
       "name": "Dead by Daylight",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1797955144",
@@ -337,6 +315,28 @@
         "크래프팅",
         "건설",
         "탐험"
+      ]
+    },
+    {
+      "appid": 413150,
+      "name": "Stardew Valley",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+      "developers": [
+        "ConcernedApe"
+      ],
+      "release_date": "2016년 2월 26일",
+      "short_description": "You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home?",
+      "tags": [
+        "농장 시뮬레이션",
+        "픽셀 그래픽",
+        "멀티플레이어",
+        "생활 시뮬레이션",
+        "릴랙싱",
+        "RPG",
+        "시뮬레이션",
+        "농업",
+        "크래프팅",
+        "샌드박스"
       ]
     },
     {
@@ -406,28 +406,6 @@
       ]
     },
     {
-      "appid": 550,
-      "name": "Left 4 Dead 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
-      "developers": [
-        "Valve"
-      ],
-      "release_date": "2009년 11월 16일",
-      "short_description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
-      "tags": [
-        "좀비",
-        "협동",
-        "1인칭 슈팅",
-        "멀티플레이어",
-        "슈팅",
-        "온라인 협동",
-        "액션",
-        "생존",
-        "공포",
-        "유혈"
-      ]
-    },
-    {
       "appid": 1973530,
       "name": "Limbus Company",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506",
@@ -450,25 +428,25 @@
       ]
     },
     {
-      "appid": 3240220,
-      "name": "Grand Theft Auto V 인핸스드",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
+      "appid": 550,
+      "name": "Left 4 Dead 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
       "developers": [
-        "Rockstar North"
+        "Valve"
       ],
-      "release_date": "2025년 3월 4일",
-      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
+      "release_date": "2009년 11월 16일",
+      "short_description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
       "tags": [
-        "오픈 월드",
-        "선정적 콘텐츠",
-        "액션",
+        "좀비",
+        "협동",
+        "1인칭 슈팅",
         "멀티플레이어",
-        "범죄",
         "슈팅",
-        "3인칭",
-        "어드벤처",
-        "1인칭",
-        "레이싱"
+        "온라인 협동",
+        "액션",
+        "생존",
+        "공포",
+        "유혈"
       ]
     },
     {
@@ -494,25 +472,25 @@
       ]
     },
     {
-      "appid": 1174180,
-      "name": "Red Dead Redemption 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+      "appid": 440,
+      "name": "Team Fortress 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
       "developers": [
-        "Rockstar Games"
+        "Valve"
       ],
-      "release_date": "2019년 12월 5일",
-      "short_description": "아서 모건과 반 더 린드 갱단은 도주 중인 무법자입니다. 정부 요원과 현상금 사냥꾼들에게 추격당하는 그들은 살아남기 위해 강도질과 도둑질, 싸움을 거듭하며 미국의 험난한 심장부를 달려 나갑니다.",
+      "release_date": "2007년 10월 10일",
+      "short_description": "다양한 전술적 능력과 뚜렷한 개성을 갖춘 9가지 병과의 캐릭터를 플레이하세요. 끊임없이 업데이트되는 새로운 게임 모드, 맵, 장비 그리고 가장 중요한 모자까지 지금 바로 즐겨보세요!",
       "tags": [
-        "오픈 월드",
-        "풍부한 스토리",
-        "웨스턴",
+        "무료 플레이",
+        "히어로 슈팅",
         "멀티플레이어",
-        "어드벤처",
-        "액션",
-        "현실적",
-        "싱글 플레이어",
+        "1인칭 슈팅",
         "슈팅",
-        "말"
+        "액션",
+        "클래스 기반",
+        "유머",
+        "팀 기반",
+        "1인칭"
       ]
     },
     {
@@ -538,25 +516,47 @@
       ]
     },
     {
-      "appid": 227300,
-      "name": "Euro Truck Simulator 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
+      "appid": 1174180,
+      "name": "Red Dead Redemption 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
       "developers": [
-        "SCS Software"
+        "Rockstar Games"
       ],
-      "release_date": "2012년 10월 12일",
-      "short_description": "도로의 왕이 되어 인상적인 거리를 가로질러 중요한 화물을 배달하는 트럭 운전사가 되어 유럽을 여행하세요! 탐험할 도시가 수십 개나 되므로, 당신의 인내심, 기술, 속도가 모두 한계에 도달할 것입니다.",
+      "release_date": "2019년 12월 5일",
+      "short_description": "아서 모건과 반 더 린드 갱단은 도주 중인 무법자입니다. 정부 요원과 현상금 사냥꾼들에게 추격당하는 그들은 살아남기 위해 강도질과 도둑질, 싸움을 거듭하며 미국의 험난한 심장부를 달려 나갑니다.",
       "tags": [
-        "운전",
-        "교통 수단",
-        "시뮬레이션",
         "오픈 월드",
-        "자동차 시뮬레이션",
+        "풍부한 스토리",
+        "웨스턴",
+        "멀티플레이어",
+        "어드벤처",
+        "액션",
         "현실적",
-        "모드 가능",
-        "릴랙싱",
-        "탐험",
-        "경제"
+        "싱글 플레이어",
+        "슈팅",
+        "말"
+      ]
+    },
+    {
+      "appid": 3240220,
+      "name": "Grand Theft Auto V 인핸스드",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
+      "developers": [
+        "Rockstar North"
+      ],
+      "release_date": "2025년 3월 4일",
+      "short_description": "엔터테인먼트 블록버스터인 Grand Theft Auto V와 Grand Theft Auto 온라인을 경험해 보십시오. 이제 환상적인 비주얼과 더욱 빠른 로딩, 3D 오디오 등과 함께 차세대 수준으로 업그레이드되었으며, GTA 온라인 플레이어를 위한 특별 콘텐츠 또한 마련되어 있습니다.",
+      "tags": [
+        "오픈 월드",
+        "선정적 콘텐츠",
+        "액션",
+        "멀티플레이어",
+        "범죄",
+        "슈팅",
+        "3인칭",
+        "어드벤처",
+        "1인칭",
+        "레이싱"
       ]
     },
     {
@@ -606,25 +606,25 @@
       ]
     },
     {
-      "appid": 440,
-      "name": "Team Fortress 2",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
+      "appid": 227300,
+      "name": "Euro Truck Simulator 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
       "developers": [
-        "Valve"
+        "SCS Software"
       ],
-      "release_date": "2007년 10월 10일",
-      "short_description": "다양한 전술적 능력과 뚜렷한 개성을 갖춘 9가지 병과의 캐릭터를 플레이하세요. 끊임없이 업데이트되는 새로운 게임 모드, 맵, 장비 그리고 가장 중요한 모자까지 지금 바로 즐겨보세요!",
+      "release_date": "2012년 10월 12일",
+      "short_description": "도로의 왕이 되어 인상적인 거리를 가로질러 중요한 화물을 배달하는 트럭 운전사가 되어 유럽을 여행하세요! 탐험할 도시가 수십 개나 되므로, 당신의 인내심, 기술, 속도가 모두 한계에 도달할 것입니다.",
       "tags": [
-        "무료 플레이",
-        "히어로 슈팅",
-        "멀티플레이어",
-        "1인칭 슈팅",
-        "슈팅",
-        "액션",
-        "클래스 기반",
-        "유머",
-        "팀 기반",
-        "1인칭"
+        "운전",
+        "교통 수단",
+        "시뮬레이션",
+        "오픈 월드",
+        "자동차 시뮬레이션",
+        "현실적",
+        "모드 가능",
+        "릴랙싱",
+        "탐험",
+        "경제"
       ]
     },
     {
@@ -650,28 +650,6 @@
       ]
     },
     {
-      "appid": 2807960,
-      "name": "Battlefield™ 6",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1796745552",
-      "developers": [
-        "Battlefield Studios"
-      ],
-      "release_date": "2025년 10월 10일",
-      "short_description": "최고의 전면전을 경험하세요. 전차, 전투기, 거대한 병기로 가득한 전쟁에서 가장 치명적인 무기는 여러분의 분대입니다.",
-      "tags": [
-        "멀티플레이어",
-        "1인칭 슈팅",
-        "군사",
-        "싱글 플레이어",
-        "슈팅",
-        "액션",
-        "전쟁",
-        "현대",
-        "전투",
-        "배틀 로얄"
-      ]
-    },
-    {
       "appid": 3241660,
       "name": "R.E.P.O.",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
@@ -694,6 +672,28 @@
       ]
     },
     {
+      "appid": 2807960,
+      "name": "Battlefield™ 6",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1796745552",
+      "developers": [
+        "Battlefield Studios"
+      ],
+      "release_date": "2025년 10월 10일",
+      "short_description": "최고의 전면전을 경험하세요. 전차, 전투기, 거대한 병기로 가득한 전쟁에서 가장 치명적인 무기는 여러분의 분대입니다.",
+      "tags": [
+        "멀티플레이어",
+        "1인칭 슈팅",
+        "군사",
+        "싱글 플레이어",
+        "슈팅",
+        "액션",
+        "전쟁",
+        "현대",
+        "전투",
+        "배틀 로얄"
+      ]
+    },
+    {
       "appid": 284160,
       "name": "BeamNG.drive",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1797333371",
@@ -713,6 +713,28 @@
         "오픈 월드",
         "멀티플레이어",
         "레이싱"
+      ]
+    },
+    {
+      "appid": 1086940,
+      "name": "Baldur's Gate 3",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+      "developers": [
+        "Larian Studios"
+      ],
+      "release_date": "2023년 8월 3일",
+      "short_description": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
+      "tags": [
+        "RPG",
+        "캐릭터 커스터마이즈",
+        "선택의 중요성",
+        "턴제 전투",
+        "풍부한 스토리",
+        "선정적 콘텐츠",
+        "판타지",
+        "CRPG",
+        "어드벤처",
+        "로맨스"
       ]
     },
     {
@@ -760,28 +782,6 @@
       ]
     },
     {
-      "appid": 1086940,
-      "name": "Baldur's Gate 3",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-      "developers": [
-        "Larian Studios"
-      ],
-      "release_date": "2023년 8월 3일",
-      "short_description": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
-      "tags": [
-        "RPG",
-        "캐릭터 커스터마이즈",
-        "선택의 중요성",
-        "턴제 전투",
-        "풍부한 스토리",
-        "선정적 콘텐츠",
-        "판타지",
-        "CRPG",
-        "어드벤처",
-        "로맨스"
-      ]
-    },
-    {
       "appid": 271590,
       "name": "Grand Theft Auto V 레거시",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
@@ -801,28 +801,6 @@
         "슈팅",
         "어드벤처",
         "싱글 플레이어"
-      ]
-    },
-    {
-      "appid": 1030300,
-      "name": "Hollow Knight: Silksong",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
-      "developers": [
-        "Team Cherry"
-      ],
-      "release_date": "2025년 9월 4일",
-      "short_description": "할로우 나이트: 실크송에서 광활하고 저주받은 왕국을 탐험하세요! 실크와 노래가 지배하는 땅의 정상에 오르며 탐험하고, 싸우고, 살아남으세요.",
-      "tags": [
-        "메트로배니아",
-        "초고난도",
-        "인디",
-        "웅장한 사운드트랙",
-        "소울라이크",
-        "2D",
-        "싱글 플레이어",
-        "플랫폼",
-        "탐험",
-        "여주인공"
       ]
     },
     {
@@ -848,9 +826,31 @@
       ]
     },
     {
+      "appid": 1030300,
+      "name": "Hollow Knight: Silksong",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "developers": [
+        "Team Cherry"
+      ],
+      "release_date": "2025년 9월 4일",
+      "short_description": "할로우 나이트: 실크송에서 광활하고 저주받은 왕국을 탐험하세요! 실크와 노래가 지배하는 땅의 정상에 오르며 탐험하고, 싸우고, 살아남으세요.",
+      "tags": [
+        "메트로배니아",
+        "초고난도",
+        "인디",
+        "웅장한 사운드트랙",
+        "소울라이크",
+        "2D",
+        "싱글 플레이어",
+        "플랫폼",
+        "탐험",
+        "여주인공"
+      ]
+    },
+    {
       "appid": 1623730,
       "name": "Palworld / 팰월드",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1797307552",
       "developers": [
         "Pocketpair"
       ],
@@ -936,51 +936,6 @@
       ]
     },
     {
-      "appid": 4150720,
-      "name": "PUKEY GODDESS SHOT TRICK",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596",
-      "developers": [
-        "Alliance Arts",
-        "WHO YOU"
-      ],
-      "release_date": "2026년 12월 8일",
-      "short_description": "당신을 죽이고 싶을 만큼 사랑하는 악마와 펼치는 러시안룰렛 음주 서바이벌! 영혼을 토하는 쪽은 과연... 악마일까, 당신일까? 취할수록 룰은 무너지고... 죽도록 황홀한 하룻밤을 마음껏 즐겨라!",
-      "tags": [
-        "도박",
-        "애니메이션",
-        "악령",
-        "복수 결말",
-        "인디",
-        "로그라이트",
-        "귀여운",
-        "심리적 공포",
-        "헨타이",
-        "선정적 콘텐츠"
-      ]
-    },
-    {
-      "appid": 1808500,
-      "name": "ARC Raiders",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1796894673",
-      "developers": [
-        "Embark Studios"
-      ],
-      "release_date": "2025년 10월 30일",
-      "short_description": "ARC Raiders는 아크라 불리는 미지의 머신들에게 침공당한 위험천만한 미래 지구를 배경으로 하는 멀티플레이어 구출 어드벤처 게임입니다.",
-      "tags": [
-        "익스트랙션 슈터",
-        "PvP",
-        "멀티플레이어",
-        "PvE",
-        "3인칭 슈팅",
-        "슈팅",
-        "온라인 협동",
-        "포스트아포칼립스",
-        "생존",
-        "공상과학"
-      ]
-    },
-    {
       "appid": 4000,
       "name": "Garry's Mod",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1796661749",
@@ -1003,9 +958,31 @@
       ]
     },
     {
+      "appid": 1808500,
+      "name": "ARC Raiders",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/04baafaf64a5aa5f46ecda5d71889a4848dc0628/header.jpg?t=1796894673",
+      "developers": [
+        "Embark Studios"
+      ],
+      "release_date": "2025년 10월 30일",
+      "short_description": "ARC Raiders는 아크라 불리는 미지의 머신들에게 침공당한 위험천만한 미래 지구를 배경으로 하는 멀티플레이어 구출 어드벤처 게임입니다.",
+      "tags": [
+        "익스트랙션 슈터",
+        "멀티플레이어",
+        "PvP",
+        "PvE",
+        "3인칭 슈팅",
+        "슈팅",
+        "온라인 협동",
+        "포스트아포칼립스",
+        "생존",
+        "공상과학"
+      ]
+    },
+    {
       "appid": 252950,
       "name": "Rocket League®",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/f7e14a6463d87a6820d25cdaff177b7ffe459dfc/header_alt_assets_18.jpg?t=1797529800",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/d56cf9d01073d893677fb9e7e257b79fd7939ee3/header.jpg?t=1797529800",
       "developers": [
         "Psyonix LLC"
       ],
