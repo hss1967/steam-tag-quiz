@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T04:07:09.389377+00:00",
+  "updated_at": "2027-01-01T04:24:28.012055+00:00",
   "count": 44,
   "games": [
     {
@@ -336,7 +336,7 @@
         "시뮬레이션",
         "농업",
         "크래프팅",
-        "샌드박스"
+        "인디"
       ]
     },
     {
@@ -762,7 +762,7 @@
     {
       "appid": 322330,
       "name": "Don't Starve Together",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/8f41bb4a25f7f77460894b82356e61e66541cf5b/header_alt_assets_48.jpg?t=1797535746",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1797535746",
       "developers": [
         "Klei Entertainment"
       ],
@@ -872,7 +872,7 @@
     {
       "appid": 2507950,
       "name": "Delta Force",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/567c1f329500f1f5d62274db5359235b4b5df05f/header_koreana.jpg?t=1797576480",
       "developers": [
         "Team Jade"
       ],
