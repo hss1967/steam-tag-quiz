@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:24:28.012055+00:00",
+  "updated_at": "2027-01-02T03:55:39.352466+00:00",
   "count": 44,
   "games": [
     {
@@ -104,8 +104,8 @@
         "멀티플레이어",
         "익스트랙션 슈터",
         "범죄",
-        "샌드박스",
         "생존",
+        "샌드박스",
         "오픈 월드",
         "약탈 슈팅",
         "강도",
@@ -335,8 +335,8 @@
         "RPG",
         "시뮬레이션",
         "농업",
-        "크래프팅",
-        "인디"
+        "인디",
+        "크래프팅"
       ]
     },
     {
@@ -662,8 +662,8 @@
         "멀티플레이어",
         "1인칭 슈팅",
         "싱글 플레이어",
-        "군사",
         "슈팅",
+        "군사",
         "액션",
         "전쟁",
         "현대",
@@ -674,7 +674,7 @@
     {
       "appid": 3241660,
       "name": "R.E.P.O.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/1ea445e044a2d5b09cfa8291350b63ebed6e5741/header.jpg?t=1796910897",
       "developers": [
         "semiwork"
       ],
@@ -946,8 +946,8 @@
       "short_description": "ARC Raiders는 아크라 불리는 미지의 머신들에게 침공당한 위험천만한 미래 지구를 배경으로 하는 멀티플레이어 구출 어드벤처 게임입니다.",
       "tags": [
         "익스트랙션 슈터",
-        "멀티플레이어",
         "PvE",
+        "멀티플레이어",
         "PvP",
         "3인칭 슈팅",
         "슈팅",
